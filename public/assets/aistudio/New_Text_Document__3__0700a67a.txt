@@ -1,0 +1,544 @@
+============================================================================
+   Laptop Mastery, CMD (cd), PowerShell & Online Web Hosting Pipeline
+   (Personal Laptop Server + Rented VPS + First-Principles Why/How Q&A)
+   Target Directory: D:\laptop_hosting_project
+============================================================================
+
+[INFO] Creating D:\laptop_hosting_project directory...
+[OK] Copied laptop_admin_and_web_hosting_master_pipeline.py from current folder to D:\laptop_hosting_project
+[1/2] Checking Python and required packages (edge-tts, yt-dlp, rich, requests)...
+[2/2] Launching D:\laptop_hosting_project\laptop_admin_and_web_hosting_master_pipeline.py ...
+============================================================================
+
+[08:40:50] [OK]   ✓ دایره المعارف «چرا و چطور؟» و آزمایشگاه وب سرور لپ تاپ در 04_why_and_how_encyclopedia_fa ساخته شدند.
+================================================================================
+   دوره جامع کار با لپ تاپ، CMD (cd)، PowerShell و آنلاین کردن سایت (D:\laptop_hosting_project)
+================================================================================
+  [1] حالت تست سریع (نمونه ۱۲ ثانیه ای ویدیوها + ۸ خط دوبله ۱۲ هسته ای + ساخت کامل جزوات چرا و چطور)
+  [2] اجرای کامل دوره (ترجمه -> تولید ۱۲ صوت همزمان -> دانلود ۲۵ ویدیو -> ادغام آفلاین و آزمایشگاه ها)
+  [3] فقط ساخت آفلاین دایره المعارف فارسی «چرا و چطور؟» و آزمایشگاه وب سرور لپ تاپ (بدون اینترنت)
+  [4] پاکسازی فایل های تست (حذف فایل های موقت تست گزینه ۱)
+  [5] بازبینی هوشمند ۵۰/۱۰۰/۱۵۰ قطعه ۱۰ ثانیه ای با ۳ کلید و ترمیم خودکار دوبله کنار ویدیوها
+--------------------------------------------------------------------------------
+لطفاً شماره گزینه (1 تا 5) را وارد کنید [پیش فرض=2]: 2
+
+================================================================================
+[08:43:40] [INFO] گام ۱/۴ (آنلاین): دریافت و ترجمه موازی زیرنویس های فارسی 25 درس دوره لپ تاپ، پاورشل و هاستینگ...
+================================================================================
+[08:43:40] [INFO] [1/25] ترجمه موازی زیرنویس Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_01 (10 خط)...
+[08:43:43] [INFO]    [ترجمه ۱۲ هسته ای] Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_01: 10/10 خط ترجمه شد...
+[08:43:43] [OK]   ✓ [1/25] زیرنویس فارسی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_01 آماده شد.
+[08:43:43] [INFO] [2/25] ترجمه موازی زیرنویس Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_02 (10 خط)...
+[08:43:45] [INFO]    [ترجمه ۱۲ هسته ای] Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_02: 9/9 خط ترجمه شد...
+[08:43:45] [OK]   ✓ [2/25] زیرنویس فارسی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_02 آماده شد.
+[08:43:45] [INFO] [3/25] ترجمه موازی زیرنویس Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_03 (10 خط)...
+[08:43:48] [INFO]    [ترجمه ۱۲ هسته ای] Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_03: 9/9 خط ترجمه شد...
+[08:43:48] [OK]   ✓ [3/25] زیرنویس فارسی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_03 آماده شد.
+[08:43:48] [INFO] [4/25] ترجمه موازی زیرنویس Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_04 (10 خط)...
+[08:43:49] [INFO]    [ترجمه ۱۲ هسته ای] Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_04: 9/9 خط ترجمه شد...
+[08:43:49] [OK]   ✓ [4/25] زیرنویس فارسی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_04 آماده شد.
+[08:43:50] [INFO] [5/25] ترجمه موازی زیرنویس Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_05 (8 خط)...
+[08:43:52] [INFO]    [ترجمه ۱۲ هسته ای] Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_05: 7/7 خط ترجمه شد...
+[08:43:52] [OK]   ✓ [5/25] زیرنویس فارسی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_05 آماده شد.
+[08:43:52] [INFO] [6/25] ترجمه موازی زیرنویس Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_01 (10 خط)...
+[08:43:54] [INFO]    [ترجمه ۱۲ هسته ای] Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_01: 10/10 خط ترجمه شد...
+[08:43:54] [OK]   ✓ [6/25] زیرنویس فارسی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_01 آماده شد.
+[08:43:54] [INFO] [7/25] ترجمه موازی زیرنویس Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_02 (8 خط)...
+[08:43:56] [INFO]    [ترجمه ۱۲ هسته ای] Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_02: 7/7 خط ترجمه شد...
+[08:43:56] [OK]   ✓ [7/25] زیرنویس فارسی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_02 آماده شد.
+[08:43:56] [INFO] [8/25] ترجمه موازی زیرنویس Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_03 (8 خط)...
+[08:44:03] [INFO]    [ترجمه ۱۲ هسته ای] Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_03: 7/7 خط ترجمه شد...
+[08:44:03] [OK]   ✓ [8/25] زیرنویس فارسی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_03 آماده شد.
+[08:44:03] [INFO] [9/25] ترجمه موازی زیرنویس Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_04 (10 خط)...
+[08:44:05] [INFO]    [ترجمه ۱۲ هسته ای] Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_04: 9/9 خط ترجمه شد...
+[08:44:05] [OK]   ✓ [9/25] زیرنویس فارسی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_04 آماده شد.
+[08:44:05] [INFO] [10/25] ترجمه موازی زیرنویس Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_05 (8 خط)...
+[08:44:07] [INFO]    [ترجمه ۱۲ هسته ای] Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_05: 7/7 خط ترجمه شد...
+[08:44:07] [OK]   ✓ [10/25] زیرنویس فارسی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_05 آماده شد.
+[08:44:07] [INFO] [11/25] ترجمه موازی زیرنویس Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_01 (10 خط)...
+[08:44:09] [INFO]    [ترجمه ۱۲ هسته ای] Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_01: 10/10 خط ترجمه شد...
+[08:44:09] [OK]   ✓ [11/25] زیرنویس فارسی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_01 آماده شد.
+[08:44:09] [INFO] [12/25] ترجمه موازی زیرنویس Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_02 (8 خط)...
+[08:44:12] [INFO]    [ترجمه ۱۲ هسته ای] Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_02: 7/7 خط ترجمه شد...
+[08:44:12] [OK]   ✓ [12/25] زیرنویس فارسی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_02 آماده شد.
+[08:44:12] [INFO] [13/25] ترجمه موازی زیرنویس Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_03 (8 خط)...
+[08:44:14] [INFO]    [ترجمه ۱۲ هسته ای] Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_03: 7/7 خط ترجمه شد...
+[08:44:14] [OK]   ✓ [13/25] زیرنویس فارسی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_03 آماده شد.
+[08:44:14] [INFO] [14/25] ترجمه موازی زیرنویس Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_04 (8 خط)...
+[08:44:21] [INFO]    [ترجمه ۱۲ هسته ای] Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_04: 7/7 خط ترجمه شد...
+[08:44:21] [OK]   ✓ [14/25] زیرنویس فارسی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_04 آماده شد.
+[08:44:21] [INFO] [15/25] ترجمه موازی زیرنویس Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_05 (8 خط)...
+[08:44:27] [INFO]    [ترجمه ۱۲ هسته ای] Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_05: 7/7 خط ترجمه شد...
+[08:44:27] [OK]   ✓ [15/25] زیرنویس فارسی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_05 آماده شد.
+[08:44:27] [INFO] [16/25] ترجمه موازی زیرنویس Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_01 (10 خط)...
+[08:44:30] [INFO]    [ترجمه ۱۲ هسته ای] Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_01: 10/10 خط ترجمه شد...
+[08:44:30] [OK]   ✓ [16/25] زیرنویس فارسی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_01 آماده شد.
+[08:44:30] [INFO] [17/25] ترجمه موازی زیرنویس Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_02 (8 خط)...
+[08:44:33] [INFO]    [ترجمه ۱۲ هسته ای] Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_02: 7/7 خط ترجمه شد...
+[08:44:33] [OK]   ✓ [17/25] زیرنویس فارسی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_02 آماده شد.
+[08:44:33] [INFO] [18/25] ترجمه موازی زیرنویس Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_03 (8 خط)...
+[08:44:35] [INFO]    [ترجمه ۱۲ هسته ای] Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_03: 7/7 خط ترجمه شد...
+[08:44:35] [OK]   ✓ [18/25] زیرنویس فارسی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_03 آماده شد.
+[08:44:35] [INFO] [19/25] ترجمه موازی زیرنویس Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_04 (8 خط)...
+[08:44:38] [INFO]    [ترجمه ۱۲ هسته ای] Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_04: 7/7 خط ترجمه شد...
+[08:44:38] [OK]   ✓ [19/25] زیرنویس فارسی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_04 آماده شد.
+[08:44:38] [INFO] [20/25] ترجمه موازی زیرنویس Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_05 (8 خط)...
+[08:44:40] [INFO]    [ترجمه ۱۲ هسته ای] Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_05: 7/7 خط ترجمه شد...
+[08:44:40] [OK]   ✓ [20/25] زیرنویس فارسی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_05 آماده شد.
+[08:44:40] [INFO] [21/25] ترجمه موازی زیرنویس Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_01 (10 خط)...
+[08:44:42] [INFO]    [ترجمه ۱۲ هسته ای] Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_01: 10/10 خط ترجمه شد...
+[08:44:42] [OK]   ✓ [21/25] زیرنویس فارسی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_01 آماده شد.
+[08:44:42] [INFO] [22/25] ترجمه موازی زیرنویس Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_02 (8 خط)...
+[08:44:44] [INFO]    [ترجمه ۱۲ هسته ای] Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_02: 7/7 خط ترجمه شد...
+[08:44:44] [OK]   ✓ [22/25] زیرنویس فارسی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_02 آماده شد.
+[08:44:44] [INFO] [23/25] ترجمه موازی زیرنویس Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_03 (8 خط)...
+[08:44:45] [INFO]    [ترجمه ۱۲ هسته ای] Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_03: 7/7 خط ترجمه شد...
+[08:44:46] [OK]   ✓ [23/25] زیرنویس فارسی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_03 آماده شد.
+[08:44:46] [INFO] [24/25] ترجمه موازی زیرنویس Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_04 (8 خط)...
+[08:44:47] [INFO]    [ترجمه ۱۲ هسته ای] Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_04: 7/7 خط ترجمه شد...
+[08:44:47] [OK]   ✓ [24/25] زیرنویس فارسی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_04 آماده شد.
+[08:44:47] [INFO] [25/25] ترجمه موازی زیرنویس Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_05 (8 خط)...
+[08:44:49] [INFO]    [ترجمه ۱۲ هسته ای] Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_05: 7/7 خط ترجمه شد...
+[08:44:49] [OK]   ✓ [25/25] زیرنویس فارسی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_05 آماده شد.
+
+================================================================================
+[08:44:49] [INFO] گام ۲/۴ (آنلاین): تبدیل متن های ترجمه شده به صوت با ۱۲ صوت همزمان (12x Studio TTS) بدون افت کیفیت...
+================================================================================
+[08:44:49] [INFO] [1/25] تولید موازی ۱۲ صوت همزمان برای Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_01 (10 قطعه)...
+[08:44:49] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_01 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:03] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_01: [10/10] قطعه (100.0%)...
+[08:45:03] [INFO] [2/25] تولید موازی ۱۲ صوت همزمان برای Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_02 (10 قطعه)...
+[08:45:03] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_02 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:09] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_02: [10/10] قطعه (100.0%)...
+[08:45:09] [INFO] [3/25] تولید موازی ۱۲ صوت همزمان برای Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_03 (10 قطعه)...
+[08:45:10] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_03 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:17] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_03: [10/10] قطعه (100.0%)...
+[08:45:17] [INFO] [4/25] تولید موازی ۱۲ صوت همزمان برای Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_04 (10 قطعه)...
+[08:45:17] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_04 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:24] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_04: [10/10] قطعه (100.0%)...
+[08:45:24] [INFO] [5/25] تولید موازی ۱۲ صوت همزمان برای Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_05 (8 قطعه)...
+[08:45:24] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_05 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:30] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_05: [8/8] قطعه (100.0%)...
+[08:45:30] [INFO] [6/25] تولید موازی ۱۲ صوت همزمان برای Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_01 (10 قطعه)...
+[08:45:30] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_01 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:37] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_01: [10/10] قطعه (100.0%)...
+[08:45:37] [INFO] [7/25] تولید موازی ۱۲ صوت همزمان برای Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_02 (8 قطعه)...
+[08:45:37] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_02 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:43] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_02: [8/8] قطعه (100.0%)...
+[08:45:43] [INFO] [8/25] تولید موازی ۱۲ صوت همزمان برای Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_03 (8 قطعه)...
+[08:45:43] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_03 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:50] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_03: [8/8] قطعه (100.0%)...
+[08:45:50] [INFO] [9/25] تولید موازی ۱۲ صوت همزمان برای Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_04 (10 قطعه)...
+[08:45:50] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_04 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:45:57] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_04: [10/10] قطعه (100.0%)...
+[08:45:57] [INFO] [10/25] تولید موازی ۱۲ صوت همزمان برای Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_05 (8 قطعه)...
+[08:45:57] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_05 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:05] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_05: [8/8] قطعه (100.0%)...
+[08:46:05] [INFO] [11/25] تولید موازی ۱۲ صوت همزمان برای Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_01 (10 قطعه)...
+[08:46:05] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_01 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:13] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_01: [10/10] قطعه (100.0%)...
+[08:46:13] [INFO] [12/25] تولید موازی ۱۲ صوت همزمان برای Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_02 (8 قطعه)...
+[08:46:13] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_02 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:19] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_02: [8/8] قطعه (100.0%)...
+[08:46:19] [INFO] [13/25] تولید موازی ۱۲ صوت همزمان برای Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_03 (8 قطعه)...
+[08:46:19] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_03 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:27] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_03: [8/8] قطعه (100.0%)...
+[08:46:27] [INFO] [14/25] تولید موازی ۱۲ صوت همزمان برای Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_04 (8 قطعه)...
+[08:46:27] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_04 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:33] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_04: [8/8] قطعه (100.0%)...
+[08:46:33] [INFO] [15/25] تولید موازی ۱۲ صوت همزمان برای Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_05 (8 قطعه)...
+[08:46:33] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_05 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:40] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_05: [8/8] قطعه (100.0%)...
+[08:46:40] [INFO] [16/25] تولید موازی ۱۲ صوت همزمان برای Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_01 (10 قطعه)...
+[08:46:40] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_01 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:50] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_01: [10/10] قطعه (100.0%)...
+[08:46:50] [INFO] [17/25] تولید موازی ۱۲ صوت همزمان برای Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_02 (8 قطعه)...
+[08:46:50] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_02 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:46:59] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_02: [8/8] قطعه (100.0%)...
+[08:46:59] [INFO] [18/25] تولید موازی ۱۲ صوت همزمان برای Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_03 (8 قطعه)...
+[08:46:59] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_03 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:47:07] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_03: [8/8] قطعه (100.0%)...
+[08:47:07] [INFO] [19/25] تولید موازی ۱۲ صوت همزمان برای Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_04 (8 قطعه)...
+[08:47:07] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_04 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:47:18] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_04: [8/8] قطعه (100.0%)...
+[08:47:18] [INFO] [20/25] تولید موازی ۱۲ صوت همزمان برای Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_05 (8 قطعه)...
+[08:47:18] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_05 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:47:28] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_05: [8/8] قطعه (100.0%)...
+[08:47:28] [INFO] [21/25] تولید موازی ۱۲ صوت همزمان برای Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_01 (10 قطعه)...
+[08:47:28] [INFO] شروع تولید فوق سریع 10 قطعه صوتی برای video_01 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:47:45] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_01: [10/10] قطعه (100.0%)...
+[08:47:45] [INFO] [22/25] تولید موازی ۱۲ صوت همزمان برای Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_02 (8 قطعه)...
+[08:47:45] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_02 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:47:56] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_02: [8/8] قطعه (100.0%)...
+[08:47:56] [INFO] [23/25] تولید موازی ۱۲ صوت همزمان برای Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_03 (8 قطعه)...
+[08:47:56] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_03 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:48:05] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_03: [8/8] قطعه (100.0%)...
+[08:48:05] [INFO] [24/25] تولید موازی ۱۲ صوت همزمان برای Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_04 (8 قطعه)...
+[08:48:05] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_04 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:48:21] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_04: [8/8] قطعه (100.0%)...
+[08:48:21] [INFO] [25/25] تولید موازی ۱۲ صوت همزمان برای Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_05 (8 قطعه)...
+[08:48:21] [INFO] شروع تولید فوق سریع 8 قطعه صوتی برای video_05 (۱۲ صوت همزمان بدون افت کیفیت)...
+[08:48:32] [INFO]   ↳ [تولید ۱۲ صوت همزمان - Farsi Dub Studio] video_05: [8/8] قطعه (100.0%)...
+
+================================================================================
+[08:48:32] [INFO] گام ۳/۴ (آنلاین): دانلود پرسرعت 25 ویدیوی آموزشی با ۴ لایه ضد بات یوتیوب...
+================================================================================
+[08:48:32] [INFO] [1/25] دانلود ویدیو (شناخت عمیق سخت افزار لپ تاپ های مختلف، بایوس/UEFI، مجازی سازی پردازنده و مدیریت درایورها)...
+[youtube:search] Extracting URL: ytsearch1:UEFI vs BIOS laptop hardware architecture virtualization explained
+[download] Downloading playlist: UEFI vs BIOS laptop hardware architecture virtualization explained
+[youtube:search] query "UEFI vs BIOS laptop hardware architecture virtualization explained": Downloading web client config
+[youtube:search] query "UEFI vs BIOS laptop hardware architecture virtualization explained" page 1: Downloading API JSON
+[youtube:search] Playlist UEFI vs BIOS laptop hardware architecture virtualization explained: Downloading 0 items
+[download] Finished downloading playlist: UEFI vs BIOS laptop hardware architecture virtualization explained
+[youtube:search] Extracting URL: ytsearch2:computer hardware architecture BIOS UEFI explained
+[download] Downloading playlist: computer hardware architecture BIOS UEFI explained
+[youtube:search] query "computer hardware architecture BIOS UEFI explained": Downloading web client config
+[youtube:search] query "computer hardware architecture BIOS UEFI explained" page 1: Downloading API JSON
+[youtube:search] Playlist computer hardware architecture BIOS UEFI explained: Downloading 0 items
+[download] Finished downloading playlist: computer hardware architecture BIOS UEFI explained
+[08:48:48] [INFO] [2/25] دانلود ویدیو (کالبدشکافی فایل سیستم ویندوز (NTFS)، ساختار درایوها، مسیرهای مطلق و نسبی و متغیر حیاتی PATH)...
+[youtube:search] Extracting URL: ytsearch1:Windows File System Paths Environment Variables PATH explained
+[download] Downloading playlist: Windows File System Paths Environment Variables PATH explained
+[youtube:search] query "Windows File System Paths Environment Variables PATH explained": Downloading web client config
+[youtube:search] query "Windows File System Paths Environment Variables PATH explained" page 1: Downloading API JSON
+[youtube:search] Playlist Windows File System Paths Environment Variables PATH explained: Downloading 0 items
+[download] Finished downloading playlist: Windows File System Paths Environment Variables PATH explained
+[youtube:search] Extracting URL: ytsearch2:Windows environment variables PATH absolute relative path tutorial
+[download] Downloading playlist: Windows environment variables PATH absolute relative path tutorial
+[youtube:search] query "Windows environment variables PATH absolute relative path tutorial": Downloading web client config
+[youtube:search] query "Windows environment variables PATH absolute relative path tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows environment variables PATH absolute relative path tutorial: Downloading 0 items
+[download] Finished downloading playlist: Windows environment variables PATH absolute relative path tutorial
+[08:49:04] [INFO] [3/25] دانلود ویدیو (مدیریت پردازش ها (PID)، سرویس های پس زمینه ویندوز (Services)، تسک منیجر و عیب یابی مصرف منابع)...
+[youtube:search] Extracting URL: ytsearch1:Windows Processes Services Task Manager Resource Monitor explained
+[download] Downloading playlist: Windows Processes Services Task Manager Resource Monitor explained
+[youtube:search] query "Windows Processes Services Task Manager Resource Monitor explained": Downloading web client config
+[youtube:search] query "Windows Processes Services Task Manager Resource Monitor explained" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Processes Services Task Manager Resource Monitor explained: Downloading 0 items
+[download] Finished downloading playlist: Windows Processes Services Task Manager Resource Monitor explained
+[youtube:search] Extracting URL: ytsearch2:Windows Services vs Processes Task Manager tutorial
+[download] Downloading playlist: Windows Services vs Processes Task Manager tutorial
+[youtube:search] query "Windows Services vs Processes Task Manager tutorial": Downloading web client config
+[youtube:search] query "Windows Services vs Processes Task Manager tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Services vs Processes Task Manager tutorial: Downloading 0 items
+[download] Finished downloading playlist: Windows Services vs Processes Task Manager tutorial
+[08:49:16] [INFO] [4/25] دانلود ویدیو (مبانی شبکه در لپ تاپ: تفاوت 127.0.0.1 (لوکال هاست)، 0.0.0.0، آی پی خصوصی مودم و آی پی عمومی اینترنت)...
+[youtube:search] Extracting URL: ytsearch1:127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained
+[download] Downloading playlist: 127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained
+[youtube:search] query "127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained": Downloading web client config
+[youtube:search] query "127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained" page 1: Downloading API JSON
+[youtube:search] Playlist 127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained: Downloading 0 items
+[download] Finished downloading playlist: 127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained
+[youtube:search] Extracting URL: ytsearch2:localhost 127.0.0.1 vs 0.0.0.0 private public IP explained
+[download] Downloading playlist: localhost 127.0.0.1 vs 0.0.0.0 private public IP explained
+[youtube:search] query "localhost 127.0.0.1 vs 0.0.0.0 private public IP explained": Downloading web client config
+[youtube:search] query "localhost 127.0.0.1 vs 0.0.0.0 private public IP explained" page 1: Downloading API JSON
+[youtube:search] Playlist localhost 127.0.0.1 vs 0.0.0.0 private public IP explained: Downloading 0 items
+[download] Finished downloading playlist: localhost 127.0.0.1 vs 0.0.0.0 private public IP explained
+[08:49:30] [INFO] [5/25] دانلود ویدیو (نصب و مدیریت حرفه ای ابزارها در هر لپ تاپ با Winget، تنظیم Windows Terminal، گیت و کلاینت OpenSSH)...
+[youtube:search] Extracting URL: ytsearch1:Windows Terminal Winget OpenSSH setup developer guide
+[download] Downloading playlist: Windows Terminal Winget OpenSSH setup developer guide
+[youtube:search] query "Windows Terminal Winget OpenSSH setup developer guide": Downloading web client config
+[youtube:search] query "Windows Terminal Winget OpenSSH setup developer guide" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Terminal Winget OpenSSH setup developer guide: Downloading 0 items
+[download] Finished downloading playlist: Windows Terminal Winget OpenSSH setup developer guide
+[youtube:search] Extracting URL: ytsearch2:Winget package manager Windows Terminal tutorial
+[download] Downloading playlist: Winget package manager Windows Terminal tutorial
+[youtube:search] query "Winget package manager Windows Terminal tutorial": Downloading web client config
+[youtube:search] query "Winget package manager Windows Terminal tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Winget package manager Windows Terminal tutorial: Downloading 0 items
+[download] Finished downloading playlist: Winget package manager Windows Terminal tutorial
+[08:49:43] [INFO] [6/25] دانلود ویدیو (تسلط کامل بر دستور cd و حرکت بین پوشه ها و درایوها در CMD (حل مشکل تغییر درایو با cd /d و فاصله در نام پوشه ها))...
+[youtube:search] Extracting URL: ytsearch1:Windows CMD command prompt cd command change directory drive tutorial
+[download] Downloading playlist: Windows CMD command prompt cd command change directory drive tutorial
+[youtube:search] query "Windows CMD command prompt cd command change directory drive tutorial": Downloading web client config
+[youtube:search] query "Windows CMD command prompt cd command change directory drive tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD command prompt cd command change directory drive tutorial: Downloading 0 items
+[download] Finished downloading playlist: Windows CMD command prompt cd command change directory drive tutorial
+[youtube:search] Extracting URL: ytsearch2:Windows command prompt beginner tutorial cd dir mkdir
+[download] Downloading playlist: Windows command prompt beginner tutorial cd dir mkdir
+[youtube:search] query "Windows command prompt beginner tutorial cd dir mkdir": Downloading web client config
+[youtube:search] query "Windows command prompt beginner tutorial cd dir mkdir" page 1: Downloading API JSON
+[youtube:search] Playlist Windows command prompt beginner tutorial cd dir mkdir: Downloading 0 items
+[download] Finished downloading playlist: Windows command prompt beginner tutorial cd dir mkdir
+[08:49:56] [INFO] [7/25] دانلود ویدیو (مدیریت فایل ها و پوشه ها در CMD: دستورات dir، ساخت و حذف پوشه، کپی فوق سریع با robocopy و تغییر نام)...
+[youtube:search] Extracting URL: ytsearch1:Windows CMD file commands dir mkdir copy robocopy del tutorial
+[download] Downloading playlist: Windows CMD file commands dir mkdir copy robocopy del tutorial
+[youtube:search] query "Windows CMD file commands dir mkdir copy robocopy del tutorial": Downloading web client config
+[youtube:search] query "Windows CMD file commands dir mkdir copy robocopy del tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD file commands dir mkdir copy robocopy del tutorial: Downloading 0 items
+[download] Finished downloading playlist: Windows CMD file commands dir mkdir copy robocopy del tutorial
+[youtube:search] Extracting URL: ytsearch2:Command prompt file management dir copy del robocopy
+[download] Downloading playlist: Command prompt file management dir copy del robocopy
+[youtube:search] query "Command prompt file management dir copy del robocopy": Downloading web client config
+[youtube:search] query "Command prompt file management dir copy del robocopy" page 1: Downloading API JSON
+[youtube:search] Playlist Command prompt file management dir copy del robocopy: Downloading 0 items
+[download] Finished downloading playlist: Command prompt file management dir copy del robocopy
+[08:50:08] [INFO] [8/25] دانلود ویدیو (عیب یابی شبکه و پورت ها در CMD: دستورات ipconfig، ping، پیدا کردن برنامه اشغال کننده پورت با netstat و بستن آن با taskkill)...
+[youtube:search] Extracting URL: ytsearch1:Windows CMD networking commands ipconfig ping tracert netstat taskkill
+[download] Downloading playlist: Windows CMD networking commands ipconfig ping tracert netstat taskkill
+[youtube:search] query "Windows CMD networking commands ipconfig ping tracert netstat taskkill": Downloading web client config
+[youtube:search] query "Windows CMD networking commands ipconfig ping tracert netstat taskkill" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD networking commands ipconfig ping tracert netstat taskkill: Downloading 0 items
+[download] Finished downloading playlist: Windows CMD networking commands ipconfig ping tracert netstat taskkill
+[youtube:search] Extracting URL: ytsearch2:netstat taskkill ipconfig ping command prompt tutorial
+[download] Downloading playlist: netstat taskkill ipconfig ping command prompt tutorial
+[youtube:search] query "netstat taskkill ipconfig ping command prompt tutorial": Downloading web client config
+[youtube:search] query "netstat taskkill ipconfig ping command prompt tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist netstat taskkill ipconfig ping command prompt tutorial: Downloading 0 items
+[download] Finished downloading playlist: netstat taskkill ipconfig ping command prompt tutorial
+[08:50:20] [INFO] [9/25] دانلود ویدیو (لوله کشی خروجی ها در CMD (`>`، `2>&1`، `|`)، عملگرهای شرطی (`&&`) و راز باگ بایت آفست فارسی پس از chcp 65001)...
+[youtube:search] Extracting URL: ytsearch1:Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial
+[download] Downloading playlist: Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial
+[youtube:search] query "Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial": Downloading web client config
+[youtube:search] query "Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial: Downloading 0 items
+[download] Finished downloading playlist: Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial
+[youtube:search] Extracting URL: ytsearch2:command prompt redirection pipes stdout stderr tutorial
+[download] Downloading playlist: command prompt redirection pipes stdout stderr tutorial
+[youtube:search] query "command prompt redirection pipes stdout stderr tutorial": Downloading web client config
+[youtube:search] query "command prompt redirection pipes stdout stderr tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist command prompt redirection pipes stdout stderr tutorial: Downloading 0 items
+[download] Finished downloading playlist: command prompt redirection pipes stdout stderr tutorial
+[08:50:32] [INFO] [10/25] دانلود ویدیو (نوشتن اسکریپت های حرفه ای `.bat`: متغیر `%~dp0`، شرط های `if exist`، حلقه ها و خودکارسازی کامل اجرای پروژه ها)...
+[youtube:search] Extracting URL: ytsearch1:Windows Batch scripting tutorial variables if exist loops %~dp0
+[download] Downloading playlist: Windows Batch scripting tutorial variables if exist loops %~dp0
+[youtube:search] query "Windows Batch scripting tutorial variables if exist loops %~dp0": Downloading web client config
+[youtube:search] query "Windows Batch scripting tutorial variables if exist loops %~dp0" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Batch scripting tutorial variables if exist loops %~dp0: Downloading 0 items
+[download] Finished downloading playlist: Windows Batch scripting tutorial variables if exist loops %~dp0
+[youtube:search] Extracting URL: ytsearch2:batch file programming tutorial cmd scripting
+[download] Downloading playlist: batch file programming tutorial cmd scripting
+[youtube:search] query "batch file programming tutorial cmd scripting": Downloading web client config
+[youtube:search] query "batch file programming tutorial cmd scripting" page 1: Downloading API JSON
+[youtube:search] Playlist batch file programming tutorial cmd scripting: Downloading 0 items
+[download] Finished downloading playlist: batch file programming tutorial cmd scripting
+[08:50:44] [INFO] [11/25] دانلود ویدیو (آموزش جامع PowerShell از صفر: چرا مایکروسافت پاورشل را ساخت؟ تفاوت بنیادین لوله کشی آبجکت با متن و ساختار Verb-Noun)...
+[youtube:search] Extracting URL: ytsearch1:PowerShell beginner tutorial full course object pipeline cmdlets
+[download] Downloading playlist: PowerShell beginner tutorial full course object pipeline cmdlets
+[youtube:search] query "PowerShell beginner tutorial full course object pipeline cmdlets": Downloading web client config
+[youtube:search] query "PowerShell beginner tutorial full course object pipeline cmdlets" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell beginner tutorial full course object pipeline cmdlets: Downloading 0 items
+[download] Finished downloading playlist: PowerShell beginner tutorial full course object pipeline cmdlets
+[youtube:search] Extracting URL: ytsearch2:Learn PowerShell tutorial for beginners
+[download] Downloading playlist: Learn PowerShell tutorial for beginners
+[youtube:search] query "Learn PowerShell tutorial for beginners": Downloading web client config
+[youtube:search] query "Learn PowerShell tutorial for beginners" page 1: Downloading API JSON
+[youtube:search] Playlist Learn PowerShell tutorial for beginners: Downloading 0 items
+[download] Finished downloading playlist: Learn PowerShell tutorial for beginners
+[08:50:58] [INFO] [12/25] دانلود ویدیو (حرکت در پوشه ها، مدیریت فایل ها و درایوهای مجازی در پاورشل (`Get-ChildItem`، `New-Item`، `Env:` و `HKLM:`))...
+[youtube:search] Extracting URL: ytsearch1:PowerShell file management Set-Location Get-ChildItem New-Item providers
+[download] Downloading playlist: PowerShell file management Set-Location Get-ChildItem New-Item providers
+[youtube:search] query "PowerShell file management Set-Location Get-ChildItem New-Item providers": Downloading web client config
+[youtube:search] query "PowerShell file management Set-Location Get-ChildItem New-Item providers" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell file management Set-Location Get-ChildItem New-Item providers: Downloading 0 items
+[download] Finished downloading playlist: PowerShell file management Set-Location Get-ChildItem New-Item providers
+[youtube:search] Extracting URL: ytsearch2:PowerShell working with files and folders tutorial
+[download] Downloading playlist: PowerShell working with files and folders tutorial
+[youtube:search] query "PowerShell working with files and folders tutorial": Downloading web client config
+[youtube:search] query "PowerShell working with files and folders tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell working with files and folders tutorial: Downloading 0 items
+[download] Finished downloading playlist: PowerShell working with files and folders tutorial
+[08:51:10] [INFO] [13/25] دانلود ویدیو (تسلط بر پایپ لاین پاورشل (`Where-Object`، `Select-Object`)، پردازش JSON و تست مستقیم سایت ها با `Invoke-WebRequest`)...
+[youtube:search] Extracting URL: ytsearch1:PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial
+[download] Downloading playlist: PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial
+[youtube:search] query "PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial": Downloading web client config
+[youtube:search] query "PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial: Downloading 0 items
+[download] Finished downloading playlist: PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial
+[youtube:search] Extracting URL: ytsearch2:PowerShell pipeline filtering Where-Object ForEach-Object
+[download] Downloading playlist: PowerShell pipeline filtering Where-Object ForEach-Object
+[youtube:search] query "PowerShell pipeline filtering Where-Object ForEach-Object": Downloading web client config
+[youtube:search] query "PowerShell pipeline filtering Where-Object ForEach-Object" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell pipeline filtering Where-Object ForEach-Object: Downloading 0 items
+[download] Finished downloading playlist: PowerShell pipeline filtering Where-Object ForEach-Object
+[08:51:23] [INFO] [14/25] دانلود ویدیو (مدیریت شبکه، تست باز بودن پورت ها (`Test-NetConnection`) و باز کردن پورت سایت در فایروال ویندوز با پاورشل)...
+[youtube:search] Extracting URL: ytsearch1:PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules
+[download] Downloading playlist: PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules
+[youtube:search] query "PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules": Downloading web client config
+[youtube:search] query "PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules: Downloading 0 items
+[download] Finished downloading playlist: PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules
+[youtube:search] Extracting URL: ytsearch2:PowerShell network commands Test-NetConnection firewall
+[download] Downloading playlist: PowerShell network commands Test-NetConnection firewall
+[youtube:search] query "PowerShell network commands Test-NetConnection firewall": Downloading web client config
+[youtube:search] query "PowerShell network commands Test-NetConnection firewall" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell network commands Test-NetConnection firewall: Downloading 0 items
+[download] Finished downloading playlist: PowerShell network commands Test-NetConnection firewall
+[08:51:36] [INFO] [15/25] دانلود ویدیو (اسکریپت نویسی `.ps1`، رفع خطای ExecutionPolicy، ساخت تسک خودکار هنگام روشن شدن لپ تاپ و مدیریت سرور از راه دور)...
+[youtube:search] Extracting URL: ytsearch1:PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial
+[download] Downloading playlist: PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial
+[youtube:search] query "PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial": Downloading web client config
+[youtube:search] query "PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial: Downloading 0 items
+[download] Finished downloading playlist: PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial
+[youtube:search] Extracting URL: ytsearch2:PowerShell script execution policy scheduled tasks tutorial
+[download] Downloading playlist: PowerShell script execution policy scheduled tasks tutorial
+[youtube:search] query "PowerShell script execution policy scheduled tasks tutorial": Downloading web client config
+[youtube:search] query "PowerShell script execution policy scheduled tasks tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell script execution policy scheduled tasks tutorial: Downloading 0 items
+[download] Finished downloading playlist: PowerShell script execution policy scheduled tasks tutorial
+[08:51:47] [INFO] [16/25] دانلود ویدیو (وب سرور چطور کار می کند؟ چرخه درخواست HTTP، مفهوم پورت ها و بالا آوردن سایت پایتون، Node.js یا React روی لپ تاپ)...
+[youtube:search] Extracting URL: ytsearch1:How web servers work HTTP ports localhost Node Python server explained
+[download] Downloading playlist: How web servers work HTTP ports localhost Node Python server explained
+[youtube:search] query "How web servers work HTTP ports localhost Node Python server explained": Downloading web client config
+[youtube:search] query "How web servers work HTTP ports localhost Node Python server explained" page 1: Downloading API JSON
+[youtube:search] Playlist How web servers work HTTP ports localhost Node Python server explained: Downloading 0 items
+[download] Finished downloading playlist: How web servers work HTTP ports localhost Node Python server explained
+[youtube:search] Extracting URL: ytsearch2:How a web server works HTTP ports localhost tutorial
+[download] Downloading playlist: How a web server works HTTP ports localhost tutorial
+[youtube:search] query "How a web server works HTTP ports localhost tutorial": Downloading web client config
+[youtube:search] query "How a web server works HTTP ports localhost tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist How a web server works HTTP ports localhost tutorial: Downloading 0 items
+[download] Finished downloading playlist: How a web server works HTTP ports localhost tutorial
+[08:51:59] [INFO] [17/25] دانلود ویدیو (نصب وب سرورهای صنعتی Nginx و Caddy روی لپ تاپ ویندوزی و مفهوم حیاتی Reverse Proxy (پروکسی معکوس))...
+[youtube:search] Extracting URL: ytsearch1:Caddy Nginx reverse proxy tutorial Windows web server setup
+[download] Downloading playlist: Caddy Nginx reverse proxy tutorial Windows web server setup
+[youtube:search] query "Caddy Nginx reverse proxy tutorial Windows web server setup": Downloading web client config
+[youtube:search] query "Caddy Nginx reverse proxy tutorial Windows web server setup" page 1: Downloading API JSON
+[youtube:search] Playlist Caddy Nginx reverse proxy tutorial Windows web server setup: Downloading 0 items
+[download] Finished downloading playlist: Caddy Nginx reverse proxy tutorial Windows web server setup
+[youtube:search] Extracting URL: ytsearch2:Nginx vs Caddy reverse proxy explained tutorial
+[download] Downloading playlist: Nginx vs Caddy reverse proxy explained tutorial
+[youtube:search] query "Nginx vs Caddy reverse proxy explained tutorial": Downloading web client config
+[youtube:search] query "Nginx vs Caddy reverse proxy explained tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Nginx vs Caddy reverse proxy explained tutorial: Downloading 0 items
+[download] Finished downloading playlist: Nginx vs Caddy reverse proxy explained tutorial
+[08:52:13] [INFO] [18/25] دانلود ویدیو (چالش بزرگ اینترنت خانگی و سیم کارت (CGNAT)، تنظیم Port Forwarding در مودم و دلایل بسته بودن پورت های ورودی)...
+[youtube:search] Extracting URL: ytsearch1:Port forwarding CGNAT explained hosting server at home
+[download] Downloading playlist: Port forwarding CGNAT explained hosting server at home
+[youtube:search] query "Port forwarding CGNAT explained hosting server at home": Downloading web client config
+[youtube:search] query "Port forwarding CGNAT explained hosting server at home" page 1: Downloading API JSON
+[youtube:search] Playlist Port forwarding CGNAT explained hosting server at home: Downloading 0 items
+[download] Finished downloading playlist: Port forwarding CGNAT explained hosting server at home
+[youtube:search] Extracting URL: ytsearch2:CGNAT vs Port Forwarding home web server explained
+[download] Downloading playlist: CGNAT vs Port Forwarding home web server explained
+[youtube:search] query "CGNAT vs Port Forwarding home web server explained": Downloading web client config
+[youtube:search] query "CGNAT vs Port Forwarding home web server explained" page 1: Downloading API JSON
+[youtube:search] Playlist CGNAT vs Port Forwarding home web server explained: Downloading 0 items
+[download] Finished downloading playlist: CGNAT vs Port Forwarding home web server explained
+[08:52:26] [INFO] [19/25] دانلود ویدیو (آنلاین کردن سایت روی لپ تاپ شخصی بدون آی پی ثابت و بدون دست زدن به مودم با Cloudflare Tunnel، Ngrok و Rathole)...
+[youtube:search] Extracting URL: ytsearch1:Cloudflare Tunnel cloudflared host website from home laptop without port forwarding
+[download] Downloading playlist: Cloudflare Tunnel cloudflared host website from home laptop without port forwarding
+[youtube:search] query "Cloudflare Tunnel cloudflared host website from home laptop without port forwarding": Downloading web client config
+[youtube:search] query "Cloudflare Tunnel cloudflared host website from home laptop without port forwarding" page 1: Downloading API JSON
+[youtube:search] Playlist Cloudflare Tunnel cloudflared host website from home laptop without port forwarding: Downloading 0 items
+[download] Finished downloading playlist: Cloudflare Tunnel cloudflared host website from home laptop without port forwarding
+[youtube:search] Extracting URL: ytsearch2:Cloudflare Tunnel tutorial expose localhost to internet
+[download] Downloading playlist: Cloudflare Tunnel tutorial expose localhost to internet
+[youtube:search] query "Cloudflare Tunnel tutorial expose localhost to internet": Downloading web client config
+[youtube:search] query "Cloudflare Tunnel tutorial expose localhost to internet" page 1: Downloading API JSON
+[youtube:search] Playlist Cloudflare Tunnel tutorial expose localhost to internet: Downloading 0 items
+[download] Finished downloading playlist: Cloudflare Tunnel tutorial expose localhost to internet
+[08:52:38] [INFO] [20/25] دانلود ویدیو (پایداری ۲۴ ساعته سایت روی لپ تاپ: تنظیمات عدم خوابیدن با بستن در لپ تاپ، ری استارت خودکار با PM2/NSSM و امنیت)...
+[youtube:search] Extracting URL: ytsearch1:PM2 process manager Node Python Windows service NSSM keep server running
+[download] Downloading playlist: PM2 process manager Node Python Windows service NSSM keep server running
+[youtube:search] query "PM2 process manager Node Python Windows service NSSM keep server running": Downloading web client config
+[youtube:search] query "PM2 process manager Node Python Windows service NSSM keep server running" page 1: Downloading API JSON
+[youtube:search] Playlist PM2 process manager Node Python Windows service NSSM keep server running: Downloading 0 items
+[download] Finished downloading playlist: PM2 process manager Node Python Windows service NSSM keep server running
+[youtube:search] Extracting URL: ytsearch2:PM2 tutorial process manager keep app running
+[download] Downloading playlist: PM2 tutorial process manager keep app running
+[youtube:search] query "PM2 tutorial process manager keep app running": Downloading web client config
+[youtube:search] query "PM2 tutorial process manager keep app running" page 1: Downloading API JSON
+[youtube:search] Playlist PM2 tutorial process manager keep app running: Downloading 0 items
+[download] Finished downloading playlist: PM2 tutorial process manager keep app running
+[08:52:51] [INFO] [21/25] دانلود ویدیو (همه چیز درباره سرورهای اجاره ای (VPS): نحوه کارکرد، انتخاب مشخصات، اتصال از پاورشل لپ تاپ با SSH و کلید رمزنگاری Ed25519)...
+[youtube:search] Extracting URL: ytsearch1:VPS server setup tutorial SSH key authentication PowerShell Ubuntu
+[download] Downloading playlist: VPS server setup tutorial SSH key authentication PowerShell Ubuntu
+[youtube:search] query "VPS server setup tutorial SSH key authentication PowerShell Ubuntu": Downloading web client config
+[youtube:search] query "VPS server setup tutorial SSH key authentication PowerShell Ubuntu" page 1: Downloading API JSON
+[youtube:search] Playlist VPS server setup tutorial SSH key authentication PowerShell Ubuntu: Downloading 0 items
+[download] Finished downloading playlist: VPS server setup tutorial SSH key authentication PowerShell Ubuntu
+[youtube:search] Extracting URL: ytsearch2:How to set up a Linux VPS SSH keys tutorial
+[download] Downloading playlist: How to set up a Linux VPS SSH keys tutorial
+[youtube:search] query "How to set up a Linux VPS SSH keys tutorial": Downloading web client config
+[youtube:search] query "How to set up a Linux VPS SSH keys tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist How to set up a Linux VPS SSH keys tutorial: Downloading 0 items
+[download] Finished downloading playlist: How to set up a Linux VPS SSH keys tutorial
+[08:53:03] [INFO] [22/25] دانلود ویدیو (تسلط بر دستورات لینوکس سرور برای کاربران ویندوز: معادل های CMD/PowerShell، مجوزها (`chmod`)، سرویس های `systemd` و فایروال `ufw`)...
+[youtube:search] Extracting URL: ytsearch1:Linux server administration tutorial for beginners commands ssh ufw systemd
+[download] Downloading playlist: Linux server administration tutorial for beginners commands ssh ufw systemd
+[youtube:search] query "Linux server administration tutorial for beginners commands ssh ufw systemd": Downloading web client config
+[youtube:search] query "Linux server administration tutorial for beginners commands ssh ufw systemd" page 1: Downloading API JSON
+[youtube:search] Playlist Linux server administration tutorial for beginners commands ssh ufw systemd: Downloading 0 items
+[download] Finished downloading playlist: Linux server administration tutorial for beginners commands ssh ufw systemd
+[youtube:search] Extracting URL: ytsearch2:Linux server commands beginner guide ubuntu
+[download] Downloading playlist: Linux server commands beginner guide ubuntu
+[youtube:search] query "Linux server commands beginner guide ubuntu": Downloading web client config
+[youtube:search] query "Linux server commands beginner guide ubuntu" page 1: Downloading API JSON
+[youtube:search] Playlist Linux server commands beginner guide ubuntu: Downloading 0 items
+[download] Finished downloading playlist: Linux server commands beginner guide ubuntu
+[08:53:16] [INFO] [23/25] دانلود ویدیو (کالبدشکافی دامنه و DNS: نحوه اتصال نام دامنه (مثلاً mysite.com) به سرور اجاره ای یا لپ تاپ (رکوردهای A، CNAME، NS و کلودفلر))...
+[youtube:search] Extracting URL: ytsearch1:DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare
+[download] Downloading playlist: DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare
+[youtube:search] query "DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare": Downloading web client config
+[youtube:search] query "DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare" page 1: Downloading API JSON
+[youtube:search] Playlist DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare: Downloading 0 items
+[download] Finished downloading playlist: DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare
+[youtube:search] Extracting URL: ytsearch2:How DNS works A record CNAME connect domain to server
+[download] Downloading playlist: How DNS works A record CNAME connect domain to server
+[youtube:search] query "How DNS works A record CNAME connect domain to server": Downloading web client config
+[youtube:search] query "How DNS works A record CNAME connect domain to server" page 1: Downloading API JSON
+[youtube:search] Playlist How DNS works A record CNAME connect domain to server: Downloading 0 items
+[download] Finished downloading playlist: How DNS works A record CNAME connect domain to server
+[08:53:29] [INFO] [24/25] دانلود ویدیو (راه اندازی نهایی سایت روی سرور اجاره ای با Nginx و Caddy به همراه دریافت خودکار و رایگان گواهی امنیتی SSL/HTTPS (قفل سبز))...
+[youtube:search] Extracting URL: ytsearch1:Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy
+[download] Downloading playlist: Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy
+[youtube:search] query "Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy": Downloading web client config
+[youtube:search] query "Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy" page 1: Downloading API JSON
+[youtube:search] Playlist Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy: Downloading 0 items
+[download] Finished downloading playlist: Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy
+[youtube:search] Extracting URL: ytsearch2:Nginx Let's Encrypt Certbot SSL Ubuntu tutorial
+[download] Downloading playlist: Nginx Let's Encrypt Certbot SSL Ubuntu tutorial
+[youtube:search] query "Nginx Let's Encrypt Certbot SSL Ubuntu tutorial": Downloading web client config
+[youtube:search] query "Nginx Let's Encrypt Certbot SSL Ubuntu tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Nginx Let's Encrypt Certbot SSL Ubuntu tutorial: Downloading 0 items
+[download] Finished downloading playlist: Nginx Let's Encrypt Certbot SSL Ubuntu tutorial
+[08:53:42] [INFO] [25/25] دانلود ویدیو (استقرار مدرن با Docker Compose، سرویس دهی دائمی با systemd/PM2، بکاپ گیری خودکار و چک لیست طلایی عیب یابی سایت)...
+[youtube:search] Extracting URL: ytsearch1:Docker Compose production deployment tutorial VPS systemd PM2 backup
+[download] Downloading playlist: Docker Compose production deployment tutorial VPS systemd PM2 backup
+[youtube:search] query "Docker Compose production deployment tutorial VPS systemd PM2 backup": Downloading web client config
+[youtube:search] query "Docker Compose production deployment tutorial VPS systemd PM2 backup" page 1: Downloading API JSON
+[youtube:search] Playlist Docker Compose production deployment tutorial VPS systemd PM2 backup: Downloading 0 items
+[download] Finished downloading playlist: Docker Compose production deployment tutorial VPS systemd PM2 backup
+[youtube:search] Extracting URL: ytsearch2:Docker Compose deploy web application VPS tutorial
+[download] Downloading playlist: Docker Compose deploy web application VPS tutorial
+[youtube:search] query "Docker Compose deploy web application VPS tutorial": Downloading web client config
+[youtube:search] query "Docker Compose deploy web application VPS tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Docker Compose deploy web application VPS tutorial: Downloading 0 items
+[download] Finished downloading playlist: Docker Compose deploy web application VPS tutorial
+
+================================================================================
+[08:53:54] [INFO] گام ۴/۴ (۱۰۰٪ آفلاین پس از اتمام دانلودها): ادغام استودیویی صوت، تست ۱۶ نقطه ای و ساخت جزوات «چرا و چطور؟»...
+================================================================================
+[08:54:59] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_01/video_01_dubbed_fa.wav
+[08:55:55] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_02/video_02_dubbed_fa.wav
+[08:56:46] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_03/video_03_dubbed_fa.wav
+[08:57:54] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_04/video_04_dubbed_fa.wav
+[08:58:40] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_05/video_05_dubbed_fa.wav
+[08:59:55] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_01/video_01_dubbed_fa.wav
+[09:00:43] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_02/video_02_dubbed_fa.wav
+[09:01:32] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_03/video_03_dubbed_fa.wav
+[09:02:37] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_04/video_04_dubbed_fa.wav
+[09:03:20] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_05/video_05_dubbed_fa.wav
+[09:04:20] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_01/video_01_dubbed_fa.wav
+[09:05:02] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_02/video_02_dubbed_fa.wav
+[09:05:38] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_03/video_03_dubbed_fa.wav
+[09:06:21] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_04/video_04_dubbed_fa.wav
+[09:07:01] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_05/video_05_dubbed_fa.wav
+[09:07:58] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_01/video_01_dubbed_fa.wav
+[09:08:42] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_02/video_02_dubbed_fa.wav
+[09:09:26] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_03/video_03_dubbed_fa.wav
+[09:10:12] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_04/video_04_dubbed_fa.wav
+[09:10:52] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_05/video_05_dubbed_fa.wav
+[09:11:49] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_01/video_01_dubbed_fa.wav
+[09:12:33] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_02/video_02_dubbed_fa.wav
+[09:13:20] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_03/video_03_dubbed_fa.wav
+[09:14:08] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_04/video_04_dubbed_fa.wav
+[09:15:10] [OK]   ✓ ✓ فایل صوتی دوبله یکپارچه آماده شد: ready/video_05/video_05_dubbed_fa.wav
+[09:15:10] [OK]   ✓ دایره المعارف «چرا و چطور؟» و آزمایشگاه وب سرور لپ تاپ در 04_why_and_how_encyclopedia_fa ساخته شدند.
+[09:15:10] [OK]   ✓ تمامی مراحل آنلاین و آفلاین دوره لپ تاپ، CMD، PowerShell و هاستینگ سایت با موفقیت کامل انجام شد!
+
+================================================================================
+[DONE] Execution finished. Press Enter to close this window...

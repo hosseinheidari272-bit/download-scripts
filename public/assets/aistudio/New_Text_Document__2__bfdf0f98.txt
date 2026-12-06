@@ -1,0 +1,168 @@
+'Auto-Healer' is not recognized as an internal or external command,
+operable program or batch file.
+[1/2] در حال بررسی پیش نیازها...
+WARNING: Ignoring incompletely removed distribution ~t_dlp-2026.10.21.dist-info (C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted
+Requirement already satisfied: pip in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (26.3)
+Requirement already satisfied: edge-tts in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (7.3.1)
+Requirement already satisfied: requests in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (2.34.2)
+Requirement already satisfied: pypdf in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (6.21.4)
+Requirement already satisfied: imageio-ffmpeg in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (0.8.1)
+Requirement already satisfied: google-genai in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (2.34.0)
+Collecting google-genai
+  Downloading google_genai-3.0.0-py3-none-any.whl.metadata (60 kB)
+Requirement already satisfied: aiohttp<4.0.0,>=3.8.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from edge-tts) (3.14.0)
+Requirement already satisfied: certifi>=2023.11.17 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from edge-tts) (2026.5.20)
+Requirement already satisfied: tabulate<1.0.0,>=0.4.4 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from edge-tts) (0.10.0)
+Requirement already satisfied: typing-extensions<5.0.0,>=4.1.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from edge-tts) (4.15.0)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (2.6.2)
+Requirement already satisfied: aiosignal>=1.4.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (1.4.0)
+Requirement already satisfied: attrs>=17.3.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (26.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (6.7.1)
+Requirement already satisfied: propcache>=0.2.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (0.5.2)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from aiohttp<4.0.0,>=3.8.0->edge-tts) (1.24.2)
+Requirement already satisfied: idna>=2.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from yarl<2.0,>=1.17.0->aiohttp<4.0.0,>=3.8.0->edge-tts) (3.11)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from requests) (3.4.4)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from requests) (2.6.2)
+Requirement already satisfied: anyio<5.0.0,>=4.8.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (4.13.0)
+Requirement already satisfied: google-auth<3.0.0,>=2.56.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-auth[requests]<3.0.0,>=2.56.0->google-genai) (2.61.0)
+Collecting httpx2<3.0.0,>=2.0.0 (from google-genai)
+  Downloading httpx2-2.16.0-py3-none-any.whl.metadata (10 kB)
+Requirement already satisfied: pydantic<3.0.0,>=2.12.5 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (2.13.4)
+Requirement already satisfied: tenacity<9.2.0,>=8.2.3 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (9.1.4)
+Requirement already satisfied: websockets<18.0,>=13.0.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (16.1.1)
+Requirement already satisfied: distro<2,>=1.7.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (1.9.0)
+Requirement already satisfied: sniffio in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-genai) (1.3.1)
+Requirement already satisfied: pyasn1-modules>=0.2.1 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai) (0.4.2)
+Requirement already satisfied: cryptography>=41.0.5 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai) (50.0.2)
+Collecting httpcore2==2.16.0 (from httpx2<3.0.0,>=2.0.0->google-genai)
+  Downloading httpcore2-2.16.0-py3-none-any.whl.metadata (27 kB)
+Collecting idna>=2.0 (from yarl<2.0,>=1.17.0->aiohttp<4.0.0,>=3.8.0->edge-tts)
+  Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting truststore>=0.10 (from httpx2<3.0.0,>=2.0.0->google-genai)
+  Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: h11>=0.16 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from httpcore2==2.16.0->httpx2<3.0.0,>=2.0.0->google-genai) (0.16.0)
+Requirement already satisfied: annotated-types>=0.6.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pydantic<3.0.0,>=2.12.5->google-genai) (0.7.0)
+Requirement already satisfied: pydantic-core==2.46.4 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pydantic<3.0.0,>=2.12.5->google-genai) (2.46.4)
+Requirement already satisfied: typing-inspection>=0.4.2 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pydantic<3.0.0,>=2.12.5->google-genai) (0.4.2)
+Requirement already satisfied: cffi>=2.0.0 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from cryptography>=41.0.5->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai) (2.1.1)
+Requirement already satisfied: pycparser in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from cffi>=2.0.0->cryptography>=41.0.5->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai) (3.11)
+Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages (from pyasn1-modules>=0.2.1->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai) (0.6.4)
+Downloading google_genai-3.0.0-py3-none-any.whl (1.3 MB)
+   ------- -------------------------------- 0.3/1.3 MB ? eta -:--:--
+WARNING: Connection interrupted while downloading.
+WARNING: Attempting to resume incomplete download (262 kB/1.3 MB, attempt 1)
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='files.pythonhosted.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions")': /packages/b5/fd/9f4050322c8e024fd7af77f67af97db858725e35988e0c61b31c1de4a4d0/google_genai-3.0.0-py3-none-any.whl
+Resuming download google_genai-3.0.0-py3-none-any.whl (262 kB/1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 532.3 kB/s  0:00:02
+Downloading httpx2-2.16.0-py3-none-any.whl (97 kB)
+Downloading httpcore2-2.16.0-py3-none-any.whl (85 kB)
+Using cached idna-3.20-py3-none-any.whl (69 kB)
+Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+WARNING: Ignoring incompletely removed distribution ~t_dlp-2026.10.21.dist-info (C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted
+Installing collected packages: truststore, idna, httpcore2, httpx2, google-genai
+  Attempting uninstall: idna
+    Found existing installation: idna 3.11
+    Uninstalling idna-3.11:
+      Successfully uninstalled idna-3.11
+  Attempting uninstall: google-genai
+    Found existing installation: google-genai 2.34.0
+    Uninstalling google-genai-2.34.0:
+      Successfully uninstalled google-genai-2.34.0
+WARNING: Ignoring incompletely removed distribution ~t_dlp-2026.10.21.dist-info (C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted
+Successfully installed google-genai-3.0.0 httpcore2-2.16.0 httpx2-2.16.0 idna-3.20 truststore-0.10.5
+[2/2] اجرای بازرسی ۵۰ نقطه ای و ترمیم خودکار...
+
+================================================================================
+   سیستم جامع بازرسی ۵۰ نقطه‌ای و ترمیم خودکار دوبله فارسی دوره‌ها
+   (50-Point QA Auditor & Automated Redubbing Engine)
+================================================================================
+
+مسیر پروژه شناسایی‌شده: D:\ai_project
+در صورت تمایل مسیر دیگری را وارد کنید [Enter=D:\ai_project]:
+[09:58:38] [OK] تعداد 57 درس آماده برای بازرسی هوشمند کشف شدند.
+--------------------------------------------------------------------------------
+
+[09:58:38] [INFO] [1/57] در حال بازرسی وضعیت درس: video_01...
+[09:58:39] [INFO] شروع بازرسی هوشمند video_01 (مدت: 260.2 دقیقه | 120 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[09:58:53] [OK] ✓ درس video_01 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[09:58:53] [INFO] [2/57] در حال بازرسی وضعیت درس: video_02...
+[09:58:53] [INFO] شروع بازرسی هوشمند video_02 (مدت: 21.1 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[09:58:58] [WARN] ⚠ درس video_02 دارای 6 نقطه معیوب بود:
+     ↳ نقطه زمانی 223.2s: زیرنویس قطعه #50 ترجمه‌نشده یا خراب است: 'در واقع Foundation Model هستند، اما همه ...'
+     ↳ نقطه زمانی 793.4s: زیرنویس قطعه #173 ترجمه‌نشده یا خراب است: 'Q&A یا خلاصه‌سازی (summarization) یا obj...'
+     ↳ نقطه زمانی 917.4s: زیرنویس قطعه #201 ترجمه‌نشده یا خراب است: 'و به این می‌گیم model as a service....'
+     ↳ نقطه زمانی 942.2s: زیرنویس قطعه #205 ترجمه‌نشده یا خراب است: 'مثل accuracy، fluency، coherence و چیزای...'
+     ↳ نقطه زمانی 1091.0s: زیرنویس قطعه #235 ترجمه‌نشده یا خراب است: 'ابزارهای vector database مثل Azure AI Se...'
+[09:58:58] [WARN] ⚠ درس video_02 دارای نقص بود؛ شروع دوبله مجدد کامل و اصلاح فایل‌ها در video_02...
+[09:58:59] [INFO] اعتبارسنجی و ترجمه مجدد خطوط زیرنویس برای video_02...
+Traceback (most recent call last):
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 803, in <module>
+    main_audit_and_heal_flow()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 775, in main_audit_and_heal_flow
+    success = redub_defective_lesson_from_scratch(vid_id, phase_dir, vid_folder, wav_p, fa_p, en_p, translator)
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 608, in redub_defective_lesson_from_scratch
+    clean_fa = translator.translate_text(c.text)
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 249, in translate_text
+    with urllib.request.urlopen(req, timeout=12) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1499, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+^CTerminate batch job (Y/N)?

@@ -1,0 +1,735 @@
+============================================================================
+   Laptop Mastery, CMD (cd), PowerShell & Online Web Hosting Pipeline
+   (Personal Laptop Server + Rented VPS + First-Principles Why/How Q&A)
+   Target Directory: D:\laptop_hosting_project
+============================================================================
+
+[1/2] Checking Python and required packages (edge-tts, yt-dlp, rich, requests)...
+[2/2] Launching D:\laptop_hosting_project\laptop_admin_and_web_hosting_master_pipeline.py ...
+============================================================================
+
+[10:26:44] [OK]   ✓ دایره المعارف «چرا و چطور؟» و آزمایشگاه وب سرور لپ تاپ در 04_why_and_how_encyclopedia_fa ساخته شدند.
+================================================================================
+   دوره جامع کار با لپ تاپ، CMD (cd)، PowerShell و آنلاین کردن سایت (D:\laptop_hosting_project)
+================================================================================
+  [1] حالت تست سریع (نمونه ۱۲ ثانیه ای ویدیوها + ۸ خط دوبله ۱۲ هسته ای + ساخت کامل جزوات چرا و چطور)
+  [2] اجرای کامل دوره (ترجمه -> تولید ۱۲ صوت همزمان -> دانلود ۲۵ ویدیو -> ادغام آفلاین و آزمایشگاه ها)
+  [3] فقط ساخت آفلاین دایره المعارف فارسی «چرا و چطور؟» و آزمایشگاه وب سرور لپ تاپ (بدون اینترنت)
+  [4] پاکسازی فایل های تست (حذف فایل های موقت تست گزینه ۱)
+  [5] بازبینی هوشمند ۵۰/۱۰۰/۱۵۰ قطعه ۱۰ ثانیه ای با ۳ کلید و ترمیم خودکار دوبله کنار ویدیوها
+  [6] دانلود فقط ویدیوهای باقیمانده دوره (بررسی خودکار و دانلود فایل های mp4 بدون دست زدن به صوت و زیرنویس)
+  [7] دانلود پکیج ها و مخازن آفلاین هاستینگ (Wheels پایتون، Caddy، Cloudflared در 00_Vault)
+--------------------------------------------------------------------------------
+لطفاً شماره گزینه (1 تا 7) را وارد کنید [پیش فرض=2]: 6
+[10:26:46] [INFO] بررسی و دانلود ویدیوهای باقیمانده ۲۵ جلسه دوره بدون دست زدن به صوت و زیرنویس...
+[10:26:46] [INFO] [1/25] دانلود ویدیوی شناخت عمیق سخت افزار لپ تاپ های مختلف، بایوس/UEFI، مجازی سازی پردازنده و مدیریت درایورها...
+[youtube:search] Extracting URL: ytsearch5:UEFI vs BIOS laptop hardware architecture virtualization explained
+[download] Downloading playlist: UEFI vs BIOS laptop hardware architecture virtualization explained
+[youtube:search] query "UEFI vs BIOS laptop hardware architecture virtualization explained": Downloading web client config
+[youtube:search] query "UEFI vs BIOS laptop hardware architecture virtualization explained" page 1: Downloading API JSON
+[youtube:search] Playlist UEFI vs BIOS laptop hardware architecture virtualization explained: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=IQsQE_iCUyg
+[youtube] IQsQE_iCUyg: Downloading webpage
+[youtube] IQsQE_iCUyg: Downloading android player API JSON
+[info] IQsQE_iCUyg: Downloading subtitles: en
+[info] IQsQE_iCUyg: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.en.vtt
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=fGP6VHxqkIM
+[youtube] fGP6VHxqkIM: Downloading webpage
+[youtube] fGP6VHxqkIM: Downloading android player API JSON
+[info] fGP6VHxqkIM: Downloading subtitles: en-orig, en
+[info] fGP6VHxqkIM: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   13.18KiB in 00:00:00 at 42.84KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.en.vtt
+[download] 100% of   13.18KiB in 00:00:00 at 27.65KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01\video_01.mp4
+[download] 100% of   11.15MiB in 00:00:09 at 1.12MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:27:10] [OK]   ✓ [1/25] ویدیوی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_01 با موفقیت دانلود شد.
+[10:27:10] [INFO] [2/25] دانلود ویدیوی کالبدشکافی فایل سیستم ویندوز (NTFS)، ساختار درایوها، مسیرهای مطلق و نسبی و متغیر حیاتی PATH...
+[youtube:search] Extracting URL: ytsearch5:Windows File System Paths Environment Variables PATH explained
+[download] Downloading playlist: Windows File System Paths Environment Variables PATH explained
+[youtube:search] query "Windows File System Paths Environment Variables PATH explained": Downloading web client config
+[youtube:search] query "Windows File System Paths Environment Variables PATH explained" page 1: Downloading API JSON
+[youtube:search] Playlist Windows File System Paths Environment Variables PATH explained: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=G8gSozyMfKA
+[youtube] G8gSozyMfKA: Downloading webpage
+[youtube] G8gSozyMfKA: Downloading android player API JSON
+[info] G8gSozyMfKA: Downloading subtitles: en, en-ar, en-zh-CN, en-en, en-orig, en-pt-BR
+[info] G8gSozyMfKA: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en.vtt
+[download] 100% of    1.87KiB in 00:00:00 at 6.02KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en-ar.vtt
+ERROR: Unable to download video subtitles for 'en-ar': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=bd65z5VZ7L4
+[youtube] bd65z5VZ7L4: Downloading webpage
+[youtube] bd65z5VZ7L4: Downloading android player API JSON
+[info] bd65z5VZ7L4: Downloading subtitles: en-orig, en
+[info] bd65z5VZ7L4: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   20.66KiB in 00:00:00 at 52.79KiB/s
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.en.vtt
+[download] 100% of   20.66KiB in 00:00:00 at 65.77KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02\video_02.mp4
+[download] 100% of   19.56MiB in 00:00:14 at 1.38MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:27:36] [OK]   ✓ [2/25] ویدیوی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_02 با موفقیت دانلود شد.
+[10:27:36] [INFO] [3/25] دانلود ویدیوی مدیریت پردازش ها (PID)، سرویس های پس زمینه ویندوز (Services)، تسک منیجر و عیب یابی مصرف منابع...
+[youtube:search] Extracting URL: ytsearch5:Windows Processes Services Task Manager Resource Monitor explained
+[download] Downloading playlist: Windows Processes Services Task Manager Resource Monitor explained
+[youtube:search] query "Windows Processes Services Task Manager Resource Monitor explained": Downloading web client config
+[youtube:search] query "Windows Processes Services Task Manager Resource Monitor explained" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Processes Services Task Manager Resource Monitor explained: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=WQfRlSmRRzo
+[youtube] WQfRlSmRRzo: Downloading webpage
+[youtube] WQfRlSmRRzo: Downloading android player API JSON
+[info] WQfRlSmRRzo: Downloading subtitles: en-US, en-af, en-ar, en-hy, en-bn, en-yue, en-zh, en-zh-Hans, en-cs, en-da, en-nl, en-orig, en, en-en-US, en-et, en-fil, en-fr, en-fr-FR, en-de, en-de-DE, en-el, en-ht, en-ha, en-haw, en-iw, en-hi, en-id, en-ga, en-it, en-ja, en-ko, en-la, en-lt, en-mk, en-ms, en-mt, en-mn, en-no, en-fa, en-pl, en-pt, en-pt-BR, en-pa, en-ro, en-ru, en-sm, en-sa, en-sr, en-scn, en-sk, en-sl, en-so, en-es, en-es-US, en-su, en-sw, en-sv, en-th, en-tn, en-tr, en-uk, en-vi, en-cy, en-yi, en-yo, en-zu
+[info] WQfRlSmRRzo: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-US.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-US.vtt
+[download] 100% of   14.89KiB in 00:00:00 at 28.70KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-af.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-af.vtt
+[download] 100% of   13.16KiB in 00:00:01 at 9.46KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-ar.vtt
+ERROR: Unable to download video subtitles for 'en-ar': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=hL8eAzJz0cw
+[youtube] hL8eAzJz0cw: Downloading webpage
+[youtube] hL8eAzJz0cw: Downloading android player API JSON
+[info] hL8eAzJz0cw: Downloading subtitles: en, en-en, en-orig
+[info] hL8eAzJz0cw: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en.vtt
+[download] 100% of   30.80KiB in 00:00:00 at 60.64KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-en.vtt
+[download] 100% of   30.80KiB in 00:00:00 at 63.80KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   34.25KiB in 00:00:00 at 96.32KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03\video_03.mp4
+[download] 100% of   46.07MiB in 00:00:32 at 1.41MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:28:39] [OK]   ✓ [3/25] ویدیوی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_03 با موفقیت دانلود شد.
+[10:28:39] [INFO] [4/25] دانلود ویدیوی مبانی شبکه در لپ تاپ: تفاوت 127.0.0.1 (لوکال هاست)، 0.0.0.0، آی پی خصوصی مودم و آی پی عمومی اینترنت...
+[youtube:search] Extracting URL: ytsearch5:127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained
+[download] Downloading playlist: 127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained
+[youtube:search] query "127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained": Downloading web client config
+[youtube:search] query "127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained" page 1: Downloading API JSON
+[youtube:search] Playlist 127.0.0.1 vs 0.0.0.0 localhost private vs public IP NAT explained: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=QwpG3bmZvkA
+[youtube] QwpG3bmZvkA: Downloading webpage
+[youtube] QwpG3bmZvkA: Downloading android player API JSON
+[info] QwpG3bmZvkA: Downloading subtitles: en-orig, en
+[info] QwpG3bmZvkA: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04\video_04.en-orig.vtt
+[download] 100% of    5.66KiB in 00:00:00 at 18.01KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04\video_04.en.vtt
+[download] 100% of    5.66KiB in 00:00:00 at 13.32KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04\video_04.mp4
+[download] 100% of    6.00MiB in 00:00:06 at 877.62KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:28:56] [OK]   ✓ [4/25] ویدیوی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_04 با موفقیت دانلود شد.
+[10:28:56] [INFO] [5/25] دانلود ویدیوی نصب و مدیریت حرفه ای ابزارها در هر لپ تاپ با Winget، تنظیم Windows Terminal، گیت و کلاینت OpenSSH...
+[youtube:search] Extracting URL: ytsearch5:Windows Terminal Winget OpenSSH setup developer guide
+[download] Downloading playlist: Windows Terminal Winget OpenSSH setup developer guide
+[youtube:search] query "Windows Terminal Winget OpenSSH setup developer guide": Downloading web client config
+[youtube:search] query "Windows Terminal Winget OpenSSH setup developer guide" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Terminal Winget OpenSSH setup developer guide: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=AK2JE2YsKto
+[youtube] AK2JE2YsKto: Downloading webpage
+[youtube] AK2JE2YsKto: Downloading android player API JSON
+[info] AK2JE2YsKto: Downloading subtitles: en-orig, en
+[info] AK2JE2YsKto: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   33.86KiB in 00:00:00 at 69.41KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05\video_05.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05\video_05.en.vtt
+[download] 100% of   33.86KiB in 00:00:00 at 70.95KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05\video_05.mp4
+[download] 100% of   27.13MiB in 00:00:22 at 1.22MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:29:28] [OK]   ✓ [5/25] ویدیوی Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems/video_05 با موفقیت دانلود شد.
+[10:29:28] [INFO] [6/25] دانلود ویدیوی تسلط کامل بر دستور cd و حرکت بین پوشه ها و درایوها در CMD (حل مشکل تغییر درایو با cd /d و فاصله در نام پوشه ها)...
+[youtube:search] Extracting URL: ytsearch5:Windows CMD command prompt cd command change directory drive tutorial
+[download] Downloading playlist: Windows CMD command prompt cd command change directory drive tutorial
+[youtube:search] query "Windows CMD command prompt cd command change directory drive tutorial": Downloading web client config
+[youtube:search] query "Windows CMD command prompt cd command change directory drive tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD command prompt cd command change directory drive tutorial: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=BfXh11ryBJg
+[youtube] BfXh11ryBJg: Downloading webpage
+[youtube] BfXh11ryBJg: Downloading android player API JSON
+[info] BfXh11ryBJg: Downloading subtitles: en-orig, en
+[info] BfXh11ryBJg: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01\video_01.en-orig.vtt
+[download] 100% of    3.46KiB in 00:00:00 at 6.36KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01\video_01.en.vtt
+[download] 100% of    3.46KiB in 00:00:00 at 6.68KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01\video_01.mp4
+[download] 100% of    3.30MiB in 00:00:04 at 785.91KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:29:42] [OK]   ✓ [6/25] ویدیوی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_01 با موفقیت دانلود شد.
+[10:29:42] [INFO] [7/25] دانلود ویدیوی مدیریت فایل ها و پوشه ها در CMD: دستورات dir، ساخت و حذف پوشه، کپی فوق سریع با robocopy و تغییر نام...
+[youtube:search] Extracting URL: ytsearch5:Windows CMD file commands dir mkdir copy robocopy del tutorial
+[download] Downloading playlist: Windows CMD file commands dir mkdir copy robocopy del tutorial
+[youtube:search] query "Windows CMD file commands dir mkdir copy robocopy del tutorial": Downloading web client config
+[youtube:search] query "Windows CMD file commands dir mkdir copy robocopy del tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD file commands dir mkdir copy robocopy del tutorial: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=AxdfwZur4Ko
+[youtube] AxdfwZur4Ko: Downloading webpage
+[youtube] AxdfwZur4Ko: Downloading android player API JSON
+[info] AxdfwZur4Ko: Downloading subtitles: en
+[info] AxdfwZur4Ko: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.en.vtt
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9dRe7o749Dw
+[youtube] 9dRe7o749Dw: Downloading webpage
+[youtube] 9dRe7o749Dw: Downloading android player API JSON
+[info] 9dRe7o749Dw: Downloading subtitles: en-orig, en
+[info] 9dRe7o749Dw: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   12.30KiB in 00:00:00 at 34.34KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.en.vtt
+[download] 100% of   12.30KiB in 00:00:00 at 25.80KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02\video_02.mp4
+[download] 100% of   12.36MiB in 00:00:14 at 864.89KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:30:08] [OK]   ✓ [7/25] ویدیوی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_02 با موفقیت دانلود شد.
+[10:30:08] [INFO] [8/25] دانلود ویدیوی عیب یابی شبکه و پورت ها در CMD: دستورات ipconfig، ping، پیدا کردن برنامه اشغال کننده پورت با netstat و بستن آن با taskkill...
+[youtube:search] Extracting URL: ytsearch5:Windows CMD networking commands ipconfig ping tracert netstat taskkill
+[download] Downloading playlist: Windows CMD networking commands ipconfig ping tracert netstat taskkill
+[youtube:search] query "Windows CMD networking commands ipconfig ping tracert netstat taskkill": Downloading web client config
+[youtube:search] query "Windows CMD networking commands ipconfig ping tracert netstat taskkill" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD networking commands ipconfig ping tracert netstat taskkill: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=rurs7cdT5cc
+[youtube] rurs7cdT5cc: Downloading webpage
+[youtube] rurs7cdT5cc: Downloading android player API JSON
+[info] rurs7cdT5cc: Downloading subtitles: en-GB, en-orig, en, en-en-GB
+[info] rurs7cdT5cc: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-GB.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-GB.vtt
+[download] 100% of   21.68KiB in 00:00:00 at 66.89KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   21.77KiB in 00:00:00 at 69.35KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en.vtt
+[download] 100% of   21.77KiB in 00:00:00 at 39.16KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-en-GB.vtt
+ERROR: Unable to download video subtitles for 'en-en-GB': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Jfvg3CS1X3A
+[youtube] Jfvg3CS1X3A: Downloading webpage
+[youtube] Jfvg3CS1X3A: Downloading android player API JSON
+[info] Jfvg3CS1X3A: Downloading subtitles: en, en-en, en-orig
+[info] Jfvg3CS1X3A: Downloading 1 format(s): 18
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en.vtt
+[download] 100% of   18.89KiB in 00:00:00 at 35.03KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-en.vtt
+[download] 100% of   18.89KiB in 00:00:00 at 38.58KiB/s
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-orig.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   21.49KiB in 00:00:00 at 41.83KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03\video_03.mp4
+[download] 100% of   27.23MiB in 00:00:22 at 1.20MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:30:49] [OK]   ✓ [8/25] ویدیوی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_03 با موفقیت دانلود شد.
+[10:30:49] [INFO] [9/25] دانلود ویدیوی لوله کشی خروجی ها در CMD (`>`، `2>&1`، `|`)، عملگرهای شرطی (`&&`) و راز باگ بایت آفست فارسی پس از chcp 65001...
+[youtube:search] Extracting URL: ytsearch5:Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial
+[download] Downloading playlist: Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial
+[youtube:search] query "Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial": Downloading web client config
+[youtube:search] query "Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Windows CMD redirection pipes stdin stdout stderr 2>&1 tutorial: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=zMKacHGuIHI
+[youtube] zMKacHGuIHI: Downloading webpage
+[youtube] zMKacHGuIHI: Downloading android player API JSON
+[info] zMKacHGuIHI: Downloading subtitles: en-orig, en
+[info] zMKacHGuIHI: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04\video_04.en-orig.vtt
+[download] 100% of   26.30KiB in 00:00:00 at 49.96KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04\video_04.en.vtt
+[download] 100% of   26.30KiB in 00:00:00 at 83.85KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04\video_04.mp4
+[download] 100% of   21.77MiB in 00:00:20 at 1.07MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:31:19] [OK]   ✓ [9/25] ویدیوی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_04 با موفقیت دانلود شد.
+[10:31:19] [INFO] [10/25] دانلود ویدیوی نوشتن اسکریپت های حرفه ای `.bat`: متغیر `%~dp0`، شرط های `if exist`، حلقه ها و خودکارسازی کامل اجرای پروژه ها...
+[youtube:search] Extracting URL: ytsearch5:Windows Batch scripting tutorial variables if exist loops %~dp0
+[download] Downloading playlist: Windows Batch scripting tutorial variables if exist loops %~dp0
+[youtube:search] query "Windows Batch scripting tutorial variables if exist loops %~dp0": Downloading web client config
+[youtube:search] query "Windows Batch scripting tutorial variables if exist loops %~dp0" page 1: Downloading API JSON
+[youtube:search] Playlist Windows Batch scripting tutorial variables if exist loops %~dp0: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=iOU79v7nPbY
+[youtube] iOU79v7nPbY: Downloading webpage
+[youtube] iOU79v7nPbY: Downloading android player API JSON
+[info] iOU79v7nPbY: Downloading 1 format(s): 18
+[info] There are no subtitles for the requested languages
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_05\video_05.mp4
+[download] 100% of    2.96MiB in 00:00:05 at 555.04KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:31:32] [OK]   ✓ [10/25] ویدیوی Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting/video_05 با موفقیت دانلود شد.
+[10:31:32] [INFO] [11/25] دانلود ویدیوی آموزش جامع PowerShell از صفر: چرا مایکروسافت پاورشل را ساخت؟ تفاوت بنیادین لوله کشی آبجکت با متن و ساختار Verb-Noun...
+[youtube:search] Extracting URL: ytsearch5:PowerShell beginner tutorial full course object pipeline cmdlets
+[download] Downloading playlist: PowerShell beginner tutorial full course object pipeline cmdlets
+[youtube:search] query "PowerShell beginner tutorial full course object pipeline cmdlets": Downloading web client config
+[youtube:search] query "PowerShell beginner tutorial full course object pipeline cmdlets" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell beginner tutorial full course object pipeline cmdlets: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=f9oGAcJ9RNc
+[youtube] f9oGAcJ9RNc: Downloading webpage
+[youtube] f9oGAcJ9RNc: Downloading android player API JSON
+[info] f9oGAcJ9RNc: Downloading subtitles: en-orig, en
+[info] f9oGAcJ9RNc: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01\video_01.en-orig.vtt
+[download] 100% of    6.12KiB in 00:00:00 at 19.76KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01\video_01.en.vtt
+[download] 100% of    6.12KiB in 00:00:00 at 21.25KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01\video_01.mp4
+[download] 100% of    3.98MiB in 00:00:04 at 852.58KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:31:45] [OK]   ✓ [11/25] ویدیوی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_01 با موفقیت دانلود شد.
+[10:31:45] [INFO] [12/25] دانلود ویدیوی حرکت در پوشه ها، مدیریت فایل ها و درایوهای مجازی در پاورشل (`Get-ChildItem`، `New-Item`، `Env:` و `HKLM:`)...
+[youtube:search] Extracting URL: ytsearch5:PowerShell file management Set-Location Get-ChildItem New-Item providers
+[download] Downloading playlist: PowerShell file management Set-Location Get-ChildItem New-Item providers
+[youtube:search] query "PowerShell file management Set-Location Get-ChildItem New-Item providers": Downloading web client config
+[youtube:search] query "PowerShell file management Set-Location Get-ChildItem New-Item providers" page 1: Downloading API JSON
+[youtube:search] query "PowerShell file management Set-Location Get-ChildItem New-Item providers" page 2: Downloading API JSON
+[youtube:search] Playlist PowerShell file management Set-Location Get-ChildItem New-Item providers: Downloading 4 items of 4
+[download] Downloading item 1 of 4
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9vP5sbivpIk
+[youtube] 9vP5sbivpIk: Downloading webpage
+[youtube] 9vP5sbivpIk: Downloading android player API JSON
+[info] 9vP5sbivpIk: Downloading subtitles: en-orig, en
+[info] 9vP5sbivpIk: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   38.24KiB in 00:00:00 at 97.81KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02\video_02.en.vtt
+[download] 100% of   38.24KiB in 00:00:00 at 82.35KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02\video_02.mp4
+[download] 100% of   16.29MiB in 00:00:19 at 865.01KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:32:13] [OK]   ✓ [12/25] ویدیوی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_02 با موفقیت دانلود شد.
+[10:32:13] [INFO] [13/25] دانلود ویدیوی تسلط بر پایپ لاین پاورشل (`Where-Object`، `Select-Object`)، پردازش JSON و تست مستقیم سایت ها با `Invoke-WebRequest`...
+[youtube:search] Extracting URL: ytsearch5:PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial
+[download] Downloading playlist: PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial
+[youtube:search] query "PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial": Downloading web client config
+[youtube:search] query "PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell pipeline Where-Object Select-Object Invoke-RestMethod tutorial: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=a12c9plVAIo
+[youtube] a12c9plVAIo: Downloading webpage
+[youtube] a12c9plVAIo: Downloading android player API JSON
+[info] a12c9plVAIo: Downloading subtitles: en-orig, en
+[info] a12c9plVAIo: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03\video_03.en-orig.vtt
+[download] 100% of    1.23KiB in 00:00:00 at 2.31KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03\video_03.en.vtt
+[download] 100% of    1.23KiB in 00:00:00 at 4.32KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03\video_03.mp4
+[download] 100% of    4.91MiB in 00:00:05 at 931.81KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:32:26] [OK]   ✓ [13/25] ویدیوی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_03 با موفقیت دانلود شد.
+[10:32:26] [INFO] [14/25] دانلود ویدیوی مدیریت شبکه، تست باز بودن پورت ها (`Test-NetConnection`) و باز کردن پورت سایت در فایروال ویندوز با پاورشل...
+[youtube:search] Extracting URL: ytsearch5:PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules
+[download] Downloading playlist: PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules
+[youtube:search] query "PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules": Downloading web client config
+[youtube:search] query "PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell networking Test-NetConnection Get-NetTCPConnection firewall rules: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=lgginAiOEXo
+[youtube] lgginAiOEXo: Downloading webpage
+[youtube] lgginAiOEXo: Downloading android player API JSON
+[info] lgginAiOEXo: Downloading subtitles: en, en-orig
+[info] lgginAiOEXo: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en.vtt
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=gzUoiAQbX24
+[youtube] gzUoiAQbX24: Downloading webpage
+[youtube] gzUoiAQbX24: Downloading android player API JSON
+[info] gzUoiAQbX24: Downloading subtitles: en-US, en-nl, en-orig, en, en-en-US, en-fil, en-fr, en-fr-CA, en-fr-FR, en-de, en-de-DE, en-hi, en-id, en-it, en-pl, en-pt, en-pt-BR, en-pt-PT, en-es, en-es-MX, en-es-US
+[info] gzUoiAQbX24: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en-US.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en-US.vtt
+[download] 100% of   18.38KiB in 00:00:01 at 13.96KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en-nl.vtt
+ERROR: Unable to download video subtitles for 'en-nl': HTTP Error 429: Too Many Requests
+[download] Downloading item 3 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=3rfLhqRrBn0
+[youtube] 3rfLhqRrBn0: Downloading webpage
+[youtube] 3rfLhqRrBn0: Downloading android player API JSON
+[info] 3rfLhqRrBn0: Downloading subtitles: en-orig, en
+[info] 3rfLhqRrBn0: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en-orig.vtt
+[download] 100% of  332.70KiB in 00:00:00 at 426.45KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.en.vtt
+[download] 100% of  332.70KiB in 00:00:00 at 394.33KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04\video_04.mp4
+[download] 100% of  252.04MiB in 00:03:57 at 1.06MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:37:05] [OK]   ✓ [14/25] ویدیوی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_04 با موفقیت دانلود شد.
+[10:37:05] [INFO] [15/25] دانلود ویدیوی اسکریپت نویسی `.ps1`، رفع خطای ExecutionPolicy، ساخت تسک خودکار هنگام روشن شدن لپ تاپ و مدیریت سرور از راه دور...
+[youtube:search] Extracting URL: ytsearch5:PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial
+[download] Downloading playlist: PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial
+[youtube:search] query "PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial": Downloading web client config
+[youtube:search] query "PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist PowerShell scripting ExecutionPolicy Scheduled Tasks Remoting SSH tutorial: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=62GZQQQZJDM
+[youtube] 62GZQQQZJDM: Downloading webpage
+[youtube] 62GZQQQZJDM: Downloading android player API JSON
+[info] 62GZQQQZJDM: Downloading subtitles: en, en-en, en-orig
+[info] 62GZQQQZJDM: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en.vtt
+[download] 100% of    5.16KiB in 00:00:00 at 10.67KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en-en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en-en.vtt
+[download] 100% of    5.16KiB in 00:00:00 at 10.91KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.en-orig.vtt
+[download] 100% of    6.39KiB in 00:00:00 at 20.33KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05\video_05.mp4
+[download] 100% of    6.84MiB in 00:00:06 at 1.03MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:37:23] [OK]   ✓ [15/25] ویدیوی Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation/video_05 با موفقیت دانلود شد.
+[10:37:23] [INFO] [16/25] دانلود ویدیوی وب سرور چطور کار می کند؟ چرخه درخواست HTTP، مفهوم پورت ها و بالا آوردن سایت پایتون، Node.js یا React روی لپ تاپ...
+[youtube:search] Extracting URL: ytsearch5:How web servers work HTTP ports localhost Node Python server explained
+[download] Downloading playlist: How web servers work HTTP ports localhost Node Python server explained
+[youtube:search] query "How web servers work HTTP ports localhost Node Python server explained": Downloading web client config
+[youtube:search] query "How web servers work HTTP ports localhost Node Python server explained" page 1: Downloading API JSON
+[youtube:search] Playlist How web servers work HTTP ports localhost Node Python server explained: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ojObljINkY0
+[youtube] ojObljINkY0: Downloading webpage
+[youtube] ojObljINkY0: Downloading android player API JSON
+[info] ojObljINkY0: Downloading subtitles: en, en-en, en-orig, en-fa
+[info] ojObljINkY0: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+[download] 100% of    9.78KiB in 00:00:00 at 20.76KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-en.vtt
+[download] 100% of    9.78KiB in 00:00:00 at 28.17KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   11.31KiB in 00:00:00 at 29.99KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-fa.vtt
+ERROR: Unable to download video subtitles for 'en-fa': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9J1nJOivdyw
+[youtube] 9J1nJOivdyw: Downloading webpage
+[youtube] 9J1nJOivdyw: Downloading android player API JSON
+[info] 9J1nJOivdyw: Downloading subtitles: en, en-orig
+[info] 9J1nJOivdyw: Downloading 1 format(s): 18
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[download] Downloading item 3 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=YxUF_yKM_HY
+[youtube] YxUF_yKM_HY: Downloading webpage
+[youtube] YxUF_yKM_HY: Downloading android player API JSON
+[info] YxUF_yKM_HY: Downloading subtitles: en-orig, en
+[info] YxUF_yKM_HY: Downloading 1 format(s): 18
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-orig.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en-orig.vtt
+[download] 100% of    4.67KiB in 00:00:00 at 14.20KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.en.vtt
+[download] 100% of    4.67KiB in 00:00:00 at 17.07KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01\video_01.mp4
+[download] 100% of    4.12MiB in 00:00:04 at 860.82KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:37:57] [OK]   ✓ [16/25] ویدیوی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_01 با موفقیت دانلود شد.
+[10:37:57] [INFO] [17/25] دانلود ویدیوی نصب وب سرورهای صنعتی Nginx و Caddy روی لپ تاپ ویندوزی و مفهوم حیاتی Reverse Proxy (پروکسی معکوس)...
+[youtube:search] Extracting URL: ytsearch5:Caddy Nginx reverse proxy tutorial Windows web server setup
+[download] Downloading playlist: Caddy Nginx reverse proxy tutorial Windows web server setup
+[youtube:search] query "Caddy Nginx reverse proxy tutorial Windows web server setup": Downloading web client config
+[youtube:search] query "Caddy Nginx reverse proxy tutorial Windows web server setup" page 1: Downloading API JSON
+[youtube:search] Playlist Caddy Nginx reverse proxy tutorial Windows web server setup: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=obt_YFJyH9Q
+[youtube] obt_YFJyH9Q: Downloading webpage
+[youtube] obt_YFJyH9Q: Downloading android player API JSON
+[info] obt_YFJyH9Q: Downloading subtitles: en-orig, en
+[info] obt_YFJyH9Q: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02\video_02.en-orig.vtt
+[download] 100% of    9.80KiB in 00:00:00 at 18.51KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02\video_02.en.vtt
+[download] 100% of    9.80KiB in 00:00:00 at 31.89KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02\video_02.mp4
+[download] 100% of   13.60MiB in 00:00:12 at 1.08MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:38:18] [OK]   ✓ [17/25] ویدیوی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_02 با موفقیت دانلود شد.
+[10:38:18] [INFO] [18/25] دانلود ویدیوی چالش بزرگ اینترنت خانگی و سیم کارت (CGNAT)، تنظیم Port Forwarding در مودم و دلایل بسته بودن پورت های ورودی...
+[youtube:search] Extracting URL: ytsearch5:Port forwarding CGNAT explained hosting server at home
+[download] Downloading playlist: Port forwarding CGNAT explained hosting server at home
+[youtube:search] query "Port forwarding CGNAT explained hosting server at home": Downloading web client config
+[youtube:search] query "Port forwarding CGNAT explained hosting server at home" page 1: Downloading API JSON
+[youtube:search] Playlist Port forwarding CGNAT explained hosting server at home: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=aAzdn9cqYRY
+[youtube] aAzdn9cqYRY: Downloading webpage
+[youtube] aAzdn9cqYRY: Downloading android player API JSON
+[info] aAzdn9cqYRY: Downloading subtitles: en-orig, en
+[info] aAzdn9cqYRY: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   56.46KiB in 00:00:00 at 161.44KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03\video_03.en.vtt
+[download] 100% of   56.46KiB in 00:00:00 at 117.55KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03\video_03.mp4
+[download] 100% of   67.52MiB in 00:00:50 at 1.35MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:39:17] [OK]   ✓ [18/25] ویدیوی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_03 با موفقیت دانلود شد.
+[10:39:17] [INFO] [19/25] دانلود ویدیوی آنلاین کردن سایت روی لپ تاپ شخصی بدون آی پی ثابت و بدون دست زدن به مودم با Cloudflare Tunnel، Ngrok و Rathole...
+[youtube:search] Extracting URL: ytsearch5:Cloudflare Tunnel cloudflared host website from home laptop without port forwarding
+[download] Downloading playlist: Cloudflare Tunnel cloudflared host website from home laptop without port forwarding
+[youtube:search] query "Cloudflare Tunnel cloudflared host website from home laptop without port forwarding": Downloading web client config
+[youtube:search] query "Cloudflare Tunnel cloudflared host website from home laptop without port forwarding" page 1: Downloading API JSON
+[youtube:search] Playlist Cloudflare Tunnel cloudflared host website from home laptop without port forwarding: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=etluT8UC-nw
+[youtube] etluT8UC-nw: Downloading webpage
+[youtube] etluT8UC-nw: Downloading android player API JSON
+[info] etluT8UC-nw: Downloading subtitles: en-orig, en
+[info] etluT8UC-nw: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04\video_04.en-orig.vtt
+[download] 100% of   28.88KiB in 00:00:00 at 92.25KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04\video_04.en.vtt
+[download] 100% of   28.88KiB in 00:00:00 at 52.79KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04\video_04.mp4
+[download] 100% of   18.76MiB in 00:00:15 at 1.20MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:39:41] [OK]   ✓ [19/25] ویدیوی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_04 با موفقیت دانلود شد.
+[10:39:41] [INFO] [20/25] دانلود ویدیوی پایداری ۲۴ ساعته سایت روی لپ تاپ: تنظیمات عدم خوابیدن با بستن در لپ تاپ، ری استارت خودکار با PM2/NSSM و امنیت...
+[youtube:search] Extracting URL: ytsearch5:PM2 process manager Node Python Windows service NSSM keep server running
+[download] Downloading playlist: PM2 process manager Node Python Windows service NSSM keep server running
+[youtube:search] query "PM2 process manager Node Python Windows service NSSM keep server running": Downloading web client config
+[youtube:search] query "PM2 process manager Node Python Windows service NSSM keep server running" page 1: Downloading API JSON
+[youtube:search] query "PM2 process manager Node Python Windows service NSSM keep server running" page 2: Downloading API JSON
+[youtube:search] Playlist PM2 process manager Node Python Windows service NSSM keep server running: Downloading 4 items of 4
+[download] Downloading item 1 of 4
+[youtube] Extracting URL: https://www.youtube.com/watch?v=bifOdaK-vJU
+[youtube] bifOdaK-vJU: Downloading webpage
+[youtube] bifOdaK-vJU: Downloading android player API JSON
+[info] bifOdaK-vJU: Downloading subtitles: en-orig, en
+[info] bifOdaK-vJU: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05\video_05.en-orig.vtt
+[download] 100% of    7.35KiB in 00:00:00 at 13.99KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05\video_05.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05\video_05.en.vtt
+[download] 100% of    7.35KiB in 00:00:00 at 24.64KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05\video_05.mp4
+[download] 100% of    9.80MiB in 00:00:09 at 1.01MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:40:00] [OK]   ✓ [20/25] ویدیوی Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server/video_05 با موفقیت دانلود شد.
+[10:40:00] [INFO] [21/25] دانلود ویدیوی همه چیز درباره سرورهای اجاره ای (VPS): نحوه کارکرد، انتخاب مشخصات، اتصال از پاورشل لپ تاپ با SSH و کلید رمزنگاری Ed25519...
+[youtube:search] Extracting URL: ytsearch5:VPS server setup tutorial SSH key authentication PowerShell Ubuntu
+[download] Downloading playlist: VPS server setup tutorial SSH key authentication PowerShell Ubuntu
+[youtube:search] query "VPS server setup tutorial SSH key authentication PowerShell Ubuntu": Downloading web client config
+[youtube:search] query "VPS server setup tutorial SSH key authentication PowerShell Ubuntu" page 1: Downloading API JSON
+[youtube:search] Playlist VPS server setup tutorial SSH key authentication PowerShell Ubuntu: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=8ugcUTNoGj4
+[youtube] 8ugcUTNoGj4: Downloading webpage
+[youtube] 8ugcUTNoGj4: Downloading android player API JSON
+[info] 8ugcUTNoGj4: Downloading subtitles: en-orig, en
+[info] 8ugcUTNoGj4: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   14.62KiB in 00:00:00 at 29.27KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01\video_01.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01\video_01.en.vtt
+[download] 100% of   14.62KiB in 00:00:00 at 29.73KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01\video_01.mp4
+[download] 100% of   13.84MiB in 00:00:11 at 1.24MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:40:21] [OK]   ✓ [21/25] ویدیوی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_01 با موفقیت دانلود شد.
+[10:40:21] [INFO] [22/25] دانلود ویدیوی تسلط بر دستورات لینوکس سرور برای کاربران ویندوز: معادل های CMD/PowerShell، مجوزها (`chmod`)، سرویس های `systemd` و فایروال `ufw`...
+[youtube:search] Extracting URL: ytsearch5:Linux server administration tutorial for beginners commands ssh ufw systemd
+[download] Downloading playlist: Linux server administration tutorial for beginners commands ssh ufw systemd
+[youtube:search] query "Linux server administration tutorial for beginners commands ssh ufw systemd": Downloading web client config
+[youtube:search] query "Linux server administration tutorial for beginners commands ssh ufw systemd" page 1: Downloading API JSON
+[youtube:search] Playlist Linux server administration tutorial for beginners commands ssh ufw systemd: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=XtRXm4FFK7Q
+[youtube] XtRXm4FFK7Q: Downloading webpage
+[youtube] XtRXm4FFK7Q: Downloading android player API JSON
+[info] XtRXm4FFK7Q: Downloading subtitles: en-orig, en
+[info] XtRXm4FFK7Q: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   20.87KiB in 00:00:00 at 68.44KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02\video_02.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02\video_02.en.vtt
+[download] 100% of   20.87KiB in 00:00:00 at 44.28KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02\video_02.mp4
+[download] 100% of   15.00MiB in 00:00:12 at 1.24MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:40:43] [OK]   ✓ [22/25] ویدیوی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_02 با موفقیت دانلود شد.
+[10:40:43] [INFO] [23/25] دانلود ویدیوی کالبدشکافی دامنه و DNS: نحوه اتصال نام دامنه (مثلاً mysite.com) به سرور اجاره ای یا لپ تاپ (رکوردهای A، CNAME، NS و کلودفلر)...
+[youtube:search] Extracting URL: ytsearch5:DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare
+[download] Downloading playlist: DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare
+[youtube:search] query "DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare": Downloading web client config
+[youtube:search] query "DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare" page 1: Downloading API JSON
+[youtube:search] Playlist DNS records explained A AAAA CNAME TXT NS connecting domain to VPS Cloudflare: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=zLECN1KO9UU
+[youtube] zLECN1KO9UU: Downloading webpage
+[youtube] zLECN1KO9UU: Downloading android player API JSON
+[info] zLECN1KO9UU: Downloading subtitles: en-orig, en
+[info] zLECN1KO9UU: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03\video_03.en-orig.vtt
+[download] 100% of    3.98KiB in 00:00:00 at 13.57KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03\video_03.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03\video_03.en.vtt
+[download] 100% of    3.98KiB in 00:00:00 at 9.57KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03\video_03.mp4
+[download] 100% of    2.68MiB in 00:00:04 at 665.09KiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:40:56] [OK]   ✓ [23/25] ویدیوی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_03 با موفقیت دانلود شد.
+[10:40:56] [INFO] [24/25] دانلود ویدیوی راه اندازی نهایی سایت روی سرور اجاره ای با Nginx و Caddy به همراه دریافت خودکار و رایگان گواهی امنیتی SSL/HTTPS (قفل سبز)...
+[youtube:search] Extracting URL: ytsearch5:Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy
+[download] Downloading playlist: Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy
+[youtube:search] query "Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy": Downloading web client config
+[youtube:search] query "Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy" page 1: Downloading API JSON
+[youtube:search] query "Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy" page 2: Downloading API JSON
+[youtube:search] Playlist Deploy Node Python app on Ubuntu VPS Nginx Certbot Let's Encrypt SSL Caddy: Downloading 3 items of 3
+[download] Downloading item 1 of 3
+[youtube] Extracting URL: https://www.youtube.com/watch?v=r26F5v_G2zU
+[youtube] r26F5v_G2zU: Downloading webpage
+[youtube] r26F5v_G2zU: Downloading android player API JSON
+[info] r26F5v_G2zU: Downloading subtitles: en, en-en, en-orig, en-id
+[info] r26F5v_G2zU: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en.vtt
+[download] 100% of    4.36KiB in 00:00:00 at 9.22KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-en.vtt
+[download] 100% of    4.36KiB in 00:00:00 at 13.18KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-orig.vtt
+[download] 100% of    5.74KiB in 00:00:00 at 15.45KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-id.vtt
+ERROR: Unable to download video subtitles for 'en-id': HTTP Error 429: Too Many Requests
+[download] Downloading item 2 of 3
+[youtube] Extracting URL: https://www.youtube.com/watch?v=l7A6xA_lPhk
+[youtube] l7A6xA_lPhk: Downloading webpage
+[youtube] l7A6xA_lPhk: Downloading android player API JSON
+[info] l7A6xA_lPhk: Downloading subtitles: en-orig, en
+[info] l7A6xA_lPhk: Downloading 1 format(s): 18
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-orig.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en-orig.vtt
+[download] 100% of  104.70KiB in 00:00:00 at 191.77KiB/s
+Deleting existing file D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en.vtt
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.en.vtt
+[download] 100% of  104.70KiB in 00:00:00 at 209.19KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04\video_04.mp4
+[download] 100% of   92.74MiB in 00:01:17 at 1.20MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:42:34] [OK]   ✓ [24/25] ویدیوی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_04 با موفقیت دانلود شد.
+[10:42:34] [INFO] [25/25] دانلود ویدیوی استقرار مدرن با Docker Compose، سرویس دهی دائمی با systemd/PM2، بکاپ گیری خودکار و چک لیست طلایی عیب یابی سایت...
+[youtube:search] Extracting URL: ytsearch5:Docker Compose production deployment tutorial VPS systemd PM2 backup
+[download] Downloading playlist: Docker Compose production deployment tutorial VPS systemd PM2 backup
+[youtube:search] query "Docker Compose production deployment tutorial VPS systemd PM2 backup": Downloading web client config
+[youtube:search] query "Docker Compose production deployment tutorial VPS systemd PM2 backup" page 1: Downloading API JSON
+[youtube:search] Playlist Docker Compose production deployment tutorial VPS systemd PM2 backup: Downloading 5 items
+[download] Downloading item 1 of 5
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9xS_Ss_JGbY
+[youtube] 9xS_Ss_JGbY: Downloading webpage
+[youtube] 9xS_Ss_JGbY: Downloading android player API JSON
+[info] 9xS_Ss_JGbY: Downloading subtitles: en-orig, en
+[info] 9xS_Ss_JGbY: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   20.34KiB in 00:00:00 at 33.40KiB/s
+[info] Writing video subtitles to: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05\video_05.en.vtt
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05\video_05.en.vtt
+[download] 100% of   20.34KiB in 00:00:00 at 68.14KiB/s
+[download] Destination: D:\laptop_hosting_project\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05\video_05.mp4
+[download] 100% of   16.32MiB in 00:00:13 at 1.24MiB/s
+[info] Maximum number of downloads reached, stopping due to --max-downloads
+Aborting remaining downloads
+[10:42:56] [OK]   ✓ [25/25] ویدیوی Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting/video_05 با موفقیت دانلود شد.
+[10:42:56] [OK]   ✓ عملیات دانلود ویدیوها پایان یافت: 0 از قبل موجود، 25 جدید دانلود شد، 0 ناموفق.
+
+================================================================================
+[DONE] Execution finished. Press Enter to close this window...

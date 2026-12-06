@@ -1,0 +1,178 @@
+[10:33:12] [OK]   ✓ آزمایشگاه های عملی شبکه و شبیه ساز DPI در 05_first_principles_labs_and_arsenal ساخته شدند.
+================================================================================
+   سیستم جامع دانلود، ترجمه و دوبله دوره مهندسی شبکه و امنیت (D:\network_sec_project)
+================================================================================
+الف) گزینه های اصلی برنامه:
+  [1] حالت تست (نمونه ۱ تا ۲ مگابایتی: ۱۲ ثانیه اول ویدیوها + ۸ خط اول زیرنویس و دوبله)
+  [2] اجرای کامل همه چیز (۳۰ ویدیو 480p/720p، بررسی هوشمند، دانلود سریع و ادغام نهایی)
+  [3] پاکسازی فایل های تست (حذف یک جای تمام فایل ها و پوشه های تست گزینه ۱)
+  [4] حالت ویژه ویدیوها و ترجمه (۳۰ ویدیو، زیرنویس، دوبله فارسی و آزمایشگاه های Scapy/DPI)
+  [5] ترمیم هوشمند و تکمیل موارد ناتمام (پاکسازی فایل های خراب، دریافت بخش های جاافتاده و ادغام نهایی صدا)
+--------------------------------------------------------------------------------
+لطفاً شماره گزینه اصلی (1 تا 5) را وارد کنید [پیش فرض=2]: ۲
+
+ب) زیرمنوی نحوه اتصال به اینترنت:
+  [1] اتصال هوشمند خودکار ۵ مرحله ای (کنترل ADB گوشی، JumpJumpVPN/Psiphon، PdaNet+ و Proton VPN)
+  [2] اتصال دستی توسط کاربر (بدون هیچ گونه دستکاری ADB، PdaNet یا Proton VPN؛ ادامه خودکار پس از وصل اینترنت)
+--------------------------------------------------------------------------------
+لطفاً حالت شبکه (1 یا 2) را وارد کنید [پیش فرض=2]: 2
+[10:33:18] [INFO] [حالت اتصال دستی] برخی ویدیوها یا قطعات صوتی هنوز دانلود نشده اند؛ ادامه فرآیند دانلود با نظارت کاربر...
+
+================================================================================
+[10:33:18] [INFO] گام ۱/۳ (آنلاین توربو): دانلود پرسرعت تمام 30 ویدیوی دوره مهندسی شبکه با حداکثر پهنای باند...
+================================================================================
+[10:33:18] [OK]   ✓ [1/30] ویدیوی video_01 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [2/30] ویدیوی video_02 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [3/30] ویدیوی video_03 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [4/30] ویدیوی video_04 از قبل در ready/ موجود است.
+[10:33:18] [INFO] [5/30] دانلود توربو ویدیو (فیزیک امواج رادیویی، مدولاسیون QAM/OFDM و کالبدشکافی فریم های وای فای 802.11)...
+[youtube:search] Extracting URL: ytsearch1:Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[download] Downloading playlist: Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[youtube:search] query "Wi-Fi 802.11 frame structure OFDM QAM modulation explained": Downloading web client config
+[youtube:search] query "Wi-Fi 802.11 frame structure OFDM QAM modulation explained" page 1: Downloading API JSON
+[youtube:search] Playlist Wi-Fi 802.11 frame structure OFDM QAM modulation explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=-Fws50EtGl0
+[youtube] -Fws50EtGl0: Downloading initial data API JSON
+[youtube] -Fws50EtGl0: Downloading android player API JSON
+[youtube] -Fws50EtGl0: Downloading iframe API JS
+[youtube] -Fws50EtGl0: Downloading player f5321ed3-main
+[youtube] -Fws50EtGl0: Downloading web player API JSON
+[info] -Fws50EtGl0: Downloading subtitles: en-orig, en
+[info] -Fws50EtGl0: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   15.42KiB in 00:00:00 at 46.03KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en.vtt
+[download] 100% of   15.42KiB in 00:00:00 at 48.73KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.mp4
+[download] 100% of   11.50MiB in 00:00:12 at 976.68KiB/s
+[download] Finished downloading playlist: Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[10:33:41] [INFO] [6/30] دانلود توربو ویدیو (معماری سوییچینگ، ساختار حافظه CAM/TCAM، تگ گذاری 802.1Q VLAN و Trunking)...[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[download] Downloading playlist: Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[youtube:search] query "Jeremy IT Lab CCNA VLANs 802.1Q Trunking": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA VLANs 802.1Q Trunking" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA VLANs 802.1Q Trunking: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Jl9OOzNaBDU
+[youtube] Jl9OOzNaBDU: Downloading initial data API JSON
+[youtube] Jl9OOzNaBDU: Downloading android player API JSON
+[youtube] Jl9OOzNaBDU: Downloading iframe API JS
+[youtube] Jl9OOzNaBDU: Downloading player a5c2aafe-main
+[youtube] Jl9OOzNaBDU: Downloading web player API JSON
+[info] Jl9OOzNaBDU: Downloading subtitles: en, en-en, en-orig
+[info] Jl9OOzNaBDU: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en.vtt
+[download] 100% of   47.32KiB in 00:00:00 at 91.36KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-en.vtt
+[download] 100% of   47.32KiB in 00:00:00 at 88.97KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   55.64KiB in 00:00:00 at 105.78KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.mp4
+[download] 100% of   44.22MiB in 00:00:33 at 1.31MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[10:34:27] [INFO] [7/30] دانلود توربو ویدیو (جلوگیری از طوفان Broadcast در لایه ۲ و الگوریتم درخت پوشا (STP / RSTP))...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[download] Downloading playlist: Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[youtube:search] query "Jeremy IT Lab CCNA Spanning Tree Protocol STP": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA Spanning Tree Protocol STP" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA Spanning Tree Protocol STP: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=j-bK-EFt9cY
+[youtube] j-bK-EFt9cY: Downloading initial data API JSON
+[youtube] j-bK-EFt9cY: Downloading android player API JSON
+[youtube] j-bK-EFt9cY: Downloading iframe API JS
+[youtube] j-bK-EFt9cY: Downloading player f5321ed3-main
+[youtube] j-bK-EFt9cY: Downloading web player API JSON
+[info] j-bK-EFt9cY: Downloading subtitles: en, en-en
+[info] j-bK-EFt9cY: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en.vtt
+[download] 100% of   47.12KiB in 00:00:00 at 85.14KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en-en.vtt
+[download] 100% of   47.12KiB in 00:00:00 at 94.08KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.mp4
+[download] 100% of   40.71MiB in 00:00:36 at 1.13MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[10:35:14] [INFO] [8/30] دانلود توربو ویدیو (ریاضیات باینری Subnetting، ساختار IPv6 و الگوریتم Longest Prefix Match در FIB روتر)...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[download] Downloading playlist: Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[youtube:search] query "Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=bQ8sdpGQu8c
+[youtube] bQ8sdpGQu8c: Downloading initial data API JSON
+[youtube] bQ8sdpGQu8c: Downloading android player API JSON
+[youtube] bQ8sdpGQu8c: Downloading iframe API JS
+[youtube] bQ8sdpGQu8c: Downloading player a5c2aafe-main
+[youtube] bQ8sdpGQu8c: Downloading web player API JSON
+[info] bQ8sdpGQu8c: Downloading subtitles: en, en-en, en-orig
+[info] bQ8sdpGQu8c: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en.vtt
+[download] 100% of   29.38KiB in 00:00:00 at 51.26KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-en.vtt
+[download] 100% of   29.38KiB in 00:00:00 at 61.16KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   42.46KiB in 00:00:00 at 79.53KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.mp4
+[download] 100% of   35.86MiB in 00:00:30 at 1.19MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[10:35:56] [INFO] [9/30] دانلود توربو ویدیو (کالبدشکافی پروتکل مسیریابی OSPF، پایگاه داده LSDB و الگوریتم گراف دایکسترا)...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA OSPF explained Dijkstra
+[download] Downloading playlist: Jeremy IT Lab CCNA OSPF explained Dijkstra
+[youtube:search] query "Jeremy IT Lab CCNA OSPF explained Dijkstra": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA OSPF explained Dijkstra" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA OSPF explained Dijkstra: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=kfvJ8QVJscc
+[youtube] kfvJ8QVJscc: Downloading initial data API JSON
+[youtube] kfvJ8QVJscc: Downloading android player API JSON
+[youtube] kfvJ8QVJscc: Downloading iframe API JS
+[youtube] kfvJ8QVJscc: Downloading player a5c2aafe-main
+[youtube] kfvJ8QVJscc: Downloading web player API JSON
+ERROR: [youtube] kfvJ8QVJscc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Jeremy IT Lab CCNA OSPF explained Dijkstra
+[10:36:06] [INFO] [10/30] دانلود توربو ویدیو (تحلیل میکروثانیه ای بسته های TCP در Wireshark: دست تکانی، پنجره لغزان و ارسال مجدد (Chris Greer))...
+[youtube:search] Extracting URL: ytsearch1:Chris Greer Wireshark TCP deep dive analysis
+[download] Downloading playlist: Chris Greer Wireshark TCP deep dive analysis
+[youtube:search] query "Chris Greer Wireshark TCP deep dive analysis": Downloading web client config
+[youtube:search] query "Chris Greer Wireshark TCP deep dive analysis" page 1: Downloading API JSON
+[youtube:search] Playlist Chris Greer Wireshark TCP deep dive analysis: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=IRXP1vJ6-vM
+[youtube] IRXP1vJ6-vM: Downloading initial data API JSON
+[youtube] IRXP1vJ6-vM: Downloading android player API JSON
+[youtube] IRXP1vJ6-vM: Downloading iframe API JS
+[youtube] IRXP1vJ6-vM: Downloading player a5c2aafe-main
+[youtube] IRXP1vJ6-vM: Downloading web player API JSON
+ERROR: [youtube] IRXP1vJ6-vM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Chris Greer Wireshark TCP deep dive analysis
+[10:36:15] [INFO] [11/30] دانلود توربو ویدیو (دوره شبکه دانشگاه استنفورد (CS144): اصول طراحی اینترنت، فلسفه End-to-End و لایه بندی)...
+[youtube:search] Extracting URL: ytsearch1:Stanford CS144 Introduction to Computer Networking Lecture
+[download] Downloading playlist: Stanford CS144 Introduction to Computer Networking Lecture
+[youtube:search] query "Stanford CS144 Introduction to Computer Networking Lecture": Downloading web client config
+[youtube:search] query "Stanford CS144 Introduction to Computer Networking Lecture" page 1: Downloading API JSON
+[youtube:search] Playlist Stanford CS144 Introduction to Computer Networking Lecture: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=jTOWojs6tNE
+[youtube] jTOWojs6tNE: Downloading initial data API JSON
+[youtube] jTOWojs6tNE: Downloading android player API JSON
+[youtube] jTOWojs6tNE: Downloading iframe API JS
+[youtube] jTOWojs6tNE: Downloading player a5c2aafe-main
+[youtube] jTOWojs6tNE: Downloading web player API JSON
+ERROR: [youtube] jTOWojs6tNE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Stanford CS144 Introduction to Computer Networking Lecture
+[10:36:24] [INFO] [12/30] دانلود توربو ویدیو (ساخت پشته کامل TCP از صفر در C++: سرهم کننده بایت ها و الگوریتم های کنترل ازدحام CUBIC و BBR)...
+[youtube:search] Extracting URL: ytsearch1:TCP Congestion Control BBR vs CUBIC explained
+[download] Downloading playlist: TCP Congestion Control BBR vs CUBIC explained
+[youtube:search] query "TCP Congestion Control BBR vs CUBIC explained": Downloading web client config
+[

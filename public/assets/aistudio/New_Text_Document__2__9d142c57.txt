@@ -1,0 +1,593 @@
+[10:33:12] [OK]   ✓ آزمایشگاه های عملی شبکه و شبیه ساز DPI در 05_first_principles_labs_and_arsenal ساخته شدند.
+================================================================================
+   سیستم جامع دانلود، ترجمه و دوبله دوره مهندسی شبکه و امنیت (D:\network_sec_project)
+================================================================================
+الف) گزینه های اصلی برنامه:
+  [1] حالت تست (نمونه ۱ تا ۲ مگابایتی: ۱۲ ثانیه اول ویدیوها + ۸ خط اول زیرنویس و دوبله)
+  [2] اجرای کامل همه چیز (۳۰ ویدیو 480p/720p، بررسی هوشمند، دانلود سریع و ادغام نهایی)
+  [3] پاکسازی فایل های تست (حذف یک جای تمام فایل ها و پوشه های تست گزینه ۱)
+  [4] حالت ویژه ویدیوها و ترجمه (۳۰ ویدیو، زیرنویس، دوبله فارسی و آزمایشگاه های Scapy/DPI)
+  [5] ترمیم هوشمند و تکمیل موارد ناتمام (پاکسازی فایل های خراب، دریافت بخش های جاافتاده و ادغام نهایی صدا)
+--------------------------------------------------------------------------------
+لطفاً شماره گزینه اصلی (1 تا 5) را وارد کنید [پیش فرض=2]: ۲
+
+ب) زیرمنوی نحوه اتصال به اینترنت:
+  [1] اتصال هوشمند خودکار ۵ مرحله ای (کنترل ADB گوشی، JumpJumpVPN/Psiphon، PdaNet+ و Proton VPN)
+  [2] اتصال دستی توسط کاربر (بدون هیچ گونه دستکاری ADB، PdaNet یا Proton VPN؛ ادامه خودکار پس از وصل اینترنت)
+--------------------------------------------------------------------------------
+لطفاً حالت شبکه (1 یا 2) را وارد کنید [پیش فرض=2]: 2
+[10:33:18] [INFO] [حالت اتصال دستی] برخی ویدیوها یا قطعات صوتی هنوز دانلود نشده اند؛ ادامه فرآیند دانلود با نظارت کاربر...
+
+================================================================================
+[10:33:18] [INFO] گام ۱/۳ (آنلاین توربو): دانلود پرسرعت تمام 30 ویدیوی دوره مهندسی شبکه با حداکثر پهنای باند...
+================================================================================
+[10:33:18] [OK]   ✓ [1/30] ویدیوی video_01 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [2/30] ویدیوی video_02 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [3/30] ویدیوی video_03 از قبل در ready/ موجود است.
+[10:33:18] [OK]   ✓ [4/30] ویدیوی video_04 از قبل در ready/ موجود است.
+[10:33:18] [INFO] [5/30] دانلود توربو ویدیو (فیزیک امواج رادیویی، مدولاسیون QAM/OFDM و کالبدشکافی فریم های وای فای 802.11)...
+[youtube:search] Extracting URL: ytsearch1:Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[download] Downloading playlist: Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[youtube:search] query "Wi-Fi 802.11 frame structure OFDM QAM modulation explained": Downloading web client config
+[youtube:search] query "Wi-Fi 802.11 frame structure OFDM QAM modulation explained" page 1: Downloading API JSON
+[youtube:search] Playlist Wi-Fi 802.11 frame structure OFDM QAM modulation explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=-Fws50EtGl0
+[youtube] -Fws50EtGl0: Downloading initial data API JSON
+[youtube] -Fws50EtGl0: Downloading android player API JSON
+[youtube] -Fws50EtGl0: Downloading iframe API JS
+[youtube] -Fws50EtGl0: Downloading player f5321ed3-main
+[youtube] -Fws50EtGl0: Downloading web player API JSON
+[info] -Fws50EtGl0: Downloading subtitles: en-orig, en
+[info] -Fws50EtGl0: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   15.42KiB in 00:00:00 at 46.03KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.en.vtt
+[download] 100% of   15.42KiB in 00:00:00 at 48.73KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_01_Physics_Signals_and_Hardware_From_Scratch\ready\video_05\video_05.mp4
+[download] 100% of   11.50MiB in 00:00:12 at 976.68KiB/s
+[download] Finished downloading playlist: Wi-Fi 802.11 frame structure OFDM QAM modulation explained
+[10:33:41] [INFO] [6/30] دانلود توربو ویدیو (معماری سوییچینگ، ساختار حافظه CAM/TCAM، تگ گذاری 802.1Q VLAN و Trunking)...[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[download] Downloading playlist: Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[youtube:search] query "Jeremy IT Lab CCNA VLANs 802.1Q Trunking": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA VLANs 802.1Q Trunking" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA VLANs 802.1Q Trunking: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Jl9OOzNaBDU
+[youtube] Jl9OOzNaBDU: Downloading initial data API JSON
+[youtube] Jl9OOzNaBDU: Downloading android player API JSON
+[youtube] Jl9OOzNaBDU: Downloading iframe API JS
+[youtube] Jl9OOzNaBDU: Downloading player a5c2aafe-main
+[youtube] Jl9OOzNaBDU: Downloading web player API JSON
+[info] Jl9OOzNaBDU: Downloading subtitles: en, en-en, en-orig
+[info] Jl9OOzNaBDU: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en.vtt
+[download] 100% of   47.32KiB in 00:00:00 at 91.36KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-en.vtt
+[download] 100% of   47.32KiB in 00:00:00 at 88.97KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   55.64KiB in 00:00:00 at 105.78KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_01\video_01.mp4
+[download] 100% of   44.22MiB in 00:00:33 at 1.31MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA VLANs 802.1Q Trunking
+[10:34:27] [INFO] [7/30] دانلود توربو ویدیو (جلوگیری از طوفان Broadcast در لایه ۲ و الگوریتم درخت پوشا (STP / RSTP))...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[download] Downloading playlist: Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[youtube:search] query "Jeremy IT Lab CCNA Spanning Tree Protocol STP": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA Spanning Tree Protocol STP" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA Spanning Tree Protocol STP: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=j-bK-EFt9cY
+[youtube] j-bK-EFt9cY: Downloading initial data API JSON
+[youtube] j-bK-EFt9cY: Downloading android player API JSON
+[youtube] j-bK-EFt9cY: Downloading iframe API JS
+[youtube] j-bK-EFt9cY: Downloading player f5321ed3-main
+[youtube] j-bK-EFt9cY: Downloading web player API JSON
+[info] j-bK-EFt9cY: Downloading subtitles: en, en-en
+[info] j-bK-EFt9cY: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en.vtt
+[download] 100% of   47.12KiB in 00:00:00 at 85.14KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.en-en.vtt
+[download] 100% of   47.12KiB in 00:00:00 at 94.08KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_02\video_02.mp4
+[download] 100% of   40.71MiB in 00:00:36 at 1.13MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA Spanning Tree Protocol STP
+[10:35:14] [INFO] [8/30] دانلود توربو ویدیو (ریاضیات باینری Subnetting، ساختار IPv6 و الگوریتم Longest Prefix Match در FIB روتر)...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[download] Downloading playlist: Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[youtube:search] query "Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=bQ8sdpGQu8c
+[youtube] bQ8sdpGQu8c: Downloading initial data API JSON
+[youtube] bQ8sdpGQu8c: Downloading android player API JSON
+[youtube] bQ8sdpGQu8c: Downloading iframe API JS
+[youtube] bQ8sdpGQu8c: Downloading player a5c2aafe-main
+[youtube] bQ8sdpGQu8c: Downloading web player API JSON
+[info] bQ8sdpGQu8c: Downloading subtitles: en, en-en, en-orig
+[info] bQ8sdpGQu8c: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en.vtt
+[download] 100% of   29.38KiB in 00:00:00 at 51.26KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-en.vtt
+[download] 100% of   29.38KiB in 00:00:00 at 61.16KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   42.46KiB in 00:00:00 at 79.53KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_02_Switching_Routing_CCNA_to_CCNP_Mastery\ready\video_03\video_03.mp4
+[download] 100% of   35.86MiB in 00:00:30 at 1.19MiB/s
+[download] Finished downloading playlist: Jeremy IT Lab CCNA IPv4 Subnetting Routing Longest Prefix Match
+[10:35:56] [INFO] [9/30] دانلود توربو ویدیو (کالبدشکافی پروتکل مسیریابی OSPF، پایگاه داده LSDB و الگوریتم گراف دایکسترا)...
+[youtube:search] Extracting URL: ytsearch1:Jeremy IT Lab CCNA OSPF explained Dijkstra
+[download] Downloading playlist: Jeremy IT Lab CCNA OSPF explained Dijkstra
+[youtube:search] query "Jeremy IT Lab CCNA OSPF explained Dijkstra": Downloading web client config
+[youtube:search] query "Jeremy IT Lab CCNA OSPF explained Dijkstra" page 1: Downloading API JSON
+[youtube:search] Playlist Jeremy IT Lab CCNA OSPF explained Dijkstra: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=kfvJ8QVJscc
+[youtube] kfvJ8QVJscc: Downloading initial data API JSON
+[youtube] kfvJ8QVJscc: Downloading android player API JSON
+[youtube] kfvJ8QVJscc: Downloading iframe API JS
+[youtube] kfvJ8QVJscc: Downloading player a5c2aafe-main
+[youtube] kfvJ8QVJscc: Downloading web player API JSON
+ERROR: [youtube] kfvJ8QVJscc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Jeremy IT Lab CCNA OSPF explained Dijkstra
+[10:36:06] [INFO] [10/30] دانلود توربو ویدیو (تحلیل میکروثانیه ای بسته های TCP در Wireshark: دست تکانی، پنجره لغزان و ارسال مجدد (Chris Greer))...
+[youtube:search] Extracting URL: ytsearch1:Chris Greer Wireshark TCP deep dive analysis
+[download] Downloading playlist: Chris Greer Wireshark TCP deep dive analysis
+[youtube:search] query "Chris Greer Wireshark TCP deep dive analysis": Downloading web client config
+[youtube:search] query "Chris Greer Wireshark TCP deep dive analysis" page 1: Downloading API JSON
+[youtube:search] Playlist Chris Greer Wireshark TCP deep dive analysis: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=IRXP1vJ6-vM
+[youtube] IRXP1vJ6-vM: Downloading initial data API JSON
+[youtube] IRXP1vJ6-vM: Downloading android player API JSON
+[youtube] IRXP1vJ6-vM: Downloading iframe API JS
+[youtube] IRXP1vJ6-vM: Downloading player a5c2aafe-main
+[youtube] IRXP1vJ6-vM: Downloading web player API JSON
+ERROR: [youtube] IRXP1vJ6-vM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Chris Greer Wireshark TCP deep dive analysis
+[10:36:15] [INFO] [11/30] دانلود توربو ویدیو (دوره شبکه دانشگاه استنفورد (CS144): اصول طراحی اینترنت، فلسفه End-to-End و لایه بندی)...
+[youtube:search] Extracting URL: ytsearch1:Stanford CS144 Introduction to Computer Networking Lecture
+[download] Downloading playlist: Stanford CS144 Introduction to Computer Networking Lecture
+[youtube:search] query "Stanford CS144 Introduction to Computer Networking Lecture": Downloading web client config
+[youtube:search] query "Stanford CS144 Introduction to Computer Networking Lecture" page 1: Downloading API JSON
+[youtube:search] Playlist Stanford CS144 Introduction to Computer Networking Lecture: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=jTOWojs6tNE
+[youtube] jTOWojs6tNE: Downloading initial data API JSON
+[youtube] jTOWojs6tNE: Downloading android player API JSON
+[youtube] jTOWojs6tNE: Downloading iframe API JS
+[youtube] jTOWojs6tNE: Downloading player a5c2aafe-main
+[youtube] jTOWojs6tNE: Downloading web player API JSON
+ERROR: [youtube] jTOWojs6tNE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Finished downloading playlist: Stanford CS144 Introduction to Computer Networking Lecture
+[10:36:24] [INFO] [12/30] دانلود توربو ویدیو (ساخت پشته کامل TCP از صفر در C++: سرهم کننده بایت ها و الگوریتم های کنترل ازدحام CUBIC و BBR)...
+[youtube:search] Extracting URL: ytsearch1:TCP Congestion Control BBR vs CUBIC explained
+[download] Downloading playlist: TCP Congestion Control BBR vs CUBIC explained
+[youtube:search] query "TCP Congestion Control BBR vs CUBIC explained": Downloading web client config
+[youtube:search] query "TCP Congestion Control BBR vs CUBIC explained" page 1: Downloading API JSON
+[youtube:search] Playlist TCP Congestion Control BBR vs CUBIC explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=4CIcNyWnxqQ
+[youtube] 4CIcNyWnxqQ: Downloading initial data API JSON
+[youtube] 4CIcNyWnxqQ: Downloading android player API JSON
+[youtube] 4CIcNyWnxqQ: Downloading iframe API JS
+[youtube] 4CIcNyWnxqQ: Downloading player a5c2aafe-main
+[youtube] 4CIcNyWnxqQ: Downloading web player API JSON
+[info] 4CIcNyWnxqQ: Downloading subtitles: en-orig, en
+[info] 4CIcNyWnxqQ: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   19.46KiB in 00:00:00 at 33.78KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_02\video_02.en.vtt
+[download] 100% of   19.46KiB in 00:00:00 at 59.72KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_02\video_02.mp4
+[download] 100% of   39.81MiB in 00:00:46 at 868.85KiB/s
+[download] Finished downloading playlist: TCP Congestion Control BBR vs CUBIC explained
+[10:42:27] [INFO] [13/30] دانلود توربو ویدیو (کالبدشکافی پروتکل QUIC و HTTP/3 روی UDP: حذف کامل انسداد HoL و اتصال 0-RTT (Hussein Nasser))...
+[youtube:search] Extracting URL: ytsearch1:Hussein Nasser QUIC HTTP3 explained
+[download] Downloading playlist: Hussein Nasser QUIC HTTP3 explained
+[youtube:search] query "Hussein Nasser QUIC HTTP3 explained": Downloading web client config
+[youtube:search] query "Hussein Nasser QUIC HTTP3 explained" page 1: Downloading API JSON
+[youtube:search] Playlist Hussein Nasser QUIC HTTP3 explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=GriONb4EfPY
+[youtube] GriONb4EfPY: Downloading initial data API JSON
+[youtube] GriONb4EfPY: Downloading android player API JSON
+[youtube] GriONb4EfPY: Downloading iframe API JS
+[youtube] GriONb4EfPY: Downloading player a5c2aafe-main
+[youtube] GriONb4EfPY: Downloading web player API JSON
+[info] GriONb4EfPY: Downloading subtitles: en-orig, en
+[info] GriONb4EfPY: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   13.21KiB in 00:00:00 at 25.78KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_03\video_03.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_03\video_03.en.vtt
+[download] 100% of   13.21KiB in 00:00:00 at 27.11KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_03\video_03.mp4
+[download] 100% of   12.58MiB in 00:00:12 at 1.00MiB/s
+[download] Finished downloading playlist: Hussein Nasser QUIC HTTP3 explained
+[10:42:51] [INFO] [14/30] دانلود توربو ویدیو (ریاضیات رمزنگاری TLS 1.3: تبادل کلید خم بیضوی X25519، گواهی دیجیتال و رمزنگاری AEAD)...
+[youtube:search] Extracting URL: ytsearch1:Hussein Nasser TLS 1.3 handshake explained
+[download] Downloading playlist: Hussein Nasser TLS 1.3 handshake explained
+[youtube:search] query "Hussein Nasser TLS 1.3 handshake explained": Downloading web client config
+[youtube:search] query "Hussein Nasser TLS 1.3 handshake explained" page 1: Downloading API JSON
+[youtube:search] Playlist Hussein Nasser TLS 1.3 handshake explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=06Kq50P01sI
+[youtube] 06Kq50P01sI: Downloading initial data API JSON
+[youtube] 06Kq50P01sI: Downloading android player API JSON
+[youtube] 06Kq50P01sI: Downloading iframe API JS
+[youtube] 06Kq50P01sI: Downloading player a5c2aafe-main
+[youtube] 06Kq50P01sI: Downloading web player API JSON
+[info] 06Kq50P01sI: Downloading subtitles: en-orig, en
+[info] 06Kq50P01sI: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_04\video_04.en-orig.vtt
+[download] 100% of   24.95KiB in 00:00:00 at 31.75KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_04\video_04.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_04\video_04.en.vtt
+[download] 100% of   24.95KiB in 00:00:00 at 46.95KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_04\video_04.mp4
+[download] 100% of   37.62MiB in 00:00:28 at 1.32MiB/s
+[download] Finished downloading playlist: Hussein Nasser TLS 1.3 handshake explained
+[10:43:30] [INFO] [15/30] دانلود توربو ویدیو (درون هسته لینوکس: از لحظه برخورد موج به کارت شبکه، DMA، ساختار sk_buff تا سوکت برنامه)...
+[youtube:search] Extracting URL: ytsearch1:Linux kernel networking stack packet journey sk_buff NAPI
+[download] Downloading playlist: Linux kernel networking stack packet journey sk_buff NAPI
+[youtube:search] query "Linux kernel networking stack packet journey sk_buff NAPI": Downloading web client config
+[youtube:search] query "Linux kernel networking stack packet journey sk_buff NAPI" page 1: Downloading API JSON
+[youtube:search] Playlist Linux kernel networking stack packet journey sk_buff NAPI: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=6Fl1rsxk4JQ
+[youtube] 6Fl1rsxk4JQ: Downloading initial data API JSON
+[youtube] 6Fl1rsxk4JQ: Downloading android player API JSON
+[youtube] 6Fl1rsxk4JQ: Downloading iframe API JS
+[youtube] 6Fl1rsxk4JQ: Downloading player a5c2aafe-main
+[youtube] 6Fl1rsxk4JQ: Downloading web player API JSON
+[info] 6Fl1rsxk4JQ: Downloading subtitles: en-orig, en
+[info] 6Fl1rsxk4JQ: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   58.73KiB in 00:00:00 at 112.13KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_05\video_05.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_05\video_05.en.vtt
+[download] 100% of   58.73KiB in 00:00:00 at 114.19KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_03_Stanford_CS144_Socket_Programming_and_Linux_Kernel\ready\video_05\video_05.mp4
+[download] 100% of   84.69MiB in 00:01:04 at 1.32MiB/s
+[download] Finished downloading playlist: Linux kernel networking stack packet journey sk_buff NAPI
+[10:44:44] [INFO] [16/30] دانلود توربو ویدیو (پروتکل BGP در مقیاس اینترنت جهانی، تعامل اپراتورهای Tier-1، مراکز IXP و معماری Anycast)...
+[youtube:search] Extracting URL: ytsearch1:NANOG BGP tutorial Autonomous Systems Anycast
+[download] Downloading playlist: NANOG BGP tutorial Autonomous Systems Anycast
+[youtube:search] query "NANOG BGP tutorial Autonomous Systems Anycast": Downloading web client config
+[youtube:search] query "NANOG BGP tutorial Autonomous Systems Anycast" page 1: Downloading API JSON
+[youtube:search] Playlist NANOG BGP tutorial Autonomous Systems Anycast: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=LPCbKzhvAGc
+[youtube] LPCbKzhvAGc: Downloading initial data API JSON
+[youtube] LPCbKzhvAGc: Downloading android player API JSON
+[youtube] LPCbKzhvAGc: Downloading iframe API JS
+[youtube] LPCbKzhvAGc: Downloading player a5c2aafe-main
+[youtube] LPCbKzhvAGc: Downloading web player API JSON
+[info] LPCbKzhvAGc: Downloading subtitles: en-orig, en
+[info] LPCbKzhvAGc: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   63.53KiB in 00:00:00 at 98.43KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_01\video_01.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_01\video_01.en.vtt
+[download] 100% of   63.53KiB in 00:00:00 at 92.34KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_01\video_01.mp4
+[download] 100% of   82.25MiB in 00:01:12 at 1.14MiB/s
+[download] Finished downloading playlist: NANOG BGP tutorial Autonomous Systems Anycast
+[10:46:08] [INFO] [17/30] دانلود توربو ویدیو (کالبدشکافی موتورهای فیلترینگ DPI: بازرسی SNI، انگشت نگاری JA3/JA4، آنتروپی شانون و کاوش فعال)...
+[youtube:search] Extracting URL: ytsearch1:Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained
+[download] Downloading playlist: Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained
+[youtube:search] query "Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained": Downloading web client config
+[youtube:search] query "Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained" page 1: Downloading API JSON
+[youtube:search] Playlist Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=mNgrxCA5O1g
+[youtube] mNgrxCA5O1g: Downloading initial data API JSON
+[youtube] mNgrxCA5O1g: Downloading android player API JSON
+[youtube] mNgrxCA5O1g: Downloading iframe API JS
+[youtube] mNgrxCA5O1g: Downloading player a5c2aafe-main
+[youtube] mNgrxCA5O1g: Downloading web player API JSON
+[info] mNgrxCA5O1g: Downloading subtitles: en-orig, en
+[info] mNgrxCA5O1g: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   26.76KiB in 00:00:00 at 47.06KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_02\video_02.en.vtt
+[download] 100% of   26.76KiB in 00:00:00 at 49.84KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_02\video_02.mp4
+[download] 100% of   28.85MiB in 00:00:21 at 1.35MiB/s
+[download] Finished downloading playlist: Deep Packet Inspection SNI blocking JA3 TLS fingerprinting explained
+[10:46:41] [INFO] [18/30] دانلود توربو ویدیو (معماری پروتکل های ضدسانسور: XTLS-Reality، حل مشکل TLS-in-TLS در Vision و جعل اثر انگشت با uTLS)...
+[youtube:search] Extracting URL: ytsearch1:Xray XTLS Reality protocol architecture explained
+[download] Downloading playlist: Xray XTLS Reality protocol architecture explained
+[youtube:search] query "Xray XTLS Reality protocol architecture explained": Downloading web client config
+[youtube:search] query "Xray XTLS Reality protocol architecture explained" page 1: Downloading API JSON
+[youtube:search] Playlist Xray XTLS Reality protocol architecture explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=mNgrxCA5O1g
+[youtube] mNgrxCA5O1g: Downloading initial data API JSON
+[youtube] mNgrxCA5O1g: Downloading android player API JSON
+[youtube] mNgrxCA5O1g: Downloading iframe API JS
+[youtube] mNgrxCA5O1g: Downloading player a5c2aafe-main
+[youtube] mNgrxCA5O1g: Downloading web player API JSON
+[info] mNgrxCA5O1g: Downloading subtitles: en-orig, en
+[info] mNgrxCA5O1g: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   26.76KiB in 00:00:00 at 55.32KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_03\video_03.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_03\video_03.en.vtt
+[download] 100% of   26.76KiB in 00:00:00 at 51.50KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_03\video_03.mp4
+[download] 100% of   28.85MiB in 00:00:20 at 1.41MiB/s
+[download] Finished downloading playlist: Xray XTLS Reality protocol architecture explained
+[10:47:12] [INFO] [19/30] دانلود توربو ویدیو (عبور از خطوط پر از اختلال: الگوریتم Brutal در Hysteria 2، تانل معکوس Rathole و تانلینگ DNS با dnstt)...
+[youtube:search] Extracting URL: ytsearch1:DNS tunneling dnstt Reverse proxy tunnel explained
+[download] Downloading playlist: DNS tunneling dnstt Reverse proxy tunnel explained
+[youtube:search] query "DNS tunneling dnstt Reverse proxy tunnel explained": Downloading web client config
+[youtube:search] query "DNS tunneling dnstt Reverse proxy tunnel explained" page 1: Downloading API JSON
+[youtube:search] Playlist DNS tunneling dnstt Reverse proxy tunnel explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Ku0cBgS8nhs
+[youtube] Ku0cBgS8nhs: Downloading initial data API JSON
+[youtube] Ku0cBgS8nhs: Downloading android player API JSON
+[youtube] Ku0cBgS8nhs: Downloading iframe API JS
+[youtube] Ku0cBgS8nhs: Downloading player a5c2aafe-main
+[youtube] Ku0cBgS8nhs: Downloading web player API JSON
+[info] Ku0cBgS8nhs: Downloading subtitles: en-orig, en
+[info] Ku0cBgS8nhs: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_04\video_04.en-orig.vtt
+[download] 100% of    5.43KiB in 00:00:00 at 10.56KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_04\video_04.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_04\video_04.en.vtt
+[download] 100% of    5.43KiB in 00:00:00 at 18.61KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_04_BGP_Global_Internet_DPI_Censorship_and_NIN_Anatomy\ready\video_04\video_04.mp4
+[download] 100% of   14.99MiB in 00:00:12 at 1.23MiB/s
+[download] Finished downloading playlist: DNS tunneling dnstt Reverse proxy tunnel explained
+[10:47:34] [INFO] [20/30] دانلود توربو ویدیو (کالبدشکافی توپولوژی شبکه ایران (AS12880)، جداسازی BGP در شبکه ملی اطلاعات و ۵ سطح فنی قطعی اینترنت)...
+[youtube:search] Extracting URL: ytsearch1:BGP internet shutdown analysis OONI Cloudflare Radar
+[download] Downloading playlist: BGP internet shutdown analysis OONI Cloudflare Radar
+[youtube:search] query "BGP internet shutdown analysis OONI Cloudflare Radar": Downloading web client config
+[youtube:search] query "BGP internet shutdown analysis OONI Cloudflare Radar" page 1: Downloading API JSON
+[youtube:search] Playlist BGP internet shutdown analysis OONI Cloudflare Radar: Downloading 0 items
+[download] Finished downloading playlist: BGP internet shutdown analysis OONI Cloudflare Radar
+[10:47:39] [INFO] [21/30] دانلود توربو ویدیو (هک و امنیت شبکه های بی سیم: شکار دست تکانی WPA2، حمله PMKID و تحلیل رمزنگاری Dragonfly در WPA3)...
+[youtube:search] Extracting URL: ytsearch1:WPA2 4 way handshake PMKID WPA3 Dragonblood explained
+[download] Downloading playlist: WPA2 4 way handshake PMKID WPA3 Dragonblood explained
+[youtube:search] query "WPA2 4 way handshake PMKID WPA3 Dragonblood explained": Downloading web client config
+[youtube:search] query "WPA2 4 way handshake PMKID WPA3 Dragonblood explained" page 1: Downloading API JSON
+[youtube:search] Playlist WPA2 4 way handshake PMKID WPA3 Dragonblood explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=X49lIPHcurE
+[youtube] X49lIPHcurE: Downloading initial data API JSON
+[youtube] X49lIPHcurE: Downloading android player API JSON
+[youtube] X49lIPHcurE: Downloading iframe API JS
+[youtube] X49lIPHcurE: Downloading player a5c2aafe-main
+[youtube] X49lIPHcurE: Downloading web player API JSON
+[info] X49lIPHcurE: Downloading subtitles: en, en-en, en-orig
+[info] X49lIPHcurE: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en.vtt
+[download] 100% of   27.31KiB in 00:00:00 at 48.77KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en-en.vtt
+[download] 100% of   27.31KiB in 00:00:00 at 51.61KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   31.49KiB in 00:00:00 at 56.02KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_01\video_01.mp4
+[download] 100% of   45.03MiB in 00:00:32 at 1.37MiB/s
+[download] Finished downloading playlist: WPA2 4 way handshake PMKID WPA3 Dragonblood explained
+[10:48:23] [INFO] [22/30] دانلود توربو ویدیو (حملات لایه ۲ و ۳: مسموم سازی ARP، سرریز جدول مک، پرش دوتایی VLAN و ربایش مسیر BGP (همراه با دفاع DAI و RPKI))...
+[youtube:search] Extracting URL: ytsearch1:ARP poisoning VLAN hopping Dynamic ARP Inspection explained
+[download] Downloading playlist: ARP poisoning VLAN hopping Dynamic ARP Inspection explained
+[youtube:search] query "ARP poisoning VLAN hopping Dynamic ARP Inspection explained": Downloading web client config
+[youtube:search] query "ARP poisoning VLAN hopping Dynamic ARP Inspection explained" page 1: Downloading API JSON
+[youtube:search] Playlist ARP poisoning VLAN hopping Dynamic ARP Inspection explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=HwbTKaIvL6s
+[youtube] HwbTKaIvL6s: Downloading initial data API JSON
+[youtube] HwbTKaIvL6s: Downloading android player API JSON
+[youtube] HwbTKaIvL6s: Downloading iframe API JS
+[youtube] HwbTKaIvL6s: Downloading player a5c2aafe-main
+[youtube] HwbTKaIvL6s: Downloading web player API JSON
+[info] HwbTKaIvL6s: Downloading subtitles: en, en-en
+[info] HwbTKaIvL6s: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_02\video_02.en.vtt
+[download] 100% of   34.71KiB in 00:00:00 at 64.30KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_02\video_02.en-en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_02\video_02.en-en.vtt
+[download] 100% of   34.71KiB in 00:00:00 at 64.99KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_02\video_02.mp4
+[download] 100% of   41.18MiB in 00:00:32 at 1.28MiB/s
+[download] Finished downloading playlist: ARP poisoning VLAN hopping Dynamic ARP Inspection explained
+[10:49:05] [INFO] [23/30] دانلود توربو ویدیو (کالبدشکافی ریاضی حمله کامینسکی به DNS (پارادوکس روز تولد)، SYN Flood و شاهکار دفاعی SYN Cookies در کرنل)...
+[youtube:search] Extracting URL: ytsearch1:Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained
+[download] Downloading playlist: Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained
+[youtube:search] query "Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained": Downloading web client config
+[youtube:search] query "Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained" page 1: Downloading API JSON
+[youtube:search] Playlist Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained: Downloading 0 items
+[download] Finished downloading playlist: Kaminsky DNS cache poisoning attack DNSSEC SYN cookies explained
+[10:49:10] [INFO] [24/30] دانلود توربو ویدیو (هک شبکه های سازمانی و Active Directory: مسموم سازی LLMNR، بازپخش SMB و کالبدشکافی Kerberos (TGT/TGS/DCSync))...
+[youtube:search] Extracting URL: ytsearch1:Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained
+[download] Downloading playlist: Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained
+[youtube:search] query "Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained": Downloading web client config
+[youtube:search] query "Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained" page 1: Downloading API JSON
+[youtube:search] Playlist Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=aXQggrLqqrs
+[youtube] aXQggrLqqrs: Downloading initial data API JSON
+[youtube] aXQggrLqqrs: Downloading android player API JSON
+[youtube] aXQggrLqqrs: Downloading iframe API JS
+[youtube] aXQggrLqqrs: Downloading player a5c2aafe-main
+[youtube] aXQggrLqqrs: Downloading web player API JSON
+[info] aXQggrLqqrs: Downloading subtitles: en, en-orig
+[info] aXQggrLqqrs: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_04\video_04.en.vtt
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_04\video_04.en-orig.vtt
+[download] 100% of   14.23KiB in 00:00:01 at 11.04KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_05_Offensive_and_Defensive_Network_Security_Red_Blue_Team\ready\video_04\video_04.mp4
+[download] 100% of   12.64MiB in 00:00:11 at 1.14MiB/s
+[download] Finished downloading playlist: Active Directory Kerberoasting LLMNR Poisoning SMB Relay explained
+[10:49:35] [INFO] [25/30] دانلود توربو ویدیو (آسیب پذیری های سطح پایین در سرویس های شبکه (سرریز بافر پشته در C) و ساخت پکت خام بیت به بیت با Scapy)...
+[youtube:search] Extracting URL: ytsearch1:pwn college network security buffer overflow scapy packet crafting
+[download] Downloading playlist: pwn college network security buffer overflow scapy packet crafting
+[youtube:search] query "pwn college network security buffer overflow scapy packet crafting": Downloading web client config
+[youtube:search] query "pwn college network security buffer overflow scapy packet crafting" page 1: Downloading API JSON
+[youtube:search] Playlist pwn college network security buffer overflow scapy packet crafting: Downloading 0 items
+[download] Finished downloading playlist: pwn college network security buffer overflow scapy packet crafting
+[10:49:40] [INFO] [26/30] دانلود توربو ویدیو (برنامه نویسی eBPF و XDP در هسته لینوکس: پردازش و فیلترینگ ده ها میلیون بسته در ثانیه روی کارت شبکه (Liz Rice))...
+[youtube:search] Extracting URL: ytsearch1:Liz Rice eBPF XDP networking explained
+[download] Downloading playlist: Liz Rice eBPF XDP networking explained
+[youtube:search] query "Liz Rice eBPF XDP networking explained": Downloading web client config
+[youtube:search] query "Liz Rice eBPF XDP networking explained" page 1: Downloading API JSON
+[youtube:search] Playlist Liz Rice eBPF XDP networking explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=0p987hCplbk
+[youtube] 0p987hCplbk: Downloading initial data API JSON
+[youtube] 0p987hCplbk: Downloading android player API JSON
+[youtube] 0p987hCplbk: Downloading iframe API JS
+[youtube] 0p987hCplbk: Downloading player a5c2aafe-main
+[youtube] 0p987hCplbk: Downloading web player API JSON
+[info] 0p987hCplbk: Downloading subtitles: en-orig, en
+[info] 0p987hCplbk: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_01\video_01.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_01\video_01.en-orig.vtt
+[download] 100% of   41.88KiB in 00:00:00 at 72.74KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_01\video_01.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_01\video_01.en.vtt
+[download] 100% of   41.88KiB in 00:00:00 at 73.02KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_01\video_01.mp4
+[download] 100% of   48.91MiB in 00:00:37 at 1.31MiB/s
+[download] Finished downloading playlist: Liz Rice eBPF XDP networking explained
+[10:50:27] [INFO] [27/30] دانلود توربو ویدیو (معماری Cilium و جایگزینی کامل iptables با جداول هش eBPF در شبکه های ابری و داکر)...
+[youtube:search] Extracting URL: ytsearch1:Cilium eBPF networking replacing iptables explained
+[download] Downloading playlist: Cilium eBPF networking replacing iptables explained
+[youtube:search] query "Cilium eBPF networking replacing iptables explained": Downloading web client config
+[youtube:search] query "Cilium eBPF networking replacing iptables explained" page 1: Downloading API JSON
+[youtube:search] Playlist Cilium eBPF networking replacing iptables explained: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=slJP_CS5XcE
+[youtube] slJP_CS5XcE: Downloading initial data API JSON
+[youtube] slJP_CS5XcE: Downloading android player API JSON
+[youtube] slJP_CS5XcE: Downloading iframe API JS
+[youtube] slJP_CS5XcE: Downloading player a5c2aafe-main
+[youtube] slJP_CS5XcE: Downloading web player API JSON
+[info] slJP_CS5XcE: Downloading subtitles: en-orig, en
+[info] slJP_CS5XcE: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_02\video_02.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_02\video_02.en-orig.vtt
+[download] 100% of   29.12KiB in 00:00:00 at 55.53KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_02\video_02.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_02\video_02.en.vtt
+[download] 100% of   29.12KiB in 00:00:00 at 57.99KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_02\video_02.mp4
+[download]  58.0% of   51.00MiB at    1.71MiB/s ETA 00:12[download] Got error: HTTPSConnectionPool(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Read timed out.. Retrying (1/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (2/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (3/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (4/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (5/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (6/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (7/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (8/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (9/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Retrying (10/10)...
+[download] Got error: HTTPSConnection(host='rr4---sn-ajab55-cx.googlevideo.com', port=443): Failed to resolve 'rr4---sn-ajab55-cx.googlevideo.com' ([Errno 11001] getaddrinfo failed). Giving up after 10 retries
+
+[download] Finished downloading playlist: Cilium eBPF networking replacing iptables explained
+[10:53:29] [INFO] [28/30] دانلود توربو ویدیو (شبیه سازی ۱۰۰٪ آفلاین اینترنت جهانی، روترهای BGP/OSPF با FRRouting، Containerlab و Linux netns روی لپ تاپ)...
+[youtube:search] Extracting URL: ytsearch1:Containerlab FRRouting BGP lab Linux network namespaces tutorial
+[download] Downloading playlist: Containerlab FRRouting BGP lab Linux network namespaces tutorial
+[youtube:search] query "Containerlab FRRouting BGP lab Linux network namespaces tutorial": Downloading web client config
+[youtube:search] query "Containerlab FRRouting BGP lab Linux network namespaces tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Containerlab FRRouting BGP lab Linux network namespaces tutorial: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=WC92lYKN2Pg
+[youtube] WC92lYKN2Pg: Downloading initial data API JSON
+[youtube] WC92lYKN2Pg: Downloading android player API JSON
+[youtube] WC92lYKN2Pg: Downloading android player API JSON
+[youtube] WC92lYKN2Pg: Downloading iframe API JS
+[youtube] WC92lYKN2Pg: Downloading player f5321ed3-main
+[youtube] WC92lYKN2Pg: Downloading web player API JSON
+[info] WC92lYKN2Pg: Downloading subtitles: en-orig, en
+[info] WC92lYKN2Pg: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_03\video_03.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_03\video_03.en-orig.vtt
+[download] 100% of   57.95KiB in 00:00:00 at 89.92KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_03\video_03.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_03\video_03.en.vtt
+[download] 100% of   57.95KiB in 00:00:00 at 89.06KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_03\video_03.mp4
+[download] 100% of   35.81MiB in 00:00:26 at 1.36MiB/s
+[download] Finished downloading playlist: Containerlab FRRouting BGP lab Linux network namespaces tutorial
+[10:54:16] [INFO] [29/30] دانلود توربو ویدیو (شکار تهدیدات شبکه (Blue Team): نوشتن قوانین تشخیص نفوذ در Suricata و اسکریپت نویسی تحلیل ترافیک در Zeek)...
+[youtube:search] Extracting URL: ytsearch1:Suricata IDS rules Zeek network security monitoring tutorial
+[download] Downloading playlist: Suricata IDS rules Zeek network security monitoring tutorial
+[youtube:search] query "Suricata IDS rules Zeek network security monitoring tutorial": Downloading web client config
+[youtube:search] query "Suricata IDS rules Zeek network security monitoring tutorial" page 1: Downloading API JSON
+[youtube:search] Playlist Suricata IDS rules Zeek network security monitoring tutorial: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=WBid7AZ5w4A
+[youtube] WBid7AZ5w4A: Downloading initial data API JSON
+[youtube] WBid7AZ5w4A: Downloading android player API JSON
+[youtube] WBid7AZ5w4A: Downloading iframe API JS
+[youtube] WBid7AZ5w4A: Downloading player a5c2aafe-main
+[youtube] WBid7AZ5w4A: Downloading web player API JSON
+[info] WBid7AZ5w4A: Downloading subtitles: en, en-orig
+[info] WBid7AZ5w4A: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_04\video_04.en.vtt
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_04\video_04.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_04\video_04.en-orig.vtt
+[download] 100% of   11.86KiB in 00:00:01 at 8.48KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_04\video_04.mp4
+[download] 100% of   15.32MiB in 00:00:14 at 1.05MiB/s
+[download] Finished downloading playlist: Suricata IDS rules Zeek network security monitoring tutorial
+[10:54:50] [INFO] [30/30] دانلود توربو ویدیو (طراحی و پیاده سازی یک پروتکل شبکه رمزنگاری شده و مقاوم در برابر DPI از صفر مطلق (پروژه نهایی))...
+[youtube:search] Extracting URL: ytsearch1:Designing custom network protocol cryptography framing socket programming
+[download] Downloading playlist: Designing custom network protocol cryptography framing socket programming
+[youtube:search] query "Designing custom network protocol cryptography framing socket programming": Downloading web client config
+[youtube:search] query "Designing custom network protocol cryptography framing socket programming" page 1: Downloading API JSON
+[youtube:search] Playlist Designing custom network protocol cryptography framing socket programming: Downloading 1 items of 1
+[download] Downloading item 1 of 1
+[youtube] Extracting URL: https://www.youtube.com/watch?v=D26sUZ6DHNQ
+[youtube] D26sUZ6DHNQ: Downloading initial data API JSON
+[youtube] D26sUZ6DHNQ: Downloading android player API JSON
+[youtube] D26sUZ6DHNQ: Downloading iframe API JS
+[youtube] D26sUZ6DHNQ: Downloading player a5c2aafe-main
+[youtube] D26sUZ6DHNQ: Downloading web player API JSON
+[info] D26sUZ6DHNQ: Downloading subtitles: en-orig, en
+[info] D26sUZ6DHNQ: Downloading 1 format(s): 18
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_05\video_05.en-orig.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_05\video_05.en-orig.vtt
+[download] 100% of   21.42KiB in 00:00:00 at 26.50KiB/s
+[info] Writing video subtitles to: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_05\video_05.en.vtt
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_05\video_05.en.vtt
+[download] 100% of   21.42KiB in 00:00:00 at 32.65KiB/s
+[download] Destination: D:\network_sec_project\1_First_Principles_Network_and_Security_Course\Phase_06_Linux_Kernel_eBPF_XDP_and_Offline_Network_Emulation\ready\video_05\video_05.mp4
+[download] 100% of   23.71MiB in 00:00:17 at 1.37MiB/s
+[download] Finished downloading playlist: Designing custom network protocol cryptography framing socket programming
+
+================================================================================
+[10:55:20] [INFO] گام ۲/۳: اعتبارسنجی و ترجمه زیرنویس های فارسی 30 درس شبکه و امنیت...
+================================================================================

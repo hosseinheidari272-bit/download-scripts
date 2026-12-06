@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Course Master Pipeline & Script Studio</title>
+    <meta name="description" content="سیستم جامع تولید، مدیریت و دانلود اسکریپت خودکار دانلود دوره هوش مصنوعی (۵۷ ویدیو، ترجمه زیرنویس SubFlow AI، دوبله فارسی با الگوریتم WSOLA و مخزن بقا آفلاین در مسیر D:\ai_project)" />
+    <meta property="og:title" content="AI Course Master Pipeline & Script Studio" />
+    <meta property="og:description" content="سیستم جامع تولید، مدیریت و دانلود اسکریپت خودکار دانلود دوره هوش مصنوعی (۵۷ ویدیو، ترجمه زیرنویس SubFlow AI، دوبله فارسی با الگوریتم WSOLA و مخزن بقا آفلاین در مسیر D:\ai_project)" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Non-blocking asynchronous font loading: fails gracefully on Iran intranet without blocking paint -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Vazirmatn:wght@400;500;600;700&display=swap" />
+    </noscript>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#020617" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+    <script>
+      // Register service worker for full offline resilience
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
+

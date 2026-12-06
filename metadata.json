@@ -1,0 +1,6 @@
+{
+  "name": "AI Course Master Pipeline & Script Studio",
+  "description": "سیستم جامع تولید، مدیریت و دانلود اسکریپت خودکار دانلود دوره هوش مصنوعی (۵۷ ویدیو، ترجمه زیرنویس SubFlow AI، دوبله فارسی با الگوریتم WSOLA و مخزن بقا آفلاین در مسیر D:\\ai_project)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

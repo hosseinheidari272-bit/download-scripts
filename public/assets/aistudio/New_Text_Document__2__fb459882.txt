@@ -1,0 +1,194 @@
+Microsoft Windows [Version 10.0.19045.6456]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\laptop_hosting_project>python -c "import os; p='.'; tot_b=0; tot_f=0; print('='*80); print(f'Target: {os.path.abspath(p)}'); print('='*80); [print(f'FOLDER: {r} [{len(fs)} files]') or [print(f'   -> {f} ({os.path.getsize(os.path.join(r, f))/(1024*1024):.2f} MB)') for f in sorted(fs)] for r, ds, fs in os.walk(p)]; tot_b=sum(os.path.getsize(os.path.join(r, f)) for r, ds, fs in os.walk(p) for f in fs if os.path.isfile(os.path.join(r, f))); tot_f=sum(len(fs) for r, ds, fs in os.walk(p)); print('='*80); print(f'TOTAL: {tot_f} files | {tot_b/(1024*1024):.2f} MB ({tot_b/(1024*1024*1024):.2f} GB)'); print('='*80)"
+================================================================================
+Target: D:\laptop_hosting_project
+================================================================================
+FOLDER: . [2 files]
+   -> laptop_admin_and_web_hosting_master_pipeline.py (0.13 MB)
+   -> laptop_hosting_translation_memory.json (0.09 MB)
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault [0 files]
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault\01_python_web_and_admin_wheels [0 files]
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault\02_web_hosting_and_tunnel_repos [0 files]
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault\03_essential_laptop_tools [0 files]
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault\04_why_and_how_encyclopedia_fa [1 files]
+   -> MASTER_WHY_AND_HOW_ENCYCLOPEDIA_FA.md (0.05 MB)
+FOLDER: .\00_Laptop_And_Hosting_Offline_Vault\05_interactive_cmd_powershell_hosting_labs [1 files]
+   -> instant_laptop_webserver.py (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_01 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_01_dubbed_fa.wav (3.23 MB)
+   -> video_01_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_02 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_02_dubbed_fa.wav (3.23 MB)
+   -> video_02_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_03 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_03_dubbed_fa.wav (3.23 MB)
+   -> video_03_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_04 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_04_dubbed_fa.wav (3.23 MB)
+   -> video_04_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\ready\video_05 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_05_dubbed_fa.wav (2.60 MB)
+   -> video_05_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_01_Laptop_Architecture_Windows_Internals_And_Filesystems\to get [11 files]
+   -> MISSING_VIDEOS_MANIFEST.txt (0.00 MB)
+   -> video_01.en.srt (0.00 MB)
+   -> video_01.fa.srt (0.00 MB)
+   -> video_02.en.srt (0.00 MB)
+   -> video_02.fa.srt (0.00 MB)
+   -> video_03.en.srt (0.00 MB)
+   -> video_03.fa.srt (0.00 MB)
+   -> video_04.en.srt (0.00 MB)
+   -> video_04.fa.srt (0.00 MB)
+   -> video_05.en.srt (0.00 MB)
+   -> video_05.fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_01 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_01_dubbed_fa.wav (3.23 MB)
+   -> video_01_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_02 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_02_dubbed_fa.wav (2.60 MB)
+   -> video_02_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_03 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_03_dubbed_fa.wav (2.60 MB)
+   -> video_03_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_04 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_04_dubbed_fa.wav (3.23 MB)
+   -> video_04_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\ready\video_05 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_05_dubbed_fa.wav (2.60 MB)
+   -> video_05_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting\to get [11 files]
+   -> MISSING_VIDEOS_MANIFEST.txt (0.00 MB)
+   -> video_01.en.srt (0.00 MB)
+   -> video_01.fa.srt (0.00 MB)
+   -> video_02.en.srt (0.00 MB)
+   -> video_02.fa.srt (0.00 MB)
+   -> video_03.en.srt (0.00 MB)
+   -> video_03.fa.srt (0.00 MB)
+   -> video_04.en.srt (0.00 MB)
+   -> video_04.fa.srt (0.00 MB)
+   -> video_05.en.srt (0.00 MB)
+   -> video_05.fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_01 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_01_dubbed_fa.wav (3.23 MB)
+   -> video_01_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_02 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_02_dubbed_fa.wav (2.60 MB)
+   -> video_02_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_03 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_03_dubbed_fa.wav (2.60 MB)
+   -> video_03_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_04 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_04_dubbed_fa.wav (2.60 MB)
+   -> video_04_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\ready\video_05 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_05_dubbed_fa.wav (2.60 MB)
+   -> video_05_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation\to get [11 files]
+   -> MISSING_VIDEOS_MANIFEST.txt (0.00 MB)
+   -> video_01.en.srt (0.00 MB)
+   -> video_01.fa.srt (0.00 MB)
+   -> video_02.en.srt (0.00 MB)
+   -> video_02.fa.srt (0.00 MB)
+   -> video_03.en.srt (0.00 MB)
+   -> video_03.fa.srt (0.00 MB)
+   -> video_04.en.srt (0.00 MB)
+   -> video_04.fa.srt (0.00 MB)
+   -> video_05.en.srt (0.00 MB)
+   -> video_05.fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_01 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_01_dubbed_fa.wav (3.23 MB)
+   -> video_01_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_02 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_02_dubbed_fa.wav (2.60 MB)
+   -> video_02_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_03 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_03_dubbed_fa.wav (2.60 MB)
+   -> video_03_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_04 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_04_dubbed_fa.wav (2.60 MB)
+   -> video_04_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\ready\video_05 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_05_dubbed_fa.wav (2.60 MB)
+   -> video_05_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server\to get [11 files]
+   -> MISSING_VIDEOS_MANIFEST.txt (0.00 MB)
+   -> video_01.en.srt (0.00 MB)
+   -> video_01.fa.srt (0.00 MB)
+   -> video_02.en.srt (0.00 MB)
+   -> video_02.fa.srt (0.00 MB)
+   -> video_03.en.srt (0.00 MB)
+   -> video_03.fa.srt (0.00 MB)
+   -> video_04.en.srt (0.00 MB)
+   -> video_04.fa.srt (0.00 MB)
+   -> video_05.en.srt (0.00 MB)
+   -> video_05.fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready [0 files]
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_01 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_01_dubbed_fa.wav (3.23 MB)
+   -> video_01_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_02 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_02_dubbed_fa.wav (2.60 MB)
+   -> video_02_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_03 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_03_dubbed_fa.wav (2.60 MB)
+   -> video_03_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_04 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_04_dubbed_fa.wav (2.60 MB)
+   -> video_04_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\ready\video_05 [3 files]
+   -> WHY_AND_HOW_STUDY_GUIDE_FA.md (0.00 MB)
+   -> video_05_dubbed_fa.wav (2.60 MB)
+   -> video_05_fa.srt (0.00 MB)
+FOLDER: .\1_Laptop_CMD_PowerShell_And_Web_Hosting_Course\Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting\to get [11 files]
+   -> MISSING_VIDEOS_MANIFEST.txt (0.00 MB)
+   -> video_01.en.srt (0.00 MB)
+   -> video_01.fa.srt (0.00 MB)
+   -> video_02.en.srt (0.00 MB)
+   -> video_02.fa.srt (0.00 MB)
+   -> video_03.en.srt (0.00 MB)
+   -> video_03.fa.srt (0.00 MB)
+   -> video_04.en.srt (0.00 MB)
+   -> video_04.fa.srt (0.00 MB)
+   -> video_05.en.srt (0.00 MB)
+   -> video_05.fa.srt (0.00 MB)
+================================================================================
+TOTAL: 134 files | 71.18 MB (0.07 GB)
+================================================================================
+
+D:\laptop_hosting_project>

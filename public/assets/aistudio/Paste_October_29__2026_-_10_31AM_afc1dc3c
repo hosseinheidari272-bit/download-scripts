@@ -1,0 +1,348 @@
+================================================================================
+بخش اول: تمام ویژگی‌ها، معماری، وظایف و کالبدشکافی خطاهای رفع‌شده
+================================================================================
+
+۱. هدف اصلی اسکریپت (به زبان ساده)
+ساخت یک سیستم کاملاً خودکار، آفلاین و موازی در مسیر D:\ai_project که بتواند بدون نیاز به دخالت مداوم کاربر، تمام دوره‌های آموزشی هوش مصنوعی (نقشه راه جامع AI + دوره ۲۱ درس Generative AI مایکروسافت)، کتاب‌های مرجع، ریپوزیتوری‌های گیت‌هاب، پکیج‌های پایتون و مدل‌های محلی را دانلود کند، زیرنویس‌ها و کتاب‌ها را به فارسی روان ترجمه نماید و برای هر ویدیو یک فایل صوتی دوبله فارسی یکپارچه بسازد.
+
+--------------------------------------------------------------------------------
+۲. منوها و حالت‌های اجرایی برنامه
+--------------------------------------------------------------------------------
+هنگام شروع برنامه، ۴ گزینه اصلی و یک زیرمنوی شبکه به کاربر نمایش داده می‌شود:
+
+الف) گزینه‌های اصلی:
+1. حالت تست (گزینه ۱): از تمام ویدیوها و ابزارها فقط یک نمونه ۱ تا ۲ مگابایتی (۱۲ ثانیه اول ویدیو با کیفیت پایین و ۸ خط اول زیرنویس) دانلود و دوبله می‌کند تا سلامت کل پایپلاین با مصرف حدود ۱۰۰ تا ۲۰۰ مگابایت تست شود.
+2. اجرای کامل همه‌چیز (گزینه ۲): دانلود کامل ویدیوها (با اولویت کیفیت 480p و در صورت نبود 720p)، زیرنویس‌ها، ترجمه، دوبله، کتاب‌ها، مخازن گیت، پکیج‌های پایتون (Wheels)، دیتاست‌ها و مدل‌های هوش مصنوعی.
+3. پاکسازی فایل‌های تست (گزینه ۳): حذف یک‌جای تمام فایل‌ها و پوشه‌های تست ایجادشده در گزینه ۱ بدون دست زدن به فایل‌های اصلی دانلودشده.
+4. حالت ویژه ویدیوها و ترجمه (گزینه ۴): فقط ویدیوها، زیرنویس‌ها، دوبله فارسی و ترجمه کتاب‌ها و راهنماهای متنی را انجام می‌دهد؛ اما دانلود مدل‌های سنگین، نصبی‌ها و پکیج‌ها را رد می‌کند و لینک مستقیم آن‌ها را در فایل PHONE_DIRECT_DOWNLOAD_LINKS.txt می‌گذارد تا کاربر با گوشی دانلود و منتقل کند. (همچنین چون VS Code روی سیستم نصب است، دانلود افزونه‌های VSIX را به طور خودکار رد می‌کند).
+
+ب) زیرمنوی نحوه اتصال به اینترنت:
+- حالت ۱ (اتصال هوشمند خودکار ۵ مرحله‌ای): اسکریپت کنترل گوشی و لپ‌تاپ را به دست می‌گیرد:
+  1. روشن کردن VPN روی گوشی (JumpJumpVPN و در صورت عدم اتصال، سوییچ به Psiphon به عنوان پلن B) روی سرور غیراروپایی (مثل آمریکا)، مدیریت و بستن تبلیغات ۱۰ ثانیه‌ای با کلید بازگشت، و کشیدن صفحه به پایین (Pull-to-Refresh) برای گرفتن تیک سبز.
+  2. روشن کردن تترینگ USB در برنامه PdaNet+ گوشی و بررسی اینکه تونل VPN گوشی (tun0) قطع نشده باشد.
+  3. بستن هرگونه اتصال گیرکرده (Connecting...) در Proton VPN لپ‌تاپ.
+  4. اتصال PdaNet+ روی لپ‌تاپ از طریق منوی مخفی System Tray ویندوز و اطمینان از برقراری اینترنت واقعی.
+  5. اتصال مجدد Proton VPN روی لپ‌تاپ برای عبور ترافیک نهایی.
+- حالت ۲ (اتصال دستی توسط کاربر): اسکریپت مطلقاً به تنظیمات گوشی، ADB، PdaNet یا Proton VPN دست نمی‌زند و با اینترنت فعلی سیستم دانلود را شروع می‌کند. اگر وسط کار اینترنت قطع شود، بدون دستکاری شبکه فقط صبر می‌کند تا کاربر خودش اینترنت را وصل کند و سپس دقیقاً از ادامه فایل، دانلود را از سر می‌گیرد.
+
+--------------------------------------------------------------------------------
+۳. وظایف و موتورهای داخلی اسکریپت
+--------------------------------------------------------------------------------
+1. معماری موازی (Producer-Consumer):
+   در حالی که دانلودر مشغول دانلود ویدیوی شماره ۲ است، یک ورکر پس‌زمینه (Background Thread) به طور همزمان زیرنویس ویدیوی شماره ۱ را ترجمه و دوبله می‌کند تا زمان تلف نشود.
+
+2. موتور ترجمه زیرنویس (SubFlow AI):
+   - پاکسازی تگ‌های اضافی زیرنویس، حذف خطوط تکراری و دسته‌بندی زیرنویس‌ها در گروه‌های ۳۵تایی.
+   - ترجمه به فارسی محاوره‌ای روان با حفظ کلمات تخصصی برنامه‌نویسی و هوش مصنوعی به انگلیسی (مثل Tensor, Gradient, PyTorch).
+   - ذخیره حافظه ترجمه روی دیسک تا جملات تکراری دوباره ترجمه نشوند، و استفاده از مترجم رایگان گوگل (GTX) به عنوان پشتیبان در صورت خطای شبکه.
+
+3. استودیوی دوبله فارسی (تولید تک‌فایل صوتی مستر):
+   - تبدیل اعداد و اصطلاحات انگلیسی به تلفظ فارسی (مثلاً PyTorch به پای‌تورچ).
+   - تولید صدا با موتور edge-tts (صدای فرید: fa-IR-FaridNeural).
+   - حذف سکوت‌های ابتدا و انتهای هر قطعه و تنظیم سرعت صدا با الگوریتم WSOLA تا دقیقاً در بازه زمانی زیرنویس جا بگیرد.
+   - چسباندن تمام قطعات در ترتیب زمانی دقیق و ساخت فقط یک فایل صوتی واحد به نام video_XX_dubbed_fa.wav برای هر ویدیو و پاک کردن کامل پوشه موقت _dub_cache.
+
+4. مدیریت هوشمند هوش مصنوعی (API + دو پنجره کروم Google AI Studio):
+   - چرخش خودکار بین ۳ کلید API برای جلوگیری از محدودیت تعداد درخواست در دقیقه.
+   - پنجره اول کروم (مترجم و ناظر): استفاده از مدل سریع gemini-3.5-flash زمانی که سهمیه کلیدهای API تمام شود (برای ترجمه زیرنویس‌ها و کتاب‌ها).
+   - پنجره دوم کروم (پزشک کد / دیباگر خودکار): استفاده انحصاری از مدل قدرتمند Argon 4 (argon) برای بررسی خطاها، آپلود فایل اسکریپت (بدون کپی کردن کد در کلیپ‌بورد) و دریافت کد کامل و خلاصه‌نشده جهت اصلاح خودکار.
+
+5. نمایش زنده درصد پیشرفت و قابلیت ادامه (Resume):
+   - نمایش لحظه‌ای درصد پیشرفت هر ویدیو به همراه شمارنده و درصد پیشرفت کل دوره (از مجموع ۵۷ ویدیو).
+   - ثبت تمام مراحل انجام‌شده در فایل چک‌پوینت تا در صورت بسته شدن برنامه، هیچ کاری از اول تکرار نشود.
+
+--------------------------------------------------------------------------------
+۴. کالبدشکافی تمام خطاهایی که رخ داد و توصیه‌های فنی حیاتی
+--------------------------------------------------------------------------------
+1. خطای نادیده گرفتن حالت اتصال دستی (گزینه ۲):
+   - مشکل چه بود؟ متغیر skip_automated_network در منوی شروع تغییر می‌کرد، اما داخل توابع شروع شبکه و مانیتورینگ پس‌زمینه (Heartbeat) چک نمی‌شد و اسکریپت دوباره سراغ ۵ مرحله اتوماتیک می‌رفت.
+   - راه‌حل اعمال‌شده: قرار دادن شرط بررسی حالت دستی در ابتدای تمام توابع شبکه و حلقه مانیتورینگ ۲۰ ثانیه‌ای.
+
+2. خطای کرش دوبله با پیام IndexError: list index out of range:
+   - مشکل چه بود؟ در الگوریتم کشش زمانی صدا (time_stretch_wsola_pcm16)، در آخرین فریم صوتی، جمع شدن موقعیت خروجی با اندازه پنجره از طول کل آرایه صوتی رد می‌شد و برنامه کرش می‌کرد.
+   - راه‌حل اعمال‌شده: محدود کردن حلقه به out_pos + hop_out + win_size <= out_len و کنترل سقف ایندکس با min().
+
+3. خطای خروج کاذب در ارتقای دسترسی ادمین (SystemExit: 0):
+   - مشکل چه بود؟ وقتی اسکریپت خودش را به حالت Run as Administrator ارتقا می‌داد، فرآیند قبلی را با sys.exit(0) می‌بست. چون در انتهای کد از except BaseException استفاده شده بود، خروج طبیعی برنامه به عنوان کرش تلقی می‌شد و بی‌مورد دکتر کد را فعال می‌کرد.
+   - راه‌حل اعمال‌شده: تغییر مدیریت خطای انتهای برنامه به except Exception تا خروج‌های سیستمی (SystemExit و KeyboardInterrupt) نادیده گرفته شوند.
+
+4. خطای باز شدن تبلیغات در JumpJumpVPN و پنجره Feedback در کروم:
+   - مشکل چه بود؟ کلیک روی دکمه اتصال VPN گوشی باعث باز شدن تبلیغ ویدیویی و هدایت به مرورگر سامسونگ یا پلی‌استور می‌شد. همچنین در کروم، قطع لحظه‌ای اینترنت صفحه خطای ۵۲۰ و کادر Send Feedback را باز می‌کرد و اسکریپت متن را جای پرامپت در کادر فیدبک می‌نوشت.
+   - راه‌حل اعمال‌شده: افزودن مکث ۱۰ ثانیه‌ای برای اتمام تبلیغ گوشی + ارسال کلید KEYCODE_BACK برای بستن تبلیغ و مرورگر مزاحم، و ارسال کلید Escape در کروم قبل از تایپ پرامپت.
+
+5. خطای قفل بودن دیتابیس کوکی کروم (Could not copy Chrome cookie database):
+   - مشکل چه بود؟ مرورگر کروم در ویندوز هنگام باز بودن، فایل کوکی‌های خود را به صورت انحصاری قفل می‌کند؛ بنابراین دستور مستقیم --cookies-from-browser chrome در yt-dlp با خطای دسترسی مواجه می‌شد.
+   - راه‌حل و توصیه: یا باید فایل کوکی با دسترسی اشتراکی ویندوز (FileShare.ReadWrite) به یک پوشه موقت کپی شود و یا با افزونه‌ای مثل Get cookies.txt LOCALLY یک بار کوکی یوتیوب در فایل D:\ai_project\cookies.txt ذخیره شود تا yt-dlp مستقیماً و بدون درگیری با قفل کروم از آن بخواند.
+
+6. خطای aria2c exited with code 22 در دانلود ویدیوهای یوتیوب:
+   - مشکل چه بود؟ لینک‌های استریم یوتیوب (googlevideo.com) به هدرها و امضای کلاینت استخراج‌کننده حساس هستند. وقتی لینک به برنامه بیرونی aria2c با ۱۶ اتصال همزمان داده شد، سرور یوتیوب درخواست را رد کرد و کد خطای ۲۲ (معادل HTTP 403) داد.
+   - راه‌حل اعمال‌شده: استفاده از aria2c فقط برای دانلود فایل‌های مستقیم (مدل‌ها، کتاب‌ها و ابزارها) و استفاده از دانلودر چندرشته‌ای داخلی خود yt-dlp (--concurrent-fragments 8) برای ویدیوهای یوتیوب.
+
+7. خطای HTTP Error 429: Too Many Requests روی زیرنویس‌های یوتیوب:
+   - مشکل چه بود؟ درخواست همزمان تمام زیرنویس‌های فرعی انگلیسی (en.*,en) باعث می‌شد یوتیوب بعد از دانلود چند فایل اول (مثل en-CA و en-orig)، روی زیرنویس‌های بعدی خطای ۴۲۹ بدهد و کل دانلود ویدیو متوقف شود.
+   - راه‌حل اعمال‌شده: محدود کردن درخواست به فقط یک زیرنویس اصلی (--sub-lang en)، افزودن فلگ --ignore-errors (تا خطای زیرنویس هرگز دانلود ویدیو را متوقف نکند) و عدم درخواست مجدد زیرنویس در صورتی که فایل زیرنویس از تلاش قبلی در پوشه موجود است.
+
+8. خطای HTTP Error 403: Forbidden و Sign in to confirm you're not a bot در یوتیوب (مهم‌ترین نکته برای اجرای بدون خطا):
+   - مشکل چیست؟ یوتیوب در سال ۲۰۲۶ سیستم ضدربات و توکن‌های استریم (SABR / PO Token) را روی آی‌پی‌های VPN به شدت سخت‌گیرانه کرده است. اگر yt-dlp بدون کوکی معتبر و بدون Runtime جاوااسکریپت درخواست بدهد، کلاینت‌های موبایل/اندروید با خطای Sign in to confirm you're not a bot و کلاینت‌های وب به دلیل حل نشدن چالش رمزنگاری (n challenge) با خطای HTTP 403: Forbidden مسدود می‌شوند.
+   - توصیه طلایی برای حل ۱۰۰٪ و دائمی این خطا در ویندوز:
+     1) آپدیت بودن yt-dlp به آخرین نسخه روز: همیشه قبل از اجرا مطمئن شوید pip install -U yt-dlp اجرا شده است.
+     2) دادن فایل cookies.txt به اسکریپت: در مرورگر کروم خود (که وارد اکانت یوتیوب هستید)، با افزونه Get cookies.txt LOCALLY کوکی یوتیوب را خروجی بگیرید و با نام دقیق cookies.txt در پوشه D:\ai_project قرار دهید. اسکریپت به طور خودکار وجود این فایل را تشخیص می‌دهد و بدون هیچ خطای قفل دیتابیس کروم یا خطای ربات، با هویت اکانت واقعی شما تمام ۵۷ ویدیو را دانلود می‌کند.
+
+
+================================================================================
+بخش دوم: لیست کامل تمام دوره‌ها، لینک‌ها، کلیدهای API، مسیرها و پکیج‌ها
+================================================================================
+
+--------------------------------------------------------------------------------
+۱. مسیرها و پوشه‌های پروژه روی سیستم (Paths & Directories)
+--------------------------------------------------------------------------------
+- BASE_DIR            : D:\ai_project
+- ARCHIVE_FILE        : D:\ai_project\downloaded_ai_archive.txt
+- CHECKPOINT_FILE     : D:\ai_project\pipeline_checkpoint.json
+- TEST_MANIFEST_FILE  : D:\ai_project\test_mode_manifest.json
+- ARIA2C_EXE          : D:\ai_project\aria2c.exe
+- PHONE_LINKS_FILE    : D:\ai_project\PHONE_DIRECT_DOWNLOAD_LINKS.txt
+- COOKIE_FILE         : D:\ai_project\cookies.txt
+- CHROME_PROFILE_DIR  : D:\ai_project\00_Offline_Survival_Vault\ai_studio_chrome_profile
+- ROADMAP_DIR         : D:\ai_project\1_Master_AI_Roadmap
+- MS_GENAI_DIR        : D:\ai_project\2_Microsoft_GenAI_21_Lessons
+- VAULT_DIR           : D:\ai_project\00_Offline_Survival_Vault
+- WHEELS_DIR          : D:\ai_project\00_Offline_Survival_Vault\01_python_wheels
+- REPOS_DIR           : D:\ai_project\00_Offline_Survival_Vault\02_git_repositories
+- INSTALLERS_DIR      : D:\ai_project\00_Offline_Survival_Vault\03_software_installers
+- VSIX_DIR            : D:\ai_project\00_Offline_Survival_Vault\04_vscode_extensions
+- BOOKS_DIR           : D:\ai_project\00_Offline_Survival_Vault\05_books_and_docs
+- BOOKS_TARJOME_DIR   : D:\ai_project\00_Offline_Survival_Vault\05_books_and_docs\tarjome
+- DATASETS_DIR        : D:\ai_project\00_Offline_Survival_Vault\06_offline_datasets
+- MODELS_DIR          : D:\ai_project\00_Offline_Survival_Vault\07_pretrained_models_and_gguf
+- MEMORY_FILE         : D:\ai_project\00_Offline_Survival_Vault\subflow_persistent_translation_memory.json
+- ADB_DIR             : D:\ai_project\00_Offline_Survival_Vault\03_software_installers\platform-tools
+
+--------------------------------------------------------------------------------
+۲. کلیدهای API و مدل‌های هوش مصنوعی (API Keys & AI Models)
+--------------------------------------------------------------------------------
+API_KEYS = [
+    "AQ.Ab8RN6Iirv167VCVtvVvnfK7081HQ87QDsZjm8D9aj6-npqXnA",
+    "AQ.Ab8RN6JP5Mpwnm5BQFL3kxjc9BF8ZSy0fNW_pD1PREQBUqVQLw",
+    "AQ.Ab8RN6I2zCdHmjog_HVl5RY9EEgBCoS_QphrPp1vtsfsB4OUGw",
+]
+
+TRANSLATION_MODELS = [
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-pro",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemma-3-27b-it",
+]
+
+SUPERVISOR_MODELS = [
+    "argon",
+    "Argon 4",
+    "gemini-3.1-pro",
+    "gemini-2.5-pro",
+    "gemini-3.8-flash",
+]
+
+آدرس‌های Google AI Studio در کروم:
+- پنجره اول (ترجمه): https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash
+- پنجره دوم (دیباگ و اصلاح کد با Argon 4): https://aistudio.google.com/prompts/new_chat?model=argon
+
+صدای دوبله فارسی (edge-tts):
+- fa-IR-FaridNeural (نرخ نمونه‌برداری 24000 Hz، تک‌کاناله Mono، ۱۶ بیت، خروجی یکپارچه video_XX_dubbed_fa.wav)
+
+--------------------------------------------------------------------------------
+۳. لیست کامل ۵۷ ویدیوی آموزشی (COURSES_CATALOG)
+--------------------------------------------------------------------------------
+الف) نقشه راه جامع هوش مصنوعی (1_Master_AI_Roadmap) - شامل ۳۶ ویدیو:
+
+[Phase_01_Python_for_AI]
+- video_01 | Harvard CS50 Introduction to Programming with Python Full Course
+  URL: https://www.youtube.com/watch?v=nLRL_NcnK-4
+- video_02 | Object Oriented Programming with Python Full Course for Beginners
+  URL: https://www.youtube.com/watch?v=Ej_02ICOIgs
+- video_03 | AsyncIO in Python Full Tutorial ArjanCodes
+  URL: https://www.youtube.com/watch?v=t5Bo1Je9EmE
+- video_04 | Pydantic Tutorial Python Data Validation ArjanCodes
+  URL: https://www.youtube.com/watch?v=Vj-iU-8_xLs
+
+[Phase_02_Math_for_ML]
+- video_01 | 3Blue1Brown Essence of Linear Algebra Vectors
+  URL: https://www.youtube.com/watch?v=fNk_zzaMoSs
+- video_02 | 3Blue1Brown Linear transformations and matrices
+  URL: https://www.youtube.com/watch?v=kYB8IZa5AuE
+- video_03 | 3Blue1Brown Essence of Calculus Derivative
+  URL: https://www.youtube.com/watch?v=WUvTyaaNkzM
+- video_04 | 3Blue1Brown Neural Networks and Backpropagation Calculus
+  URL: https://www.youtube.com/watch?v=aircAruvnKk
+- video_05 | StatQuest Statistics Fundamentals Josh Starmer
+  URL: https://www.youtube.com/watch?v=qBigTkBLU6g
+
+[Phase_03_Data_Stack]
+- video_01 | Data Analysis with Python Course freeCodeCamp
+  URL: https://www.youtube.com/watch?v=r-uOLxNrNk8
+- video_02 | Complete Python Pandas Data Science Tutorial Keith Galli
+  URL: https://www.youtube.com/watch?v=vmEHCJofslg
+- video_03 | Python NumPy Tutorial for Beginners Keith Galli
+  URL: https://www.youtube.com/watch?v=QUT1VHiLmmI
+
+[Phase_04_Classical_ML]
+- video_01 | Stanford CS229 Machine Learning Andrew Ng Lecture 1
+  URL: https://www.youtube.com/watch?v=jGwO_UgTS7I
+- video_02 | Machine Learning with Python and Scikit-Learn Full Course freeCodeCamp
+  URL: https://www.youtube.com/watch?v=hDKCxebp88A
+- video_03 | XGBoost Part 1 Regression StatQuest
+  URL: https://www.youtube.com/watch?v=OtD8wVaFm6E
+- video_04 | StatQuest Decision Trees and Random Forests
+  URL: https://www.youtube.com/watch?v=J4Wdy0Wc_xQ
+
+[Phase_05_Deep_Learning_PyTorch]
+- video_01 | PyTorch for Deep Learning Machine Learning Full Course Daniel Bourke
+  URL: https://www.youtube.com/watch?v=V_xro1bcAuA
+- video_02 | Deep Learning Specialization Andrew Ng Neural Networks
+  URL: https://www.youtube.com/watch?v=CS4cs9xVecg
+- video_03 | Practical Deep Learning for Coders Lesson 1 Jeremy Howard fast.ai
+  URL: https://www.youtube.com/watch?v=8SF_h3xF3cE
+
+[Phase_06_Transformers_NLP_Karpathy]
+- video_01 | Andrej Karpathy building micrograd neural networks
+  URL: https://www.youtube.com/watch?v=VMj-3S1tku0
+- video_02 | Andrej Karpathy building makemore language modeling
+  URL: https://www.youtube.com/watch?v=PaCmpygFfXo
+- video_03 | Andrej Karpathy Let's build GPT from scratch in code spelled out
+  URL: https://www.youtube.com/watch?v=kCc8FmEb1nY
+- video_04 | Andrej Karpathy Let's build the GPT Tokenizer
+  URL: https://www.youtube.com/watch?v=zduSFxRajkE
+- video_05 | Andrej Karpathy Let's reproduce GPT-2 124M
+  URL: https://www.youtube.com/watch?v=l8pRSuU81PU
+- video_06 | Umar Jamil Attention is all you need Coding a Transformer in PyTorch
+  URL: https://www.youtube.com/watch?v=bCz4OMemCcA
+- video_07 | Umar Jamil LLaMA explained KV-Cache RoPE
+  URL: https://www.youtube.com/watch?v=Mn_9W1nCFLo
+
+[Phase_07_LLMs_RAG_FineTuning]
+- video_01 | Learn RAG From Scratch Python AI Tutorial LangChain freeCodeCamp
+  URL: https://www.youtube.com/watch?v=sVcwVQRHIc8
+- video_02 | Fine-Tuning Large Language Models LoRA QLoRA HuggingFace
+  URL: https://www.youtube.com/watch?v=eC6Hd1hFvos
+- video_03 | Umar Jamil LoRA Low-Rank Adaptation Explained
+  URL: https://www.youtube.com/watch?v=PXWYUTMt-AU
+
+[Phase_08_AI_Agents_MultiAgent_MCP]
+- video_01 | LangGraph Full Course Building Stateful AI Agents
+  Query: ytsearch1:LangGraph Full Course Building AI Agents Python freeCodeCamp
+- video_02 | Multi AI Agent Systems with crewAI Full Course
+  Query: ytsearch1:Multi AI Agent Systems with crewAI Full Course Joao Moura
+- video_03 | Building Local AI Agents with Ollama and Python
+  Query: ytsearch1:Building Local AI Agents with Ollama Python Dave Ebbelaar
+- video_04 | Model Context Protocol MCP Server in Python
+  Query: ytsearch1:Model Context Protocol MCP Full Tutorial Python Anthropic
+
+[Phase_09_Reasoning_MLOps_Production]
+- video_01 | DeepSeek-R1 Paper Explained GRPO Reasoning Models
+  Query: ytsearch1:DeepSeek R1 Explained GRPO Reinforcement Learning Umar Jamil
+- video_02 | MLOps Course Machine Learning Operations
+  Query: ytsearch1:MLOps Course Machine Learning Operations freeCodeCamp
+- video_03 | Deploying AI Models with FastAPI and vLLM
+  Query: ytsearch1:FastAPI Full Course for Machine Learning and AI Deployment
+
+ب) دوره ۲۱ درس مایکروسافت (2_Microsoft_GenAI_21_Lessons\Course_Lessons) - شامل ۲۱ ویدیو:
+(الگوی کوئری: ytsearch1:Microsoft Generative AI for Beginners Lesson {i} از 1 تا 21)
+- video_01 | Lesson 01 Introduction to Generative AI and LLMs Microsoft
+- video_02 | Lesson 02 Exploring and Comparing Different LLMs Microsoft
+- video_03 | Lesson 03 Using Generative AI Responsibly Microsoft
+- video_04 | Lesson 04 Understanding Prompt Engineering Fundamentals Microsoft
+- video_05 | Lesson 05 Creating Advanced Prompts Microsoft
+- video_06 | Lesson 06 Building Text Generation Applications Microsoft
+- video_07 | Lesson 07 Building Chat Applications Microsoft
+- video_08 | Lesson 08 Building Search Applications Vector Databases Microsoft
+- video_09 | Lesson 09 Building Image Generation Applications Microsoft
+- video_10 | Lesson 10 Building Low Code AI Applications Microsoft
+- video_11 | Lesson 11 Integrating External Applications with Function Calling Microsoft
+- video_12 | Lesson 12 Designing UX for AI Applications Microsoft
+- video_13 | Lesson 13 Securing Your Generative AI Applications Microsoft
+- video_14 | Lesson 14 The Generative AI Application Lifecycle Microsoft
+- video_15 | Lesson 15 Retrieval Augmented Generation RAG and Vector Databases Microsoft
+- video_16 | Lesson 16 Open Source Models and Hugging Face Microsoft
+- video_17 | Lesson 17 AI Agents Frameworks and Architectures Microsoft
+- video_18 | Lesson 18 Fine-Tuning LLMs Microsoft
+- video_19 | Lesson 19 Building with Small Language Models SLMs Microsoft
+- video_20 | Lesson 20 Building with Mistral Models Microsoft
+- video_21 | Lesson 21 Building with Meta Llama Models Microsoft
+
+--------------------------------------------------------------------------------
+۴. ریپوزیتوری‌های گیت‌هاب (GIT_REPOSITORIES)
+--------------------------------------------------------------------------------
+1. microsoft_generative_ai_21_lessons : https://github.com/microsoft/generative-ai-for-beginners.git
+2. microsoft_ai_for_beginners         : https://github.com/microsoft/AI-For-Beginners.git
+3. microsoft_ml_for_beginners         : https://github.com/microsoft/ML-For-Beginners.git
+4. karpathy_nn_zero_to_hero           : https://github.com/karpathy/nn-zero-to-hero.git
+5. karpathy_nanoGPT                   : https://github.com/karpathy/nanoGPT.git
+6. karpathy_micrograd                 : https://github.com/karpathy/micrograd.git
+7. pytorch_deep_learning_bourke       : https://github.com/mrdbourke/pytorch-deep-learning.git
+8. handson_ml3_geron                  : https://github.com/ageron/handson-ml3.git
+9. langchain_langgraph                : https://github.com/langchain-ai/langgraph.git
+10. crewai_examples                   : https://github.com/crewAIInc/crewAI-examples.git
+11. deepseek_r1                       : https://github.com/deepseek-ai/DeepSeek-R1.git
+12. vllm_project                      : https://github.com/vllm-project/vllm.git
+
+--------------------------------------------------------------------------------
+۵. فایل‌های مستقیم، کتاب‌ها، نصبی‌ها، دیتاست‌ها و مدل‌های GGUF (DIRECT_FILES_AND_INSTALLERS)
+--------------------------------------------------------------------------------
+[نرم‌افزارهای نصبی (installer) و ابزار ADB]
+- platform-tools-latest-windows.zip : https://dl.google.com/android/repository/platform-tools-latest-windows.zip
+- OllamaSetup.exe                   : https://ollama.com/download/OllamaSetup.exe
+- python-3.11.9-amd64.exe           : https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe
+- Git-2.44.0-64-bit.exe             : https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+- zeal-0.7.1-windows-x64.zip        : https://github.com/zealdocs/zeal/releases/download/v0.7.1/zeal-0.7.1-windows-x64.zip
+
+[کتاب‌های مرجع PDF (book)]
+- Mathematics_for_Machine_Learning_Official_Book.pdf : https://mml-book.github.io/book/mml-book.pdf
+- Deep_Learning_Ian_Goodfellow_Reference.pdf         : https://raw.githubusercontent.com/janishar/mit-deep-learning-book-pdf/master/complete-book-pdf/Ian%20Goodfellow%2C%20Yoshua%20Bengio%2C%20Aaron%20Courville%20-%20Deep%20Learning%20(2016).pdf
+
+[افزونه‌های VS Code (vsix - در کد تعریف شده اما به دلیل نصب بودن VS Code رد می‌شود)]
+- ms-python.python.vsix             : https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/python/latest/vspackage
+- ms-toolsai.jupyter.vsix           : https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/jupyter/latest/vspackage
+- charliermarsh.ruff.vsix           : https://marketplace.visualstudio.com/_apis/public/gallery/publishers/charliermarsh/vsextensions/ruff/latest/vspackage
+- saoudrizwan.claude-dev-cline.vsix : https://marketplace.visualstudio.com/_apis/public/gallery/publishers/saoudrizwan/vsextensions/claude-dev/latest/vspackage
+
+[دیتاست‌های آفلاین (dataset)]
+- california_housing.csv : https://raw.githubusercontent.com/ageron/handson-ml2/master/datasets/housing/housing.csv
+- iris_dataset.csv       : https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv
+- tiny_shakespeare.txt   : https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt
+- titanic_train.csv      : https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
+
+[مدل‌های محلی GGUF (gguf)]
+- nomic-embed-text-v1.5.Q8_0.gguf          : https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q8_0.gguf
+- Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf  : https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/main/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+- Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf    : https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/main/qwen2.5-coder-7b-instruct-q4_k_m.gguf
+- Llama-3.1-8B-Instruct-Q4_K_M.gguf        : https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/main/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
+- DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf  : https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/resolve/main/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf
+
+[مدل‌های Pretrained کش‌شده در Torchvision و HuggingFace]
+- Torchvision : resnet50, efficientnet_b0
+- HuggingFace : gpt2, bert-base-uncased, t5-small, sentence-transformers/all-MiniLM-L6-v2, BAAI/bge-small-en-v1.5
+
+--------------------------------------------------------------------------------
+۶. پکیج‌های پایتون آفلاین (OFFLINE_PYTHON_PACKAGES)
+--------------------------------------------------------------------------------
+pip, setuptools, wheel, virtualenv, uv, yt-dlp, edge-tts, imageio-ffmpeg, pypdf,
+pydantic, rich, typer, pytest, black, ruff, mypy, requests, httpx, tqdm,
+numpy, scipy, sympy, pandas, polars, matplotlib, seaborn, jupyterlab, ipywidgets,
+scikit-learn, xgboost, lightgbm, catboost, optuna,
+torch, torchvision, torchaudio, opencv-python, pillow,
+transformers, datasets, evaluate, accelerate, tokenizers, sentencepiece,
+safetensors, huggingface_hub, peft, trl,
+chromadb, faiss-cpu, sentence-transformers,
+langchain, langchain-community, langchain-core, langgraph,
+crewai, crewai-tools, autogen-agentchat, mcp,
+fastapi, uvicorn, gradio, streamlit, ollama, google-genai
+
+--------------------------------------------------------------------------------
+۷. پکیج‌های اندروید و مسیرهای برنامه‌های ویندوز (در اتصال خودکار)
+--------------------------------------------------------------------------------
+- JumpJumpVPN (گوشی) : app.jumpjumpvpn.jumpjumpvpn, com.jumpjumpvpn.app, com.jumpjump.vpn, app.jumpjump.vpn, com.jump.vpn, io.jumpjump.vpn, com.vpn.jumpjump
+- Psiphon (پلن B)    : com.psiphon3.subscription, com.psiphon3, com.psiphon3.browser, com.psiphon3.pro
+- PdaNet+ (گوشی)     : com.pdanet, com.foxfi.pdanet, com.junefabrics.pdanet
+- PdaNet (لپ‌تاپ)    : C:\Program Files (x86)\PdaNet for Android\PdaNetPC.exe
+- Proton VPN (لپ‌تاپ): C:\Program Files\Proton\VPN\ProtonVPN.Launcher.exe (و ProtonVPN.Client.exe / ProtonVPN.exe)

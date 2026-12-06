@@ -1,0 +1,180 @@
+'oject" (' is not recognized as an internal or external command,
+operable program or batch file.
+'py" >nul' is not recognized as an internal or external command,
+operable program or batch file.
+'exist' is not recognized as an internal or external command,
+operable program or batch file.
+C:\Users\user\AppData\Local\Programs\Python\Python314\python.exe: can't open file 'D:\\ai_project\\پیدا': [Errno 2] No such file or directory
+'_project' is not recognized as an internal or external command,
+operable program or batch file.
+Press any key to continue . . .
+'..' is not recognized as an internal or external command,
+operable program or batch file.
+'i' is not recognized as an internal or external command,
+operable program or batch file.
+'وبله' is not recognized as an internal or external command,
+operable program or batch file.
+
+================================================================================
+   سیستم جامع بازرسی ۵۰ نقطه‌ای و ترمیم خودکار دوبله فارسی دوره‌ها
+   (50-Point QA Auditor & Automated Redubbing Engine)
+================================================================================
+
+مسیر پروژه شناسایی‌شده: D:\ai_project
+در صورت تمایل مسیر دیگری را وارد کنید [Enter=D:\ai_project]:
+[08:30:59] [OK] تعداد 57 درس آماده برای بازرسی هوشمند کشف شدند.
+--------------------------------------------------------------------------------
+
+[08:30:59] [INFO] [1/57] در حال بازرسی وضعیت درس: video_01...
+[08:31:00] [INFO] شروع بازرسی هوشمند video_01 (مدت: 260.2 دقیقه | 120 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:13] [OK] ✓ درس video_01 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:13] [INFO] [2/57] در حال بازرسی وضعیت درس: video_02...
+[08:31:13] [INFO] شروع بازرسی هوشمند video_02 (مدت: 21.1 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:18] [OK] ✓ درس video_02 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:18] [INFO] [3/57] در حال بازرسی وضعیت درس: video_03...
+[08:31:18] [INFO] شروع بازرسی هوشمند video_03 (مدت: 9.4 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:24] [OK] ✓ درس video_03 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:24] [INFO] [4/57] در حال بازرسی وضعیت درس: video_04...
+[08:31:24] [INFO] شروع بازرسی هوشمند video_04 (مدت: 23.3 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:29] [OK] ✓ درس video_04 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:29] [INFO] [5/57] در حال بازرسی وضعیت درس: video_05...
+[08:31:29] [INFO] شروع بازرسی هوشمند video_05 (مدت: 40.6 دقیقه | 75 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:37] [OK] ✓ درس video_05 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:37] [INFO] [6/57] در حال بازرسی وضعیت درس: video_06...
+[08:31:37] [INFO] شروع بازرسی هوشمند video_06 (مدت: 15.6 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:42] [OK] ✓ درس video_06 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:42] [INFO] [7/57] در حال بازرسی وضعیت درس: video_07...
+[08:31:43] [INFO] شروع بازرسی هوشمند video_07 (مدت: 13.6 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:47] [OK] ✓ درس video_07 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:47] [INFO] [8/57] در حال بازرسی وضعیت درس: video_08...
+[08:31:47] [INFO] شروع بازرسی هوشمند video_08 (مدت: 18.1 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:52] [OK] ✓ درس video_08 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:52] [INFO] [9/57] در حال بازرسی وضعیت درس: video_09...
+[08:31:52] [INFO] شروع بازرسی هوشمند video_09 (مدت: 22.5 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:55] [OK] ✓ درس video_09 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:55] [INFO] [10/57] در حال بازرسی وضعیت درس: video_10...
+[08:31:55] [INFO] شروع بازرسی هوشمند video_10 (مدت: 16.5 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:31:59] [OK] ✓ درس video_10 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:31:59] [INFO] [11/57] در حال بازرسی وضعیت درس: video_11...
+[08:31:59] [INFO] شروع بازرسی هوشمند video_11 (مدت: 9.3 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:03] [OK] ✓ درس video_11 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:03] [INFO] [12/57] در حال بازرسی وضعیت درس: video_12...
+[08:32:03] [INFO] شروع بازرسی هوشمند video_12 (مدت: 12.6 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:06] [OK] ✓ درس video_12 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:06] [INFO] [13/57] در حال بازرسی وضعیت درس: video_13...
+[08:32:06] [INFO] شروع بازرسی هوشمند video_13 (مدت: 17.4 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:13] [OK] ✓ درس video_13 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:13] [INFO] [14/57] در حال بازرسی وضعیت درس: video_14...
+[08:32:13] [INFO] شروع بازرسی هوشمند video_14 (مدت: 12.6 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:21] [OK] ✓ درس video_14 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:21] [INFO] [15/57] در حال بازرسی وضعیت درس: video_15...
+[08:32:21] [INFO] شروع بازرسی هوشمند video_15 (مدت: 11.0 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:27] [OK] ✓ درس video_15 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:27] [INFO] [16/57] در حال بازرسی وضعیت درس: video_16...
+[08:32:27] [INFO] شروع بازرسی هوشمند video_16 (مدت: 11.6 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:31] [OK] ✓ درس video_16 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:31] [INFO] [17/57] در حال بازرسی وضعیت درس: video_17...
+[08:32:31] [INFO] شروع بازرسی هوشمند video_17 (مدت: 8.0 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:36] [OK] ✓ درس video_17 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:36] [INFO] [18/57] در حال بازرسی وضعیت درس: video_18...
+[08:32:36] [INFO] شروع بازرسی هوشمند video_18 (مدت: 20.9 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:39] [OK] ✓ درس video_18 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:39] [INFO] [19/57] در حال بازرسی وضعیت درس: video_19...
+[08:32:39] [INFO] شروع بازرسی هوشمند video_19 (مدت: 2.3 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:42] [OK] ✓ درس video_19 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:42] [INFO] [20/57] در حال بازرسی وضعیت درس: video_20...
+[08:32:42] [INFO] شروع بازرسی هوشمند video_20 (مدت: 14.0 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:45] [OK] ✓ درس video_20 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:45] [INFO] [21/57] در حال بازرسی وضعیت درس: video_21...
+[08:32:45] [INFO] شروع بازرسی هوشمند video_21 (مدت: 4.2 دقیقه | 50 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:48] [OK] ✓ درس video_21 بدون نقص است (۱۰۰٪ تمام نقاط صوتی و زیرنویس‌ها تایید شدند).
+
+[08:32:48] [INFO] [22/57] در حال بازرسی وضعیت درس: video_01...
+[08:32:49] [INFO] شروع بازرسی هوشمند video_01 (مدت: 957.7 دقیقه | 250 نقطه کنترلی ۱۰ ثانیه‌ای)...
+[08:32:50] [WARN] ⚠ درس video_01 دارای 8 نقطه معیوب بود:
+     ↳ نقطه زمانی 686.8s: زیرنویس قطعه #153 ترجمه‌نشده یا خراب است: 'input some string of text be it in Engli...'
+     ↳ نقطه زمانی 1831.5s: زیرنویس قطعه #421 ترجمه‌نشده یا خراب است: 'to the end of that the user's name so I'...'
+     ↳ نقطه زمانی 2060.5s: زیرنویس قطعه #470 ترجمه‌نشده یا خراب است: 'functions can we use a function uh many ...'
+     ↳ نقطه زمانی 2289.4s: زیرنویس قطعه #522 ترجمه‌نشده یا خراب است: 'documentation for the print function its...'
+     ↳ نقطه زمانی 2976.2s: زیرنویس قطعه #676 ترجمه‌نشده یا خراب است: 'way you'd be like why are we doing this ...'
+[08:32:50] [WARN] ⚠ درس video_01 دارای نقص بود؛ شروع دوبله مجدد کامل و اصلاح فایل‌ها در video_01...
+[08:32:51] [INFO] اعتبارسنجی و ترجمه مجدد خطوط زیرنویس برای video_01...
+Traceback (most recent call last):
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 857, in <module>
+    main_audit_and_heal_flow()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 829, in main_audit_and_heal_flow
+    success = redub_defective_lesson_from_scratch(vid_id, phase_dir, vid_folder, wav_p, fa_p, en_p, translator)
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 646, in redub_defective_lesson_from_scratch
+    clean_fa = translator.translate_text(c.text)
+  File "D:\ai_project\dub_audit_and_auto_healer.py", line 277, in translate_text
+    with urllib.request.urlopen(req_gtx, timeout=5) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1492, in connect
+    super().connect()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\http\client.py", line 1023, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+KeyboardInterrupt
+^CTerminate batch job (Y/N)?

@@ -1,0 +1,312 @@
+================================================================================
+   کتاب مرجع جامع و خودآموز بقا در قطعی اینترنت (۱۰۰٪ آفلاین - از صفر مطلق تا تخصص کامل)
+   OFFLINE SURVIVAL MASTER MANUAL (v6.0 - ZERO-ASSUMPTION FIRST-PRINCIPLES EDITION)
+================================================================================
+این راهنما با این فرض نوشته شده است که شما از قبل هیچ اطلاعی از مسیر پوشه‌ها، نام فایل‌ها،
+نحوه کار با خط فرمان، یا ترتیب مطالعه ندارید، اما می‌خواهید همه‌چیز را به صورت **ریشه‌ای،
+عمیق، مفهومی (از اصول اولیه / First Principles) و همراه با انجام عملی روی لپ‌تاپ خودتان**
+یاد بگیرید و در زمان قطعی کامل اینترنت، ۱۰۰٪ بی‌نیاز از شبکه باشید.
+
+================================================================================
+فصل اول: نقشه کلان هارد دیسک شما — چه چیزهایی دارید و هر کدام دقیقاً کجاست؟
+================================================================================
+کل مجموعه علمی و عملی شما شامل ۵ اکوسیستم آموزشی کامل است که تمام ویدیوهای آن‌ها دارای
+**زیرنویس فارسی** و **فایل صوتی دوبله فارسی استودیویی (Farsi Dub Studio v5.5)** هستند:
+
+1) مجموعه اول: دانشگاه هاروارد (Harvard CS50 Complete Offline Ecosystem)
+   • مسیر روی هارد: `J:\cs50_project` (یا `D:\cs50_project`)
+   • محتوا: ۱۱ دوره کامل علوم کامپیوتر دانشگاه هاروارد با تدریس پروفسور دیوید ملن، برایان یو و کارتر زنکی:
+     - `cs50_x` : دوره مادر و بنیادی علوم کامپیوتر هاروارد (۱۱ هفته: از صفر مطلق، باینری، زبان C، حافظه و اشاره‌گرها، ساختمان داده‌ها، الگوریتم‌ها، پایتون، SQL و وب)
+     - `cs50\01_CS50P_Python` : دوره جامع برنامه‌نویسی پایتون هاروارد (۱۰ هفته)
+     - `cs50\02_CS50W_Web_Programming` : برنامه‌نویسی وب با پایتون (Django) و جاوا اسکریپت (۹ هفته)
+     - `cs50\03_CS50SQL_Databases` : مهندسی پایگاه‌های داده و زبان SQL (۷ هفته)
+     - `cs50\04_CS50AI_Artificial_Intelligence` : مبانی هوش مصنوعی با پایتون (۷ هفته)
+     - `cs50\05_CS50Cybersecurity` : امنیت سایبری هاروارد (۵ هفته)
+     - `cs50\06_CS50G_Game_Development` : مهندسی ساخت بازی‌های کامپیوتری با Lua و C#/Unity (۱۲ هفته)
+     - `cs50\07_CS50M_Mobile_App_React_Native` : ساخت اپلیکیشن موبایل با React Native (۱۳ جلسه)
+     - `cs50\08_CS50B_Business_Professionals` : علوم کامپیوتر برای مدیران و معماران سیستم (۶ هفته)
+     - `cs50\09_CS50T_Technology` : درک عمیق سخت‌افزار، اینترنت، مالتی‌مدیا و تکنولوژی (۶ هفته)
+     - `cs50\10_CS50_R_Data_Science` : تحلیل داده و آمار با زبان R (۷ هفته)
+   • محل ذخیره ویدیو و دوبله فارسی در هر درس CS50:
+     داخل پوشه هر دوره -> پوشه `Videos\video_01` تا `Videos\video_XX`:
+     - فایل ویدیو: `video_00.mp4`
+     - فایل صوت دوبله فارسی: `sub_00_en_tarjome_dubbed.wav`
+     - جزوات و سورس‌کدهای تمرین هر هفته: داخل پوشه `materyals\week_00` تا `week_XX`
+
+2) مجموعه دوم: دوره تسلط کامل بر لپ‌تاپ، CMD (`cd`)، PowerShell، داکر و آنلاین کردن سایت
+   • مسیر روی هارد: `D:\laptop_hosting_project`
+   • محتوا: ۳۶ درس عمیق و کاربردی در ۷ فاز + کتاب مرجع فارسی «چرا و چطور؟» برای تک‌تک دروس:
+     - `Phase_01_Windows_Laptop_Architecture_Filesystem_And_Environment` (۵ درس: معماری ویندوز، درایوها، مسیرهای مطلق و نسبی، متغیر PATH، پسوند فایل‌ها و Task Manager)
+     - `Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting` (۵ درس: تسلط کامل بر `cd` و `cd /d`، مدیریت فایل با `robocopy`، عیب‌یابی پورت با `netstat` و `taskkill`، لوله‌کشی `2>&1` و نوشتن اسکریپت‌های `.bat`)
+     - `Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation` (۵ درس: لوله‌کشی آبجکت‌ها در پاورشل، درایوهای مجازی `Env:` و `Cert:`، تست پورت با `Test-NetConnection`، باز کردن فایروال و اسکریپت‌های `.ps1`)
+     - `Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server` (۵ درس: نحوه کارکرد وب‌سرور و پورت‌های 80/443، نصب Nginx و Caddy روی لپ‌تاپ، دور زدن CGNAT اینترنت خانگی/سیم‌کارت با Cloudflare Tunnel و پایداری ۲۴ ساعته با PM2/NSSM)
+     - `Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting` (۵ درس: اجاره سرور مجازی VPS، اتصال با SSH و انتقال فایل با `scp`، دستورات لینوکس، اتصال دامنه و DNS، و دریافت گواهی رایگان HTTPS با Let's Encrypt)
+     - `Phase_06_Docker_Containers_Volumes_Network_Isolation_And_HostBridge` (۶ درس: مبانی سرور لینوکس با جادی، تفاوت سرور ایران و خارج، مفهوم کانتینر در برابر VM، Image/Container/Volume، `docker-compose.yml`، شبکه داکر و راز آدرس `http://host.docker.internal:8765` و `extra_hosts` در لینوکس)
+     - `Phase_07_MicroArchitecture_Telegram_Webhook_Systemd_Cron_And_Iran_Foreign_VPS` (۵ درس: معماری میکروسرویس `n8n` + `scraper` + `ai_bridge.py`، تفاوت Polling `getUpdates` با Webhook، حذف Timeout و چرخش کلید/مدل، جلوگیری از تکرار با `projects_db.json`، سرویس ۲۴ ساعته `systemd` و زمان‌بندی `crontab -e`)
+   • محل کتاب دایره‌المعارف فارسی «چرا و چطور؟»:
+     `D:\laptop_hosting_project\00_Vault\03_Why_And_How_Reference_Guides\MASTER_WHY_AND_HOW_ENCYCLOPEDIA_FA.md`
+
+3) مجموعه سوم: دوره ۳۰ قدمی طراحی و مهندسی سایت از ریشه (Web Development First-Principles)
+   • مسیر روی هارد: `J:\web_project` (یا `D:\web_project`)
+   • محتوا: ۳۰ گام متوالی (`Step_01` تا `Step_30`) از صفر مطلق تا مهندسی فول‌استک و معماری سیستم:
+     - فرانت‌اند پایه و مدرن: `Step_01_HTML_CSS_Responsive`, `Step_02_JavaScript`, `Step_03_Git_GitHub`, `Step_05_TailwindCSS`, `Step_06_React`, `Step_07_TypeScript`, `Step_08_Nextjs`
+     - طراحی رابط کاربری و گرافیک سه‌بعدی: `Step_10_UI_UX_Figma_Lunacy`, `Step_11_Web_Design_Principles`, `Step_12_Threejs_WebGL`
+     - مهندسی بک‌اند و دیتابیس: `Step_13_Nodejs`, `Step_14_Expressjs`, `Step_15_PostgreSQL`, `Step_16_MongoDB`, `Step_17_Prisma_ORM`, `Step_23_WebSockets_SocketIO`, `Step_24_Redis_Caching`
+     - امنیت، تست، دوآپس و پرفورمنس: `Step_09_AI_Workflow`, `Step_18_Auth_Security`, `Step_19_Testing`, `Step_20_Docker`, `Step_21_Linux_CLI`, `Step_22_CI_CD_GitHub_Actions`, `Step_25_Web_Performance`, `Step_26_Technical_SEO`, `Step_30_Specialization_Production`
+     - اکوسیستم وردپرس و کدنویسی اختصاصی قالب/افزونه: `Step_04_WordPress_Basics`, `Step_27_WordPress_Theme_Development`, `Step_28_WordPress_Plugin_Development`, `Step_29_WooCommerce_Elementor`
+   • محل ذخیره ویدیو و دوبله فارسی در هر قدم طراحی سایت:
+     داخل پوشه هر قدم -> پوشه `play\video`:
+     - فایل ویدیو: `<نام درس>.mp4`
+     - فایل صوت دوبله فارسی: `<نام درس>_dubbed.wav`
+     - فایل زیرنویس فارسی: در `play\tarjome` و کنار ویدیو در `play\video`
+
+4) مجموعه چهارم: دوره جامع مهندسی شبکه، امنیت سایبری و معماری پروتکل‌های ضد فیلترینگ
+   • مسیر روی هارد: `D:\network_sec_project`
+   • محتوا: ۱۰ فاز کامل از سطح بیت و کابل تا مرکز عملیات امنیت (SOC) و مسیریابی ستون فقرات اینترنت:
+     - `Phase_01` تا `Phase_06`: مبانی شبکه (CompTIA Network+ & CCNA)، تحلیل بسته با Wireshark، لینوکس و اسکریپت‌نویسی شبکه با پایتون، امنیت سایبری و تست نفوذ وب، رمزنگاری و کالبدشکافی پروتکل‌های تانلینگ (WireGuard, OpenVPN, Xray, VLESS, Sing-Box, Hysteria2, Reality)
+     - `Phase_07_Enterprise_Routing_BGP_MPLS`: مسیریابی پیشرفته OSPF چندناحیه‌ای، پروتکل BGP، معماری MPLS/VRF/VxLAN و IPv6
+     - `Phase_08_Linux_Firewalls_ZeroTrust_Hardening`: معماری Netfilter هسته لینوکس، فایروال `iptables` و `nftables`، امن‌سازی SSH و فایروال وب WAF
+     - `Phase_09_Active_Directory_RedTeam_Exploitation`: پروتکل Kerberos و Active Directory، ارتقای سطح دسترسی (Privilege Escalation) و Pivoting در شبکه
+     - `Phase_10_SOC_SIEM_Threat_Hunting_DFIR`: تشخیص نفوذ با Suricata و Zeek، راه‌اندازی SIEM با Wazuh/ELK و فارنزیک حافظه (DFIR)
+
+5) مجموعه پنجم: دوره جامع متخصص هوش مصنوعی (Master AI Specialist Ecosystem)
+   • مسیر روی هارد: `D:\ai_project`
+   • محتوا: ۱۰ فاز تخصصی نقشه راه (`1_Master_AI_Roadmap`) + دوره ۲۱ درس هوش مصنوعی مولد مایکروسافت (`2_Microsoft_GenAI_21_Lessons`):
+     - `Phase_01_Python_for_AI` (۴ درس: پایتون هاروارد، شیءگرایی OOP، برنامه‌نویسی ناهمگام AsyncIO و اعتبارسنجی داده با Pydantic)
+     - `Phase_02_Math_for_ML` (۵ درس: جبر خطی شهودی 3Blue1Brown، تبدیل‌های خطی و ماتریس‌ها، حساب دیفرانسیل و مشتق، ریاضیات Backpropagation و آمار و احتمالات StatQuest)
+     - `Phase_03_Data_Stack` (۳ درس: تحلیل داده با پایتون، کتابخانه Pandas و محاسبات برداری NumPy)
+     - `Phase_04_Classical_ML` (۴ درس: یادگیری ماشین دانشگاه استنفورد CS229 با اندرو ان‌جی، Scikit-Learn، الگوریتم XGBoost و درخت‌های تصمیم/Random Forests)
+     - `Phase_05_Deep_Learning_PyTorch` (۳ درس: دوره کامل PyTorch دنیل بورک، شبکه‌های عصبی عمیق اندرو ان‌جی و دوره عملی fast.ai جرمی هاوارد)
+     - `Phase_06_Transformers_NLP_Karpathy` (۷ درس طلایی: ساخت موتور مشتق‌گیری Micrograd از صفر، مدل‌سازی زبان Makemore، ساخت GPT از صفر در پای‌تورچ، ساخت توکنایزر BPE، بازتولید کامل GPT-2 124M با آندره کارپاتی، پیاده‌سازی خط‌به‌خط مقاله Attention Is All You Need و کالبدشکافی LLaMA/RoPE/KV-Cache با عمر جمیل)
+     - `Phase_07_LLMs_RAG_FineTuning` (۳ درس: سیستم‌های RAG از صفر، فاین‌تیونینگ با LoRA و QLoRA و کالبدشکافی ریاضی LoRA)
+     - `Phase_08_AI_Agents_MultiAgent_MCP` (۴ درس: ساخت ایجنت‌های حالت‌دار با LangGraph، سیستم‌های چندایجنتی با crewAI، ایجنت‌های کاملاً محلی با Ollama و پروتکل استاندارد MCP)
+     - `Phase_09_Reasoning_MLOps_Production` (۳ درس: کالبدشکافی مدل استدلال‌گر DeepSeek-R1 و الگوریتم GRPO، مهندسی MLOps و سروینگ پرتوان با FastAPI و vLLM)
+     - `Phase_10_Multimodal_Kernels_Security_Specialist` (۶ درس سطح ارشد متخصص هوش مصنوعی: پیاده‌سازی مدل چندوجهی بینایی-زبان VLM/PaliGemma از صفر، برنامه‌نویسی GPU با CUDA/Triton و الگوریتم FlashAttention، هم‌راستاسازی RLHF/PPO/DPO/GRPO از صفر در پای‌تورچ، معماری مدل‌های صوتی Whisper و سنتز صدا، کالبدشکافی کوانتیزه‌سازی INT8/NF4/AWQ/GGUF و Speculative Decoding، و ارزیابی سیستم‌های هوش مصنوعی با RAGAS و امنیت/گاردریل‌ها)
+     - `2_Microsoft_GenAI_21_Lessons\Course_Lessons` (۲۱ درس کامل دوره رسمی مهندسی هوش مصنوعی مولد مایکروسافت)
+
+================================================================================
+فصل دوم: گاوصندوق مرکزی ابزارهای مشترک (Zero-Duplication Central Offline Vault)
+         (چطور بدون سردرگمی و بدون دانلود تکراری، همه نرم‌افزارها را پیدا کنیم؟)
+================================================================================
+برای اینکه هیچ نرم‌افزار، مفسر پایتون، کتابخانه یا مدل هوش مصنوعی دو بار دانلود نشود و هارد شما
+پر از فایل‌های تکراری نگردد، **یک گاوصندوق مرکزی اصلی** طراحی شده است که تمام ۵ دوره از آن
+تغذیه می‌کنند:
+
+📍 آدرس گاوصندوق مرکزی اصلی (مادرِ تمام ابزارهای مشترک):
+   `D:\ai_project\00_Offline_Survival_Vault`
+
+داخل این پوشه دقیقاً چه چیزهایی قرار دارد؟
+  1. `01_python_wheels` :
+     شامل بیش از ۶۵ کتابخانه اصلی پایتون به همراه تمام پیش‌نیازهایشان (بیش از ۲۵۰ فایل `.whl`)
+     از جمله: `torch`, `transformers`, `fastapi`, `uvicorn`, `django`, `pytest`, `numpy`,
+     `pandas`, `scikit-learn`, `langchain`, `langgraph`, `chromadb`, `faiss-cpu`, `ollama` و غیره.
+     (نکته: وقتی در دوره CS50 یا طراحی سایت یا شبکه به پایتون و کتابخانه‌هایش نیاز دارید،
+     همین یک پوشه تمام نیازهای شما را ۱۰۰٪ آفلاین نصب می‌کند!)
+  2. `02_git_repositories` :
+     سورس‌کد کامل مخازن مرجع (از جمله دوره ۲۱ درس مایکروسافت، کدهای کارپاتی `nanoGPT` و `micrograd`،
+     نوت‌بوک‌های کتاب ژرون، مخزن PyTorch دنیل بورک، `langgraph`، `vllm` و `DeepSeek-R1`).
+  3. `03_software_installers` (و `D:\ai_project\03_software_installers`) :
+     نصاب آفلاین برنامه‌های پایه ویندوز:
+     - `python-3.11.9-amd64.exe` (مفسر رسمی پایتون)
+     - `Git-2.44.0-64-bit.exe` (ابزار گیت و Git Bash)
+     - `OllamaSetup.exe` (اجراکننده مدل‌های زبانی بزرگ به صورت ۱۰۰٪ آفلاین روی لپ‌تاپ)
+     - `zeal-0.9.1-portable-windows-x64.zip` (مرورگر مستندات آفلاین برنامه‌نویسی)
+     - `platform-tools-latest-windows.zip` (ابزار ADB برای ارتباط لپ‌تاپ با گوشی اندروید)
+  4. `04_vscode_extensions` :
+     افزونه‌های آفلاین محیط کدنویسی VS Code (پایتون، ژوپیتر نوت‌بوک، Ruff و دستیار کدنویسی آفلاین Cline).
+  5. `05_books_and_docs` :
+     کتاب‌های مرجع PDF (کتاب ریاضیات یادگیری ماشین و کتاب یادگیری عمیق Ian Goodfellow) به همراه ترجمه فارسی در زیرپوشه `tarjome`.
+  6. `06_offline_datasets` :
+     دیتاست‌های استاندارد تمرین یادگیری ماشین و یادگیری عمیق (`california_housing.csv`, `iris_dataset.csv`, `titanic_train.csv`, `tiny_shakespeare.txt`).
+  7. `07_pretrained_models_and_gguf` :
+     مدل‌های هوش مصنوعی آفلاین (فرمت GGUF و HuggingFace) که بدون اینترنت روی لپ‌تاپ شما کد می‌نویسند، سوال جواب می‌دهند و متن‌ها را برداری (Embedding) می‌کنند:
+     - `Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf` (متخصص کدنویسی پایتون، وب و شبکه)
+     - `DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf` (متخصص استدلال ریاضی، الگوریتم و عیب‌یابی)
+     - `Llama-3.1-8B-Instruct-Q4_K_M.gguf` (مدل عمومی قدرتمند برای آموزش و خلاصه‌سازی)
+     - `Qwen2.5-Coder-1.5B-Instruct-Q4_K_M.gguf` (مدل فوق‌سبک و سریع برای سیستم‌های با رم پایین)
+     - `nomic-embed-text-v1.5.Q8_0.gguf` (مدل ساخت بردار معنایی برای پروژه‌های RAG آفلاین)
+
+📍 ابزارهای اختصاصی که فقط مربوط به یک دوره خاص هستند کجا قرار دارند؟
+  • ابزارهای اختصاصی دوره CS50 (در مسیر `J:\cs50_project\cs50\abzarha`):
+    شامل کامپایلر زبان C (`w64devkit` شامل `gcc` و `make`)، مرورگر دیتابیس (`DB.Browser.for.SQLite`)،
+    محیط آمار `R-4.3.3-win.exe` و `RStudio`، موتور بازی‌سازی `love-11.5-win64.exe`، و `nodejs.msi`.
+  • ابزارهای اختصاصی دوره طراحی سایت (در مسیر `J:\web_project\abzarha`):
+    شامل نرم‌افزار طراحی رابط کاربری آفلاین `LunacySetup.exe` (جایگزین ۱۰۰٪ آفلاین Figma)،
+    سرور محلی وردپرس و PHP/MySQL (`laragon-wamp.exe` و `xampp-windows.exe`)، هسته فارسی وردپرس (`wordpress-fa.zip`)،
+    قالب و افزونه‌های پایه (`elementor.zip`, `woocommerce.zip`, `hello-elementor.zip`)، `DockerDesktopInstaller.exe` و `Postman-win64-Setup.exe`.
+
+================================================================================
+فصل سوم: چطور ویدیوهای هر دوره را با «صوت دوبله فارسی» و «زیرنویس فارسی» تماشا کنیم؟
+================================================================================
+در تمامی ۵ دوره، برای اینکه صدای اصلی مدرس (و افکت‌های محیطی) خراب نشود و در عین حال بتوانید
+با بالاترین کیفیت به دوبله فارسی استودیویی گوش دهید، **فایل صوتی دوبله فارسی (`.wav`) دقیقاً در کنار
+فایل ویدیو (`.mp4`) ذخیره شده است**.
+
+روش طلایی پخش هم‌زمان ویدیو + دوبله فارسی + زیرنویس فارسی:
+
+۱) در برنامه PotPlayer (پیشنهادی‌ترین پلیر برای دوره‌های آموزشی):
+   • یک بار برای همیشه این تنظیم را انجام دهید تا PotPlayer خودش فایل صوتی همنام را باز کند:
+     کلید `F5` را بزنید -> از منوی سمت چپ به `Audio` بروید -> گزینه `Load external audio` را روی
+     `Load all matching audio files in folder` بگذارید و `OK` کنید.
+   • حالا هر فایل `.mp4` را که باز کنید، صدای دوبله فارسی و زیرنویس فارسی به صورت خودکار پخش می‌شوند!
+   • اگر در پوشه‌ای نام فایل `.wav` کمی متفاوت بود، کافیست فایل `.mp4` را باز کنید و سپس فایل `.wav`
+     موجود در همان پوشه را با ماوس بکشید و روی پنجره ویدیو رها کنید (Drag & Drop)!
+
+۲) در برنامه VLC Media Player:
+   • اگر نام فایل صوتی و ویدیو یکسان باشد، VLC خودکار آن را می‌شناسد (از منوی بالای `Audio -> Audio Track`
+     تراک دوم یعنی دوبله فارسی را انتخاب کنید).
+   • یا در VLC از منوی `Media -> Open Multiple Files` استفاده کنید: ابتدا فایل `.mp4` را انتخاب کنید،
+     سپس تیک گزینه `Show more options` در پایین پنجره را بزنید، تیک `Play another media synchronously`
+     را فعال کرده و فایل `.wav` دوبله فارسی همان پوشه را انتخاب و `Play` را بزنید.
+
+================================================================================
+فصل چهارم: نقشه راه و ترتیب طلایی مطالعه از روز اول (گام‌به‌گام، ریشه‌ای و عملی)
+================================================================================
+اگر می‌خواهید از صفر مطلق شروع کنید و به نحوی پیش بروید که هیچ مفهومی برایتان مبهم نباشد و
+هر مبحث پایه و پیش‌نیاز مبحث بعدی باشد، دقیقاً طبق این **۶ گام طلایی** جلو بروید:
+
+--------------------------------------------------------------------------------
+گام اول (هفته ۱ و ۲): تسلط بر محیط لپ‌تاپ، خط فرمان CMD (`cd`)، PowerShell و منطق کامپیوتر
+--------------------------------------------------------------------------------
+چرا از اینجا شروع می‌کنیم؟ چون قبل از نوشتن حتی یک خط کد پایتون، طراحی سایت یا شبکه، باید
+بدانید سیستم‌عامل، پوشه‌ها، متغیر `PATH`، پورت‌ها و ترمینال لپ‌تاپ خودتان چطور کار می‌کنند!
+
+1. وارد مسیر `D:\laptop_hosting_project` شوید.
+2. ابتدا فایل مرجع فارسی را در مرورگر یا VS Code باز کنید:
+   `D:\laptop_hosting_project\00_Vault\03_Why_And_How_Reference_Guides\MASTER_WHY_AND_HOW_ENCYCLOPEDIA_FA.md`
+3. به ترتیب وارد پوشه `1_Laptop_CLI_And_Web_Hosting_Mastery` شوید و این ۳ فاز را ببینید و تمرین کنید:
+   • `Phase_01_Windows_Laptop_Architecture_Filesystem_And_Environment` (`ready\video_01` تا `video_05`)
+   • `Phase_02_CMD_Command_Prompt_CD_Navigation_And_Batch_Scripting` (`ready\video_01` تا `video_05`)
+   • `Phase_03_PowerShell_Zero_To_Hero_Object_Pipeline_And_Automation` (`ready\video_01` تا `video_05`)
+4. **تمرین عملی گام اول:**
+   پنجره CMD و PowerShell را باز کنید، با دستورات `cd /d`، `dir`، `mkdir`، `ipconfig` و `netstat -ano`
+   بین درایوهای لپ‌تاپ حرکت کنید و کنار هر ویدیو فایل `WHY_AND_HOW_STUDY_GUIDE_FA.md` آن جلسه را بخوانید.
+
+--------------------------------------------------------------------------------
+گام دوم (هفته ۳ تا ۶): بنیان علوم کامپیوتر و برنامه‌نویسی پایتون از ریشه (Harvard CS50)
+--------------------------------------------------------------------------------
+چرا این گام دوم است؟ چون پروفسور دیوید ملن در هاروارد به جای حفظ کردن دستورات، به شما یاد می‌دهد
+که در سطح ترانزیستورها، باینری (0 و 1)، خانه‌های حافظه RAM و الگوریتم‌ها واقعاً چه اتفاقی می‌افتد!
+
+1. وارد مسیر `J:\cs50_project` (یا `D:\cs50_project`) شوید.
+2. ابتدا دوره مادر **`cs50_x`** را تماشا کنید:
+   • پوشه‌های `cs50_x\video` تا `cs50_x\video (11)` (هفته ۰ تا هفته ۱۰).
+   • برای تمرین کدهای زبان C در هفته‌های ۱ تا ۵، فایل `J:\cs50_project\cs50\abzarha\w64devkit-1.21.0.zip`
+     را از حالت فشرده خارج کنید تا کامپایلر `gcc` بدون اینترنت در اختیار شما باشد.
+3. بلافاصله پس از آن، دوره تخصصی پایتون هاروارد را ببینید:
+   • مسیر: `J:\cs50_project\cs50\01_CS50P_Python\Videos\video_01` تا `video_10`
+   • سورس‌کدها و جزوات هر هفته را در پوشه `materyals\week_00` تا `week_09` باز کنید و تک‌تک مثال‌ها را
+     در VS Code تایپ و اجرا کنید.
+4. سپس دوره دیتابیس و SQL هاروارد را ببینید:
+   • مسیر: `J:\cs50_project\cs50\03_CS50SQL_Databases\Videos\video_01` تا `video_07`
+   • نرم‌افزار `DB.Browser.for.SQLite` را از پوشه `cs50\abzarha` نصب کنید و کوئری‌های SQL را روی دیتابیس‌های واقعی اجرا نمایید.
+
+--------------------------------------------------------------------------------
+گام سوم (هفته ۷ تا ۱۲): مهندسی و طراحی سایت از اصول اولیه (فرانت‌اند، بک‌اند، دیتابیس و وردپرس)
+--------------------------------------------------------------------------------
+حالا که منطق برنامه‌نویسی، پایتون و دیتابیس را از هاروارد یاد گرفته‌اید، آماده یادگیری عمیق طراحی وب هستید:
+
+1. ابتدا دوره وب هاروارد (`J:\cs50_project\cs50\02_CS50W_Web_Programming`) را ببینید تا معماری کلی کلاینت-سرور، HTTP، Django و جاوا اسکریپت را به صورت دانشگاهی درک کنید.
+2. سپس وارد مسیر `J:\web_project` (یا `D:\web_project`) شوید و دقیقاً به ترتیب شماره قدم‌ها (`Step_01` تا `Step_30`) پیش بروید:
+   • **بخش اول (فرانت‌اند پایه و رابط کاربری):**
+     - `Step_01_HTML_CSS_Responsive` -> `Step_02_JavaScript` -> `Step_03_Git_GitHub` -> `Step_05_TailwindCSS` -> `Step_10_UI_UX_Figma_Lunacy` (نرم‌افزار آفلاین `LunacySetup.exe` را از پوشه `abzarha` نصب کنید) -> `Step_11_Web_Design_Principles`.
+   • **بخش دوم (فرانت‌اند مدرن و سه‌بعدی):**
+     - `Step_06_React` -> `Step_07_TypeScript` -> `Step_08_Nextjs` -> `Step_12_Threejs_WebGL`.
+   • **بخش سوم (بک‌اند، دیتابیس، امنیت و تست):**
+     - `Step_13_Nodejs` -> `Step_14_Expressjs` -> `Step_15_PostgreSQL` -> `Step_16_MongoDB` -> `Step_17_Prisma_ORM` -> `Step_18_Auth_Security` -> `Step_19_Testing` -> `Step_23_WebSockets_SocketIO` -> `Step_24_Redis_Caching`.
+   • **بخش چهارم (توسعه وردپرس و فروشگاه‌ساز از پایه تا کدنویسی قالب و افزونه):**
+     - نرم‌افزار `laragon-wamp.exe` را از پوشه `web_project\abzarha` نصب کنید و فایل `wordpress-fa.zip` را داخل پوشه `C:\laragon\www` باز کنید تا وردپرس ۱۰۰٪ آفلاین روی لپ‌تاپ شما بالا بیاید.
+     - سپس به ترتیب: `Step_04_WordPress_Basics` -> `Step_27_WordPress_Theme_Development` (۲۲ قسمت کامل ساخت قالب اختصاصی) -> `Step_28_WordPress_Plugin_Development` -> `Step_29_WooCommerce_Elementor`.
+   • **بخش پنجم (پرفورمنس، سئو و استقرار عملیاتی):**
+     - `Step_09_AI_Workflow` -> `Step_20_Docker` -> `Step_21_Linux_CLI` -> `Step_22_CI_CD_GitHub_Actions` -> `Step_25_Web_Performance` -> `Step_26_Technical_SEO` -> `Step_30_Specialization_Production`.
+
+--------------------------------------------------------------------------------
+گام چهارم (هفته ۱۳ و ۱۴): آنلاین کردن سایت روی لپ‌تاپ شخصی، داکر، و سرور اجاره‌ای (VPS)
+--------------------------------------------------------------------------------
+حالا که بلدید سایت و سرویس بسازید، یاد می‌گیرید چطور آن را روی لپ‌تاپ شخصی یا سرور لینوکس آنلاین و ۲۴ ساعته کنید:
+
+1. برگردید به مسیر `D:\laptop_hosting_project\1_Laptop_CLI_And_Web_Hosting_Mastery` و ۴ فاز پایانی را ببینید:
+   • `Phase_04_Turn_Personal_Laptop_Into_Live_Online_Web_Server`
+   • `Phase_05_Renting_VPS_Linux_SSH_Domain_DNS_SSL_And_Production_Hosting`
+   • `Phase_06_Docker_Containers_Volumes_Network_Isolation_And_HostBridge`
+   • `Phase_07_MicroArchitecture_Telegram_Webhook_Systemd_Cron_And_Iran_Foreign_VPS`
+2. **آزمایشگاه عملی این گام:**
+   وارد پوشه `D:\laptop_hosting_project\00_Vault\04_Hands_On_Hosting_Labs` شوید:
+   • دستور `python instant_laptop_webserver.py --port 8080` را اجرا کنید و سایت خودتان را روی مرورگر لپ‌تاپ و گوشی باز کنید!
+   • فایل‌های آماده `docker-compose.production.yml` و `ai_bridge.service` را بررسی و اجرا کنید.
+
+--------------------------------------------------------------------------------
+گام پنجم (هفته ۱۵ تا ۲۰): تسلط کامل بر مهندسی شبکه، امنیت سایبری و پروتکل‌های تانلینگ
+--------------------------------------------------------------------------------
+1. ابتدا دوره ۵ هفته‌ای امنیت سایبری هاروارد را ببینید: `J:\cs50_project\cs50\05_CS50Cybersecurity`.
+2. سپس وارد مسیر `D:\network_sec_project\1_Network_And_Security_Master_Roadmap` شوید و به ترتیب از `Phase_01` تا `Phase_10` پیش بروید:
+   • `Phase_01` (مبانی شبکه، مدل OSI و TCP/IP، زیرشبکه‌بندی CIDR)
+   • `Phase_02` (کالبدشکافی بسته‌ها با Wireshark و هدرهای TCP/TLS)
+   • `Phase_03` (شبکه در لینوکس و برنامه‌نویسی سوکت در پایتون)
+   • `Phase_04` (تست نفوذ، Nmap، BurpSuite و آسیب‌پذیری‌های OWASP)
+   • `Phase_05` (ریاضیات رمزنگاری، TLS 1.3، گواهی‌ها و SSH)
+   • `Phase_06` (معماری پروتکل‌های ضد فیلترینگ، DPI، فرگمنت، Xray/VLESS/Sing-Box/Hysteria2/WireGuard)
+   • `Phase_07_Enterprise_Routing_BGP_MPLS` (مسیریابی پیشرفته OSPF، BGP، MPLS و IPv6)
+   • `Phase_08_Linux_Firewalls_ZeroTrust_Hardening` (فایروال لینوکس `iptables`/`nftables` و WAF)
+   • `Phase_09_Active_Directory_RedTeam_Exploitation` (امنیت Active Directory، Kerberos و Privilege Escalation)
+   • `Phase_10_SOC_SIEM_Threat_Hunting_DFIR` (تشخیص نفوذ با Suricata/Zeek، سامانه SIEM با Wazuh و فارنزیک حافظه)
+
+--------------------------------------------------------------------------------
+گام ششم (هفته ۲۱ تا ۳۲): تبدیل شدن به متخصص تراز اول هوش مصنوعی (از ریاضیات تا ساخت LLM و هسته GPU)
+--------------------------------------------------------------------------------
+1. ابتدا دوره ۷ هفته‌ای مبانی هوش مصنوعی هاروارد را ببینید: `J:\cs50_project\cs50\04_CS50AI_Artificial_Intelligence`.
+2. سپس وارد مسیر `D:\ai_project\1_Master_AI_Roadmap` شوید و دقیقاً به ترتیب از `Phase_01` تا `Phase_10` پیش بروید:
+   • `Phase_01_Python_for_AI` (مرور پیشرفته پایتون، OOP، AsyncIO و Pydantic)
+   • `Phase_02_Math_for_ML` (جبر خطی، ماتریس‌ها، حساب دیفرانسیل، Backpropagation و آمار)
+   • `Phase_03_Data_Stack` (Pandas، NumPy و تحلیل داده؛ تمرین روی دیتاست‌های پوشه `06_offline_datasets`)
+   • `Phase_04_Classical_ML` (دوره استنفورد CS229 اندرو ان‌جی، Scikit-Learn، XGBoost و Random Forests)
+   • `Phase_05_Deep_Learning_PyTorch` (دوره جامع PyTorch دنیل بورک + مخزن کد در `02_git_repositories\pytorch_deep_learning_bourke`)
+   • `Phase_06_Transformers_NLP_Karpathy` (ساخت Micrograd، Makemore، GPT از صفر، توکنایزر BPE، بازتولید GPT-2، ترنسفورمر و LLaMA به همراه کدهای مخزن `karpathy_nn_zero_to_hero` و `karpathy_nanoGPT`)
+   • `Phase_07_LLMs_RAG_FineTuning` (ساخت سیستم‌های RAG آفلاین با ChromaDB/FAISS و فاین‌تیونینگ LoRA/QLoRA)
+   • `Phase_08_AI_Agents_MultiAgent_MCP` (ایجنت‌های هوشمند با LangGraph، crewAI، Ollama محلی و ساخت سرور MCP)
+   • `Phase_09_Reasoning_MLOps_Production` (مدل‌های استدلال‌گر DeepSeek-R1 و الگوریتم GRPO، مهندسی MLOps و سروینگ vLLM/FastAPI)
+   • `Phase_10_Multimodal_Kernels_Security_Specialist` (مدل‌های بینایی-زبان VLM، برنامه‌نویسی GPU با CUDA/Triton و FlashAttention، پیاده‌سازی RLHF/PPO/DPO از صفر، هوش مصنوعی صوتی Whisper، کوانتیزه‌سازی INT8/NF4/AWQ/GGUF و ارزیابی/امنیت با RAGAS)
+3. در موازات فازهای ۷ تا ۱۰، دوره ۲۱ درس کاربردی مایکروسافت را در مسیر زیر ببینید و نوت‌بوک‌های آن را اجرا کنید:
+   • ویدیوها: `D:\ai_project\2_Microsoft_GenAI_21_Lessons\Course_Lessons\ready\video_01` تا `video_21`
+   • کدها و نوت‌بوک‌ها: `D:\ai_project\00_Offline_Survival_Vault\02_git_repositories\microsoft_generative_ai_21_lessons`
+
+================================================================================
+فصل پنجم: دستورات آماده نصب ۱۰۰٪ آفلاین پایتون، کتابخانه‌ها و هوش مصنوعی محلی در زمان قطعی اینترنت
+================================================================================
+
+۱. نصب ۱۰۰٪ آفلاین تمام کتابخانه‌های پایتون (بدون نیاز به اینترنت):
+   پنجره CMD یا PowerShell را باز کنید و دستورات زیر را کپی و اجرا نمایید:
+   ```cmd
+   cd /d D:\ai_project
+   python -m venv .venv
+   call .venv\Scripts\activate
+   pip install --no-index --find-links="D:\ai_project\00_Offline_Survival_Vault\01_python_wheels" torch torchvision torchaudio transformers datasets accelerate peft trl chromadb faiss-cpu sentence-transformers langchain langgraph crewai mcp fastapi uvicorn gradio streamlit jupyterlab pandas numpy scikit-learn xgboost matplotlib seaborn ollama pydantic pytest django
+   ```
+   (نکته طلایی: سوئیچ `--no-index` به پایتون می‌گوید اصلاً سراغ اینترنت نرود و سوئیچ `--find-links`
+   تمام پکیج‌ها را مستقیماً از پوشه آفلاین هارد دیسک شما نصب می‌کند!)
+
+۲. راه‌اندازی هوش مصنوعی محلی (Ollama) به صورت ۱۰۰٪ آفلاین روی لپ‌تاپ:
+   • گام اول: فایل `D:\ai_project\03_software_installers\OllamaSetup.exe` را نصب کنید.
+   • گام دوم: در پوشه `D:\ai_project\00_Offline_Survival_Vault\07_pretrained_models_and_gguf` یک فایل متنی به نام `Modelfile` بسازید و داخلش بنویسید:
+     `FROM ./Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf`
+   • گام سوم: در CMD بنویسید:
+     ```cmd
+     cd /d "D:\ai_project\00_Offline_Survival_Vault\07_pretrained_models_and_gguf"
+     ollama create qwen-coder-offline -f Modelfile
+     ollama run qwen-coder-offline
+     ```
+   • از این لحظه به بعد، بدون نیاز به اینترنت، یک متخصص برنامه‌نویسی و هوش مصنوعی روی لپ‌تاپ شماست که به هر سوالی پاسخ می‌دهد!
+
+================================================================================
+فصل ششم: فهرست اسکریپت‌های تعمیر، تکمیل و بازتولید دوبله در این برنامه
+================================================================================
+اگر هر زمان خواستید سلامت فایل‌های هر دوره را بررسی کنید یا موارد جاافتاده را تکمیل نمایید:
+  1. `cs50_healer_and_completer.py` (و `RUN_CS50_HEALER.bat`):
+     بررسی و تکمیل خودکار موارد جاافتاده در `cs50_project` (ویدیوهای ناقص، زیرنویس‌ها، ترجمه‌ها، سورس‌کدها و دوبله استودیویی Farsi Dub Studio).
+  2. `web_dev_master_healer_and_upgrader.py` (و `RUN_WEB_PROJECT_HEALER.bat`):
+     ادغام استریم‌های ناقص در `web_project`، جایگزینی ویدیوهای سطحی با بهترین دوره‌های مفهومی و ریشه‌ای، و ترجمه و دوبله فارسی تمام ۳۰ قدم.
+  3. `ai_and_network_dub_regenerator.py` (و `RUN_AI_AND_NETWORK_DUB_REGENERATOR.bat`):
+     موتور ترکیبی و موازی نسخه ۶.۰ که هم‌زمان با بازتولید صوت‌های قبلیِ دوره هوش مصنوعی و شبکه، جلسات جدید فاز ۱۰ هوش مصنوعی و فازهای ۷ تا ۱۰ شبکه را دانلود، ترجمه و دوبله می‌کند.
+  4. `laptop_admin_and_web_hosting_master_pipeline.py` (و `RUN_LAPTOP_HOSTING_PIPELINE.bat`):
+     پایپ‌لاین کامل ۳۶ جلسه (۷ فاز) دوره تسلط بر لپ‌تاپ، CMD، PowerShell، داکر و هاستینگ سایت به همراه تولید کتاب مرجع «چرا و چطور؟».
+================================================================================
